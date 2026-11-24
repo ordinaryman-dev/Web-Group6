@@ -1,7 +1,7 @@
 # 应用入口：读取配置、初始化数据库与登录保护、注册各角色路由，以及页面共用的图片和金额格式。
 import os
 from datetime import timezone
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
 from zoneinfo import ZoneInfo
 
 from flask import Flask, render_template, url_for
@@ -31,14 +31,26 @@ def create_app(config=None):
         SESSION_COOKIE_SECURE=os.getenv("SESSION_COOKIE_SECURE") == "1",
         MAX_CONTENT_LENGTH=64 * 1024,
         HOTEL_CLOCK=None,
+        ALLOCATION_DENSE_THRESHOLD=os.getenv("ALLOCATION_DENSE_THRESHOLD", "0.70"),
     )
     if config:
         app.config.update(config)
+    # 阈值用小数比例表示；启动时拒绝 70、NaN 等误配置，避免悄悄使用错误分房策略。
+    try:
+        threshold = Decimal(str(app.config["ALLOCATION_DENSE_THRESHOLD"]))
+    except (InvalidOperation, ValueError):
+        raise ValueError("ALLOCATION_DENSE_THRESHOLD must be a ratio from 0 to 1, e.g. 0.70.") from None
+    if not threshold.is_finite() or not Decimal("0") <= threshold <= Decimal("1"):
+        raise ValueError("ALLOCATION_DENSE_THRESHOLD must be a ratio from 0 to 1, e.g. 0.70.")
+    app.config["ALLOCATION_DENSE_THRESHOLD"] = threshold
     for setting in ("SECRET_KEY", "SQLALCHEMY_DATABASE_URI"):
         if not app.config[setting]:
             raise RuntimeError(f"Configure {setting} (DATABASE_URL for the database URI).")
 
     db.init_app(app)
+    # 策略跟随应用的引擎传给独立 Session；后台线程不需要额外依赖 Flask 页面上下文。
+    with app.app_context():
+        db.engine.update_execution_options(allocation_dense_threshold=threshold)
     migrate.init_app(app, db)
     login_manager.init_app(app)
     csrf.init_app(app)

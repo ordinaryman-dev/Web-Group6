@@ -1,7 +1,9 @@
-# 共享自动分房：先按房晚负载排序，再按最久未分配轮换；数据库锁和复查保证并发安全。
+# 共享自动分房：低压力时均衡负载，达到阈值时优先匹配连续空档；锁后复查保证并发安全。
 """Shared automatic room selection. The caller owns the transaction and retries."""
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
+from collections import defaultdict
+from decimal import Decimal
 
 from sqlalchemy import case, exists, func, or_, select
 from sqlalchemy.orm import lazyload
@@ -10,6 +12,7 @@ from .models import Booking, Room, RoomBlock, RoomNight
 
 
 HISTORY_DAYS = 30
+DAY = timedelta(days=1)
 
 
 class AllocationRetry(Exception):
@@ -58,6 +61,106 @@ def free_room_conditions(stay, today, *, ignore_booking_id=None):
     return conditions
 
 
+def room_inventory(session, room_type_id):
+    # 读取普通字段而不是已缓存的 ORM 实例，确保锁后复查使用最新运营及清洁状态。
+    return {row.id: row for row in session.execute(select(
+        Room.id, Room.operational_from, Room.operational_until, Room.housekeeping,
+    ).where(Room.room_type_id == room_type_id))}
+
+
+def booking_pressure(session, room_type_id, stay, today, *, ignore_booking_id=None, inventory=None):
+    """Return the highest nightly projected usage ratio, including this booking."""
+    # 压力只看本次住宿的房型和日期，不使用历史入住率。改期时先排除原订单，再加回本次的一间。
+    inventory = room_inventory(session, room_type_id) if inventory is None else inventory
+    if not inventory:
+        return Decimal("1")
+    occupied = defaultdict(set)
+    statement = select(RoomNight.room_id, RoomNight.stay_date).join(
+        Booking, Booking.id == RoomNight.booking_id,
+    ).where(
+        RoomNight.room_id.in_(inventory),
+        RoomNight.stay_date >= stay.check_in, RoomNight.stay_date < stay.check_out,
+        Booking.status.in_(("confirmed", "checked_in")),
+    )
+    overdue = select(Booking.room_id).where(
+        Booking.room_id.in_(inventory), Booking.status == "checked_in",
+        Booking.check_out < stay.check_in,
+    )
+    if ignore_booking_id is not None:
+        statement = statement.where(Booking.id != ignore_booking_id)
+        overdue = overdue.where(Booking.id != ignore_booking_id)
+    for room_id, night in session.execute(statement):
+        occupied[night].add(room_id)
+    # 与可用性检查保持一致：未退房的逾期住客仍占房，不能因为没有未来房晚就漏计。
+    overdue_ids = set(session.scalars(overdue))
+    blocks = session.execute(select(RoomBlock.room_id, RoomBlock.start_date, RoomBlock.end_date).where(
+        RoomBlock.room_id.in_(inventory), RoomBlock.effective.is_(True),
+        RoomBlock.start_date < stay.check_out, RoomBlock.end_date > stay.check_in,
+    )).all()
+    peak = Decimal("0")
+    day = stay.check_in
+    while day < stay.check_out:
+        blocked_ids = {room_id for room_id, start, end in blocks if start <= day < end}
+        capacity = sum(
+            room.operational_from <= day
+            and (room.operational_until is None or day < room.operational_until)
+            and room.id not in blocked_ids
+            and not (day <= today and room.housekeeping != "clean")
+            for room in inventory.values()
+        )
+        if capacity == 0:
+            return Decimal("1")
+        # 冲突中的既有预订仍是酒店的承诺；维修使容量不足时，压力可能超过 100%，仍走密集策略。
+        projected = Decimal(len(occupied[day] | overdue_ids) + 1) / capacity
+        peak = max(peak, projected)
+        day += DAY
+    return peak
+
+
+def gap_scores(session, room_ids, stay, today, inventory, *, ignore_booking_id=None):
+    """Rank real continuous gaps: bounded first, least slack, then fewer pieces."""
+    # 一次批量取得前后占用边界，不能将零散空晚相加，也不把第 14 天当成真实空档边界。
+    nights = select(
+        RoomNight.room_id,
+        func.max(case((RoomNight.stay_date < stay.check_in, RoomNight.stay_date))).label("previous"),
+        func.min(case((RoomNight.stay_date >= stay.check_out, RoomNight.stay_date))).label("following"),
+    ).where(RoomNight.room_id.in_(room_ids), RoomNight.stay_date >= today).group_by(RoomNight.room_id)
+    if ignore_booking_id is not None:
+        nights = nights.where(RoomNight.booking_id != ignore_booking_id)
+    night_edges = {row.room_id: row for row in session.execute(nights)}
+    block_edges = {row.room_id: row for row in session.execute(select(
+        RoomBlock.room_id,
+        func.max(case((RoomBlock.end_date <= stay.check_in, RoomBlock.end_date))).label("previous"),
+        func.min(case((RoomBlock.start_date >= stay.check_out, RoomBlock.start_date))).label("following"),
+    ).where(
+        RoomBlock.room_id.in_(room_ids), RoomBlock.effective.is_(True), RoomBlock.end_date > today,
+    ).group_by(RoomBlock.room_id))}
+    scores = {}
+    for room_id in room_ids:
+        room = inventory[room_id]
+        begins = max(today, room.operational_from)
+        finishes = room.operational_until
+        night = night_edges.get(room_id)
+        block = block_edges.get(room_id)
+        if night is not None and night.previous is not None:
+            begins = max(begins, night.previous + DAY)
+        if block is not None and block.previous is not None:
+            begins = max(begins, block.previous)
+        for edge in (night.following if night is not None else None,
+                     block.following if block is not None else None):
+            if edge is not None:
+                finishes = min(finishes, edge) if finishes is not None else edge
+        before = (stay.check_in - begins).days
+        after = (finishes - stay.check_out).days if finishes is not None else None
+        # 没有未来结束边界的空档视为开放空档，排在有限空档后；开放空档间优先少留前置空晚。
+        scores[room_id] = (
+            after is None,
+            before + (after if after is not None else 0),
+            int(before > 0) + int(after is None or after > 0),
+        )
+    return scores
+
+
 def ranked_candidates(session, room_type_id, stay, today, *, ignore_booking_id=None, exclude_room_ids=(), clean_only=False):
     # 负载＝近 30 天已实际入住的房晚＋今天及以后的有效预订房晚；两段不重叠，最后以房间 ID 稳定排序。
     """Count retained nights, excluding unfulfilled history and inactive bookings.
@@ -104,7 +207,24 @@ def ranked_candidates(session, room_type_id, stay, today, *, ignore_booking_id=N
         past_count + future_count,
         Room.last_allocated_at.is_not(None), Room.last_allocated_at, Room.id,
     )).all()
-    return [RoomCandidate(*row) for row in rows]
+    candidates = [RoomCandidate(*row) for row in rows]
+    if len(candidates) < 2:
+        return candidates
+    inventory = room_inventory(session, room_type_id)
+    pressure = booking_pressure(
+        session, room_type_id, stay, today, ignore_booking_id=ignore_booking_id, inventory=inventory,
+    )
+    # Session 可以来自网页、审批线程或脚本；配置随引擎传递，不读取 current_app。
+    threshold = session.get_bind().get_execution_options().get("allocation_dense_threshold", Decimal("0.70"))
+    if pressure >= threshold:
+        gaps = gap_scores(session, [row.room_id for row in candidates], stay, today, inventory,
+                          ignore_booking_id=ignore_booking_id)
+        # 原有负载、从未分配优先、最久未分配与 ID 顺序作为密集模式的后续排序条件。
+        candidates.sort(key=lambda row: (
+            *gaps[row.room_id], row.load, row.last_allocated_at is not None,
+            row.last_allocated_at or datetime.min, row.room_id,
+        ))
+    return candidates
 
 
 def select_room(session, room_type_id, stay, today, *, ignore_booking_id=None, exclude_room_ids=(),

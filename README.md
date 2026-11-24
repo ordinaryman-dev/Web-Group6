@@ -115,11 +115,24 @@ no-show and unfulfilled past reservations contribute no load; released nights no
 longer count. Overdue nights without a `RoomNight` are not
 invented for this score; a still-occupied room remains excluded by availability checks.
 
-Choose the lowest load, then the oldest successful `last_allocated_at` (never assigned
-first), then room ID as a stable final tie-breaker. For example, loads 8 / 3 / 3 choose
-one of the last two rooms, preferring the one allocated longer ago. This balances
-booked nights rather than reservation counts and does not force floor-by-floor placement.
-During a replacement, exclude the replaced booking from both availability and load.
+For each stay, calculate the **peak projected nightly pressure for its room type**:
+`(active committed rooms + this incoming room) / sellable rooms`. Operating dates,
+effective maintenance and same-day cleanliness affect capacity. Overlapping maintenance
+is deducted once; unreturned overdue occupants continue to consume capacity. Replaced
+orders are excluded before adding the incoming room, so a change is not counted twice.
+
+Below the default **70%** threshold, choose the lowest load, then the oldest successful
+`last_allocated_at` (never assigned first), then room ID. For example, loads 8 / 3 / 3
+choose one of the last two rooms, preferring the one allocated longer ago.
+At or above the threshold, prefer the smallest continuous free gap containing the
+whole stay, then fewer leftover pieces, then the same load/rotation/ID ordering.
+Gap boundaries use room nights, effective maintenance and operating dates; past capacity
+is clipped at today. A gap without a future end sorts after bounded gaps; such open gaps
+are compared by their unused nights before arrival. Neither pressure nor gap calculation
+is truncated at the 14-day arrival-booking limit.
+
+During a replacement, exclude the replaced booking from availability, pressure, gaps
+and load. Same-type date changes retain the original room whenever it remains usable.
 An explicitly selected walk-in room is honoured after the same availability/locking
 checks; it also updates rotation history. An extension retains its existing room,
 increases load by the added nights and does not reset the assignment timestamp.
@@ -138,6 +151,19 @@ MySQL deadlock (1213), lock timeout (1205), stale candidates and room-night uniq
 collisions retry with a fresh Session, at most three attempts with short backoff.
 Business refusals are not retried. Exhausted contention returns a busy/retry message;
 it is not reported as sold out and does not leave partial writes.
+
+Configure the switching threshold before starting Flask, then restart the service:
+
+```powershell
+$env:ALLOCATION_DENSE_THRESHOLD = "0.70"
+python -m flask --app app run --host 127.0.0.1 --port 5000
+```
+
+Use a fraction from `0` to `1`: `0.75` means 75%, not `75`. The default is `0.70`;
+invalid values fail at startup. `0` forces dense selection; `1` switches only at 100%
+projected pressure or above. This does not change the manager's historical occupancy
+report and requires no database migration. See [房间分配策略与阈值](docs/房间分配策略与阈值.md)
+for examples, concurrency rules and the proposed commit description.
 
 ## MySQL integration tests
 
