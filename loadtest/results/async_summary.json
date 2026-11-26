@@ -1,0 +1,889 @@
+{
+  "suite": "all",
+  "base_url": "http://127.0.0.1:5001",
+  "conflict": {
+    "fixture": {
+      "room_type_id": 7,
+      "room_id": 294,
+      "room_number": "LT901"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "kind": "async_book_20_clients",
+        "check_in": "2026-12-06",
+        "check_out": "2026-12-08",
+        "prepared": 20,
+        "clients": 20,
+        "outcomes": {
+          "sold_out": 19,
+          "success": 1
+        },
+        "successes": 1,
+        "only_one_booking": true,
+        "distinct_booking_ids": [
+          12630
+        ],
+        "post_latency_ms": [
+          1122.63,
+          1124.26,
+          1158.25,
+          1159.51,
+          1188.3,
+          1192.04,
+          1194.39,
+          1212.12,
+          1225.48,
+          1229.61,
+          1236.11,
+          1240.16,
+          1240.32,
+          1244.06,
+          1248.86,
+          1252.25,
+          1252.79,
+          1264.72,
+          1265.56,
+          1270.18
+        ],
+        "db": {
+          "bookings_for_round": 1,
+          "nights_for_round": 2,
+          "expected_nights": 2
+        }
+      },
+      {
+        "round": 2,
+        "kind": "async_book_20_clients",
+        "check_in": "2026-12-08",
+        "check_out": "2026-12-10",
+        "prepared": 20,
+        "clients": 20,
+        "outcomes": {
+          "sold_out": 19,
+          "success": 1
+        },
+        "successes": 1,
+        "only_one_booking": true,
+        "distinct_booking_ids": [
+          12631
+        ],
+        "post_latency_ms": [
+          946.32,
+          1021.85,
+          1052.97,
+          1055.9,
+          1065.77,
+          1081.45,
+          1085.7,
+          1087.79,
+          1093.25,
+          1100.15,
+          1102.01,
+          1112.45,
+          1112.72,
+          1131.55,
+          1147.26,
+          1148.85,
+          1151.22,
+          1153.04,
+          1158.32,
+          1160.22
+        ],
+        "db": {
+          "bookings_for_round": 1,
+          "nights_for_round": 2,
+          "expected_nights": 2
+        }
+      },
+      {
+        "round": 3,
+        "kind": "async_book_20_clients",
+        "check_in": "2026-12-10",
+        "check_out": "2026-12-12",
+        "prepared": 20,
+        "clients": 20,
+        "outcomes": {
+          "sold_out": 19,
+          "success": 1
+        },
+        "successes": 1,
+        "only_one_booking": true,
+        "distinct_booking_ids": [
+          12632
+        ],
+        "post_latency_ms": [
+          1067.98,
+          1126.61,
+          1194.75,
+          1201.2,
+          1213.02,
+          1240.7,
+          1242.94,
+          1285.95,
+          1299.02,
+          1302.54,
+          1317.27,
+          1324.18,
+          1325.81,
+          1331.04,
+          1347.36,
+          1354.09,
+          1365.8,
+          1372.09,
+          1376.09,
+          1380.19
+        ],
+        "db": {
+          "bookings_for_round": 1,
+          "nights_for_round": 2,
+          "expected_nights": 2
+        }
+      }
+    ],
+    "summary": {
+      "scenario": "async_conflict",
+      "label": "async_conflict",
+      "users": 20,
+      "started_at": 1795656956.4154127,
+      "finished_at": 1795656961.5745807,
+      "duration_s": 5.16,
+      "requests": 120,
+      "rps": 23.26,
+      "outcomes": {
+        "ok": 60,
+        "sold_out": 57,
+        "success": 3
+      },
+      "success_rate": 0.525,
+      "latency": {
+        "count": 120,
+        "min_ms": 143.89,
+        "mean_ms": 788.25,
+        "p50_ms": 645.81,
+        "p90_ms": 1285.95,
+        "p95_ms": 1331.04,
+        "p99_ms": 1376.09,
+        "max_ms": 1380.19
+      },
+      "latency_success_only": {
+        "count": 63,
+        "min_ms": 143.89,
+        "mean_ms": 409.01,
+        "p50_ms": 285.82,
+        "p90_ms": 642.34,
+        "p95_ms": 645.81,
+        "p99_ms": 1122.63,
+        "max_ms": 1122.63
+      },
+      "by_action": {
+        "book": {
+          "requests": 60,
+          "outcomes": {
+            "sold_out": 57,
+            "success": 3
+          },
+          "count": 60,
+          "min_ms": 946.32,
+          "mean_ms": 1199.32,
+          "p50_ms": 1194.75,
+          "p90_ms": 1331.04,
+          "p95_ms": 1365.8,
+          "p99_ms": 1380.19,
+          "max_ms": 1380.19
+        },
+        "prepare": {
+          "requests": 60,
+          "outcomes": {
+            "ok": 60
+          },
+          "count": 60,
+          "min_ms": 143.89,
+          "mean_ms": 377.18,
+          "p50_ms": 284.68,
+          "p90_ms": 640.8,
+          "p95_ms": 642.34,
+          "p99_ms": 645.81,
+          "max_ms": 645.81
+        }
+      }
+    },
+    "checks": {
+      "exactly_one_per_round": true,
+      "no_overbooking": true
+    }
+  },
+  "dense": {
+    "fixture": {
+      "code": "lt-dense",
+      "room_type_id": 8,
+      "rooms": [
+        295,
+        296,
+        297,
+        298,
+        299,
+        300
+      ],
+      "numbers": [
+        "D901",
+        "D902",
+        "D903",
+        "D904",
+        "D905",
+        "D906"
+      ],
+      "check_in": "2026-12-04",
+      "check_out": "2026-12-07",
+      "nights": 3,
+      "expected_dense_room": 299,
+      "expected_balanced_room": 300,
+      "fixture_pressure": "5/6"
+    },
+    "prepare_latency_ms": 17.84,
+    "result": {
+      "status_code": 200,
+      "latency_ms": 57.23010000656359,
+      "outcome": "success",
+      "booking_id": 12641,
+      "detail": "Booking BK-012641 is confirmed.",
+      "url": "http://127.0.0.1:5001/guest/bookings/12641"
+    },
+    "room": {
+      "id": 12641,
+      "room_id": 299,
+      "room_type_id": 8,
+      "check_in": "2026-12-04",
+      "check_out": "2026-12-07",
+      "status": "confirmed"
+    },
+    "expected_room": 299,
+    "expected_key": "expected_dense_room",
+    "passed": true,
+    "mode": "dense"
+  },
+  "dense_concurrent": {
+    "fixture": {
+      "code": "lt-dense-c",
+      "room_type_id": 10,
+      "rooms": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312
+      ],
+      "numbers": [
+        "F901",
+        "F902",
+        "F903",
+        "F904",
+        "F905",
+        "F906"
+      ],
+      "check_in": "2026-12-06",
+      "check_out": "2026-12-09",
+      "nights": 3,
+      "expected_dense_room": 311,
+      "expected_balanced_room": 312,
+      "fixture_pressure": "5/6"
+    },
+    "clients": 20,
+    "outcomes": {
+      "sold_out": 18,
+      "success": 2
+    },
+    "successes": 2,
+    "assigned_rooms": [
+      311,
+      312
+    ],
+    "expected_rooms": [
+      311,
+      312
+    ],
+    "db_room_nights": 6,
+    "expected_nights": 6,
+    "passed": true,
+    "result_rows": [
+      {
+        "status_code": 200,
+        "latency_ms": 1284.01770000346,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1249.294600012945,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1307.6561999914702,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1341.268400021363,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1155.4894000000786,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 897.4986999819521,
+        "outcome": "success",
+        "booking_id": 12650,
+        "detail": "Booking BK-012650 is confirmed.",
+        "url": "http://127.0.0.1:5001/guest/bookings/12650"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1339.7809000161942,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1246.0671999724582,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1003.3344000112265,
+        "outcome": "success",
+        "booking_id": 12651,
+        "detail": "Booking BK-012651 is confirmed.",
+        "url": "http://127.0.0.1:5001/guest/bookings/12651"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1318.6286000127438,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1293.1334000022616,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1280.5223999894224,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1309.9272000254132,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1337.6937999855727,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1285.5830999906175,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1285.5329000158235,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1328.9331999840215,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1303.3892000094056,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1229.6281000017188,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      },
+      {
+        "status_code": 200,
+        "latency_ms": 1214.782999973977,
+        "outcome": "sold_out",
+        "booking_id": null,
+        "detail": "No single room covers the entire stay.",
+        "url": "http://127.0.0.1:5001/guest/?check_in=2026-12-06&check_out=2026-12-09"
+      }
+    ]
+  },
+  "browse": {
+    "scenario": "async_browse",
+    "label": "async_browse_20u",
+    "users": 20,
+    "started_at": 1795656964.0350614,
+    "finished_at": 1795657024.1865828,
+    "duration_s": 60.15,
+    "requests": 6647,
+    "rps": 110.5,
+    "outcomes": {
+      "ok": 6647
+    },
+    "success_rate": 1.0,
+    "latency": {
+      "count": 6647,
+      "min_ms": 14.09,
+      "mean_ms": 127.62,
+      "p50_ms": 125.79,
+      "p90_ms": 159.17,
+      "p95_ms": 170.38,
+      "p99_ms": 195.02,
+      "max_ms": 276.44
+    },
+    "latency_success_only": {
+      "count": 6647,
+      "min_ms": 14.09,
+      "mean_ms": 127.62,
+      "p50_ms": 125.79,
+      "p90_ms": 159.17,
+      "p95_ms": 170.38,
+      "p99_ms": 195.02,
+      "max_ms": 276.44
+    },
+    "by_action": {
+      "api_search": {
+        "requests": 4666,
+        "outcomes": {
+          "ok": 4666
+        },
+        "count": 4666,
+        "min_ms": 21.19,
+        "mean_ms": 122.19,
+        "p50_ms": 120.96,
+        "p90_ms": 149.58,
+        "p95_ms": 159.71,
+        "p99_ms": 181.31,
+        "max_ms": 214.06
+      },
+      "search_page": {
+        "requests": 1981,
+        "outcomes": {
+          "ok": 1981
+        },
+        "count": 1981,
+        "min_ms": 14.09,
+        "mean_ms": 140.43,
+        "p50_ms": 138.6,
+        "p90_ms": 173.97,
+        "p95_ms": 185.14,
+        "p99_ms": 217.48,
+        "max_ms": 276.44
+      }
+    }
+  },
+  "book": {
+    "scenario": "async_book",
+    "label": "async_book_15u",
+    "users": 15,
+    "started_at": 1795657024.501312,
+    "finished_at": 1795657086.0543842,
+    "duration_s": 61.55,
+    "requests": 1923,
+    "rps": 31.24,
+    "outcomes": {
+      "ok": 1282,
+      "success": 639,
+      "busy": 2
+    },
+    "success_rate": 0.999,
+    "latency": {
+      "count": 1923,
+      "min_ms": 13.56,
+      "mean_ms": 74.54,
+      "p50_ms": 47.33,
+      "p90_ms": 150.62,
+      "p95_ms": 195.97,
+      "p99_ms": 413.72,
+      "max_ms": 1037.31
+    },
+    "latency_success_only": {
+      "count": 1921,
+      "min_ms": 13.56,
+      "mean_ms": 73.94,
+      "p50_ms": 47.24,
+      "p90_ms": 149.76,
+      "p95_ms": 194.05,
+      "p99_ms": 412.28,
+      "max_ms": 1037.31
+    },
+    "by_action": {
+      "api_search": {
+        "requests": 641,
+        "outcomes": {
+          "ok": 641
+        },
+        "count": 641,
+        "min_ms": 14.89,
+        "mean_ms": 38.38,
+        "p50_ms": 32.21,
+        "p90_ms": 58.54,
+        "p95_ms": 77.53,
+        "p99_ms": 127.72,
+        "max_ms": 207.07
+      },
+      "book": {
+        "requests": 641,
+        "outcomes": {
+          "success": 639,
+          "busy": 2
+        },
+        "count": 641,
+        "min_ms": 42.66,
+        "mean_ms": 141.24,
+        "p50_ms": 107.08,
+        "p90_ms": 226.94,
+        "p95_ms": 295.97,
+        "p99_ms": 789.1,
+        "max_ms": 1037.31
+      },
+      "prepare": {
+        "requests": 641,
+        "outcomes": {
+          "ok": 641
+        },
+        "count": 641,
+        "min_ms": 13.56,
+        "mean_ms": 44.0,
+        "p50_ms": 33.99,
+        "p90_ms": 69.11,
+        "p95_ms": 89.01,
+        "p99_ms": 244.62,
+        "max_ms": 283.35
+      }
+    }
+  },
+  "mixed": {
+    "scenario": "async_mixed",
+    "label": "async_mixed_15u",
+    "users": 15,
+    "started_at": 1795657086.3248985,
+    "finished_at": 1795657146.895114,
+    "duration_s": 60.57,
+    "requests": 2374,
+    "rps": 39.19,
+    "outcomes": {
+      "ok": 1984,
+      "success": 390
+    },
+    "success_rate": 1.0,
+    "latency": {
+      "count": 2374,
+      "min_ms": 5.02,
+      "mean_ms": 41.49,
+      "p50_ms": 29.06,
+      "p90_ms": 88.25,
+      "p95_ms": 116.69,
+      "p99_ms": 176.68,
+      "max_ms": 286.57
+    },
+    "latency_success_only": {
+      "count": 2374,
+      "min_ms": 5.02,
+      "mean_ms": 41.49,
+      "p50_ms": 29.06,
+      "p90_ms": 88.25,
+      "p95_ms": 116.69,
+      "p99_ms": 176.68,
+      "max_ms": 286.57
+    },
+    "by_action": {
+      "api_search": {
+        "requests": 1269,
+        "outcomes": {
+          "ok": 1269
+        },
+        "count": 1269,
+        "min_ms": 13.58,
+        "mean_ms": 31.0,
+        "p50_ms": 28.03,
+        "p90_ms": 45.61,
+        "p95_ms": 55.27,
+        "p99_ms": 76.78,
+        "max_ms": 161.15
+      },
+      "book": {
+        "requests": 390,
+        "outcomes": {
+          "success": 390
+        },
+        "count": 390,
+        "min_ms": 47.34,
+        "mean_ms": 105.44,
+        "p50_ms": 93.44,
+        "p90_ms": 156.48,
+        "p95_ms": 182.3,
+        "p99_ms": 217.88,
+        "max_ms": 286.57
+      },
+      "bookings_page": {
+        "requests": 76,
+        "outcomes": {
+          "ok": 76
+        },
+        "count": 76,
+        "min_ms": 17.04,
+        "mean_ms": 32.52,
+        "p50_ms": 28.64,
+        "p90_ms": 47.6,
+        "p95_ms": 50.75,
+        "p99_ms": 65.26,
+        "max_ms": 65.26
+      },
+      "prepare": {
+        "requests": 390,
+        "outcomes": {
+          "ok": 390
+        },
+        "count": 390,
+        "min_ms": 14.74,
+        "mean_ms": 29.81,
+        "p50_ms": 27.72,
+        "p90_ms": 45.75,
+        "p95_ms": 53.03,
+        "p99_ms": 67.5,
+        "max_ms": 76.25
+      },
+      "search_page": {
+        "requests": 249,
+        "outcomes": {
+          "ok": 249
+        },
+        "count": 249,
+        "min_ms": 5.02,
+        "mean_ms": 15.82,
+        "p50_ms": 12.98,
+        "p90_ms": 25.72,
+        "p95_ms": 33.14,
+        "p99_ms": 51.4,
+        "max_ms": 120.55
+      }
+    }
+  },
+  "db_counters": {
+    "before": {
+      "Aborted_connects": 2,
+      "Com_delete": 99,
+      "Com_insert": 73667,
+      "Com_select": 1443611,
+      "Com_update": 12909,
+      "Innodb_row_lock_current_waits": 0,
+      "Innodb_row_lock_time": 68654,
+      "Innodb_row_lock_time_avg": 79,
+      "Innodb_row_lock_waits": 865,
+      "Questions": 1865115,
+      "Slow_queries": 0,
+      "Threads_connected": 1,
+      "Threads_running": 2
+    },
+    "after": {
+      "Aborted_connects": 2,
+      "Com_delete": 100,
+      "Com_insert": 79565,
+      "Com_select": 1559238,
+      "Com_update": 13958,
+      "Innodb_row_lock_current_waits": 0,
+      "Innodb_row_lock_time": 72893,
+      "Innodb_row_lock_time_avg": 77,
+      "Innodb_row_lock_waits": 942,
+      "Questions": 2015625,
+      "Slow_queries": 0,
+      "Threads_connected": 21,
+      "Threads_running": 2
+    },
+    "delta": {
+      "Questions": 150510,
+      "Com_select": 115627,
+      "Com_insert": 5898,
+      "Com_update": 1049,
+      "Com_delete": 1,
+      "Innodb_row_lock_waits": 77,
+      "Innodb_row_lock_time": 4239,
+      "Slow_queries": 0,
+      "Aborted_connects": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "I1",
+      "title": "同一房间同一晚出现两条房晚记录（超售）",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT room_id, stay_date FROM room_nights GROUP BY room_id, stay_date HAVING COUNT(*) > 1 ) duplicates",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I2",
+      "title": "同一房间存在时间段重叠的有效订单",
+      "sql": "SELECT COUNT(*) AS n FROM bookings a JOIN bookings b ON a.room_id = b.room_id AND a.id < b.id WHERE a.status IN ('confirmed', 'checked_in') AND b.status IN ('confirmed', 'checked_in') AND a.check_in < b.check_out AND b.check_in < a.check_out",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I3",
+      "title": "有效订单的房晚数与住宿天数不一致",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT b.id FROM bookings b LEFT JOIN room_nights rn ON rn.booking_id = b.id WHERE b.status IN ('confirmed', 'checked_in') GROUP BY b.id, b.check_in, b.check_out HAVING COUNT(rn.id) <> DATEDIFF(b.check_out, b.check_in) ) mismatched",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I4",
+      "title": "房晚落在订单入住区间之外",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn JOIN bookings b ON rn.booking_id = b.id WHERE rn.stay_date < b.check_in OR rn.stay_date >= b.check_out",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I5",
+      "title": "已取消/未到店订单仍占用房晚",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn JOIN bookings b ON rn.booking_id = b.id WHERE b.status NOT IN ('confirmed', 'checked_in')",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I6",
+      "title": "有效订单的逐晚金额合计与订单总额不一致",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT b.id FROM bookings b LEFT JOIN booking_price_lines pl ON pl.booking_id = b.id WHERE b.status IN ('confirmed', 'checked_in') GROUP BY b.id, b.check_in, b.check_out, b.total HAVING COUNT(pl.id) <> DATEDIFF(b.check_out, b.check_in) OR COALESCE(SUM(pl.amount), 0) <> b.total ) mismatched",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I7",
+      "title": "压测创建的订单落在维修封锁区间内",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn JOIN bookings b ON b.id = rn.booking_id JOIN users u ON u.id = b.actor_user_id JOIN room_blocks rb ON rb.room_id = rn.room_id AND rb.effective = 1 WHERE rn.stay_date >= rb.start_date AND rn.stay_date < rb.end_date AND u.email LIKE '%@load.test'",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I8",
+      "title": "同一操作人同一幂等键产生多张订单",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT actor_user_id, idempotency_key FROM bookings GROUP BY actor_user_id, idempotency_key HAVING COUNT(*) > 1 ) duplicates",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I9",
+      "title": "同一操作人同一幂等键产生多条收款/退款",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT actor_user_id, idempotency_key FROM payment_records WHERE idempotency_key IS NOT NULL GROUP BY actor_user_id, idempotency_key HAVING COUNT(*) > 1 ) duplicates",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I10",
+      "title": "单张订单退款金额超过成功收款金额",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT booking_id FROM payment_records WHERE result = 'success' GROUP BY booking_id HAVING SUM(CASE WHEN kind = 'refund' THEN amount ELSE 0 END) > SUM(CASE WHEN kind = 'payment' THEN amount ELSE 0 END) ) overpaid",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I11",
+      "title": "订单总额为负，或逐晚金额为负",
+      "sql": "SELECT (SELECT COUNT(*) FROM bookings WHERE total < 0) + (SELECT COUNT(*) FROM booking_price_lines WHERE amount < 0) AS n",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I12",
+      "title": "订单的房晚房间与订单房型不一致",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn JOIN bookings b ON b.id = rn.booking_id JOIN rooms r ON r.id = rn.room_id WHERE r.room_type_id <> b.room_type_id",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I13",
+      "title": "房晚落在房间停用期内",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn JOIN rooms r ON r.id = rn.room_id WHERE rn.stay_date < r.operational_from OR (r.operational_until IS NOT NULL AND rn.stay_date >= r.operational_until)",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I14",
+      "title": "孤儿房晚（订单或房间已不存在）",
+      "sql": "SELECT COUNT(*) AS n FROM room_nights rn LEFT JOIN bookings b ON b.id = rn.booking_id LEFT JOIN rooms r ON r.id = rn.room_id WHERE b.id IS NULL OR r.id IS NULL",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "id": "I15",
+      "title": "同名房型重复（演示数据会产生重复筛选行）",
+      "sql": "SELECT COUNT(*) AS n FROM ( SELECT name FROM room_types GROUP BY name HAVING COUNT(*) > 1 ) duplicates",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ]
+}

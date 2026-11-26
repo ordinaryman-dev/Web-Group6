@@ -1,0 +1,49 @@
+{
+  "fixture": {
+    "code": "lt-dense",
+    "room_type_id": 8,
+    "rooms": [
+      295,
+      296,
+      297,
+      298,
+      299,
+      300
+    ],
+    "numbers": [
+      "D901",
+      "D902",
+      "D903",
+      "D904",
+      "D905",
+      "D906"
+    ],
+    "check_in": "2026-12-04",
+    "check_out": "2026-12-07",
+    "nights": 3,
+    "expected_dense_room": 299,
+    "expected_balanced_room": 300,
+    "fixture_pressure": "5/6"
+  },
+  "prepare_latency_ms": 17.84,
+  "result": {
+    "status_code": 200,
+    "latency_ms": 57.23010000656359,
+    "outcome": "success",
+    "booking_id": 12641,
+    "detail": "Booking BK-012641 is confirmed.",
+    "url": "http://127.0.0.1:5001/guest/bookings/12641"
+  },
+  "room": {
+    "id": 12641,
+    "room_id": 299,
+    "room_type_id": 8,
+    "check_in": "2026-12-04",
+    "check_out": "2026-12-07",
+    "status": "confirmed"
+  },
+  "expected_room": 299,
+  "expected_key": "expected_dense_room",
+  "passed": true,
+  "mode": "dense"
+}

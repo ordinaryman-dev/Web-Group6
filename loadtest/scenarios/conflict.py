@@ -203,6 +203,8 @@ def _idempotency_test(recorder):
                 (accounts[0]["user_id"], first["idempotency_key"]),
             )
             stored_after_mismatch = int(cursor.fetchone()["n"])
+    for client in clients:
+        client.close()
 
     return {
         "check_in": iso(check_in),
@@ -222,8 +224,11 @@ def _fake_sold_out_probe(room_type_id, booked_check_in, booked_check_out,
     """A sold-out stay must not make a different stay look sold out."""
 
     client = public_api_client(BASE_URL)
-    booked = client.search_api(iso(booked_check_in), iso(booked_check_out), guests=1)
-    probe = client.search_api(iso(probe_check_in), iso(probe_check_out), guests=1)
+    try:
+        booked = client.search_api(iso(booked_check_in), iso(booked_check_out), guests=1)
+        probe = client.search_api(iso(probe_check_in), iso(probe_check_out), guests=1)
+    finally:
+        client.close()
     booked_types = (
         {item["id"]: item.get("available_count", 0)
          for item in booked.json().get("room_types", [])}
@@ -287,6 +292,8 @@ def run(base_url=BASE_URL, two_client_rounds=4, heavy_clients=20, heavy_rounds=3
         sold_out_checks.append(check)
 
     idempotency = _idempotency_test(recorder)
+    for client in [*pair_clients, *heavy_clients_list]:
+        client.close()
     recorder.stop()
 
     payload = {

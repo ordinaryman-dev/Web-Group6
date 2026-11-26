@@ -1,0 +1,1801 @@
+﻿ts,scenario,label,users,action,vu,status_code,latency_ms,outcome,detail
+1795654990.909,book,book_15u_r3,15,api_search,10,200,98.82,ok,
+1795654990.909,book,book_15u_r3,15,api_search,2,200,99.72,ok,
+1795654990.913,book,book_15u_r3,15,api_search,15,200,103.69,ok,
+1795654990.916,book,book_15u_r3,15,api_search,6,200,106.08,ok,
+1795654990.92,book,book_15u_r3,15,api_search,3,200,110.51,ok,
+1795654990.948,book,book_15u_r3,15,api_search,9,200,136.23,ok,
+1795654990.951,book,book_15u_r3,15,api_search,1,200,141.87,ok,
+1795654990.959,book,book_15u_r3,15,api_search,5,200,148.9,ok,
+1795654990.962,book,book_15u_r3,15,api_search,7,200,149.4,ok,
+1795654990.98,book,book_15u_r3,15,api_search,13,200,167.21,ok,
+1795654990.995,book,book_15u_r3,15,api_search,11,200,185.16,ok,
+1795654991.003,book,book_15u_r3,15,api_search,4,200,190.6,ok,
+1795654991.027,book,book_15u_r3,15,api_search,14,200,212.03,ok,
+1795654991.03,book,book_15u_r3,15,api_search,8,200,218.94,ok,
+1795654991.051,book,book_15u_r3,15,api_search,12,200,234.6,ok,
+1795654991.071,book,book_15u_r3,15,prepare,10,200,162.11,ok,
+1795654991.083,book,book_15u_r3,15,prepare,2,200,173.75,ok,
+1795654991.102,book,book_15u_r3,15,prepare,15,200,189.15,ok,
+1795654991.121,book,book_15u_r3,15,prepare,6,200,204.87,ok,
+1795654991.122,book,book_15u_r3,15,prepare,9,200,173.34,ok,
+1795654991.14,book,book_15u_r3,15,prepare,3,200,219.54,ok,
+1795654991.157,book,book_15u_r3,15,prepare,1,200,205.86,ok,
+1795654991.165,book,book_15u_r3,15,prepare,5,200,206.66,ok,
+1795654991.204,book,book_15u_r3,15,prepare,7,200,241.21,ok,
+1795654991.207,book,book_15u_r3,15,prepare,13,200,226.81,ok,
+1795654991.207,book,book_15u_r3,15,prepare,4,200,204.1,ok,
+1795654991.238,book,book_15u_r3,15,prepare,11,200,242.57,ok,
+1795654991.242,book,book_15u_r3,15,prepare,8,200,211.97,ok,
+1795654991.248,book,book_15u_r3,15,prepare,14,200,220.07,ok,
+1795654991.265,book,book_15u_r3,15,prepare,12,200,213.7,ok,
+1795654991.755,book,book_15u_r3,15,book,15,200,652.22,success,Booking BK-004643 is confirmed.
+1795654991.756,book,book_15u_r3,15,book,10,200,684.06,success,Booking BK-004641 is confirmed.
+1795654991.843,book,book_15u_r3,15,book,9,200,720.06,success,Booking BK-004645 is confirmed.
+1795654991.849,book,book_15u_r3,15,book,2,200,765.72,success,Booking BK-004642 is confirmed.
+1795654991.921,book,book_15u_r3,15,book,1,200,763.89,success,Booking BK-004647 is confirmed.
+1795654991.926,book,book_15u_r3,15,book,7,200,721.58,success,Booking BK-004646 is confirmed.
+1795654991.938,book,book_15u_r3,15,book,13,200,731.6,success,Booking BK-004644 is confirmed.
+1795654992.0,book,book_15u_r3,15,book,14,200,752.64,success,Booking BK-004648 is confirmed.
+1795654992.015,book,book_15u_r3,15,book,8,200,772.49,success,Booking BK-004649 is confirmed.
+1795654992.03,book,book_15u_r3,15,book,4,200,822.26,success,Booking BK-004651 is confirmed.
+1795654992.034,book,book_15u_r3,15,book,5,200,868.36,success,Booking BK-004650 is confirmed.
+1795654992.036,book,book_15u_r3,15,book,6,200,914.46,success,Booking BK-004652 is confirmed.
+1795654992.052,book,book_15u_r3,15,book,11,200,813.64,success,Booking BK-004653 is confirmed.
+1795654992.123,book,book_15u_r3,15,book,12,200,857.6,success,Booking BK-004654 is confirmed.
+1795654992.132,book,book_15u_r3,15,book,3,200,991.69,busy,The rooms are busy. Please try the same booking again.
+1795654992.781,book,book_15u_r3,15,api_search,9,200,26.43,ok,
+1795654992.837,book,book_15u_r3,15,prepare,9,200,55.73,ok,
+1795654992.849,book,book_15u_r3,15,api_search,2,200,40.08,ok,
+1795654992.85,book,book_15u_r3,15,api_search,13,200,34.75,ok,
+1795654992.901,book,book_15u_r3,15,prepare,2,200,51.18,ok,
+1795654992.905,book,book_15u_r3,15,prepare,13,200,54.98,ok,
+1795654992.924,book,book_15u_r3,15,api_search,10,200,41.64,ok,
+1795654992.983,book,book_15u_r3,15,book,9,200,145.58,success,Booking BK-004655 is confirmed.
+1795654992.999,book,book_15u_r3,15,prepare,10,200,74.89,ok,
+1795654993.021,book,book_15u_r3,15,book,2,200,120.2,success,Booking BK-004656 is confirmed.
+1795654993.043,book,book_15u_r3,15,book,13,200,138.46,success,Booking BK-004657 is confirmed.
+1795654993.095,book,book_15u_r3,15,book,10,200,95.72,success,Booking BK-004658 is confirmed.
+1795654993.106,book,book_15u_r3,15,api_search,15,200,29.97,ok,
+1795654993.114,book,book_15u_r3,15,api_search,5,200,25.29,ok,
+1795654993.148,book,book_15u_r3,15,prepare,5,200,33.02,ok,
+1795654993.148,book,book_15u_r3,15,prepare,15,200,42.15,ok,
+1795654993.243,book,book_15u_r3,15,book,15,200,95.16,success,Booking BK-004660 is confirmed.
+1795654993.247,book,book_15u_r3,15,api_search,7,200,48.85,ok,
+1795654993.259,book,book_15u_r3,15,book,5,200,111.19,success,Booking BK-004659 is confirmed.
+1795654993.278,book,book_15u_r3,15,prepare,7,200,29.98,ok,
+1795654993.349,book,book_15u_r3,15,book,7,200,71.34,success,Booking BK-004661 is confirmed.
+1795654993.405,book,book_15u_r3,15,api_search,6,200,35.02,ok,
+1795654993.418,book,book_15u_r3,15,api_search,1,200,41.92,ok,
+1795654993.426,book,book_15u_r3,15,api_search,8,200,40.77,ok,
+1795654993.445,book,book_15u_r3,15,api_search,12,200,62.12,ok,
+1795654993.466,book,book_15u_r3,15,prepare,6,200,60.9,ok,
+1795654993.476,book,book_15u_r3,15,prepare,8,200,49.66,ok,
+1795654993.485,book,book_15u_r3,15,prepare,1,200,66.25,ok,
+1795654993.496,book,book_15u_r3,15,prepare,12,200,50.69,ok,
+1795654993.556,book,book_15u_r3,15,api_search,4,200,67.88,ok,
+1795654993.65,book,book_15u_r3,15,api_search,11,200,105.97,ok,
+1795654993.65,book,book_15u_r3,15,api_search,14,200,68.89,ok,
+1795654993.651,book,book_15u_r3,15,api_search,3,200,108.72,ok,
+1795654993.653,book,book_15u_r3,15,prepare,4,200,96.47,ok,
+1795654993.69,book,book_15u_r3,15,book,1,200,205.17,success,Booking BK-004662 is confirmed.
+1795654993.756,book,book_15u_r3,15,prepare,3,200,104.04,ok,
+1795654993.759,book,book_15u_r3,15,book,12,200,262.82,success,Booking BK-004664 is confirmed.
+1795654993.76,book,book_15u_r3,15,prepare,14,200,109.47,ok,
+1795654993.762,book,book_15u_r3,15,book,8,200,285.19,success,Booking BK-004663 is confirmed.
+1795654993.765,book,book_15u_r3,15,prepare,11,200,114.34,ok,
+1795654993.877,book,book_15u_r3,15,book,6,200,410.34,success,Booking BK-004665 is confirmed.
+1795654993.894,book,book_15u_r3,15,book,4,200,241.36,success,Booking BK-004666 is confirmed.
+1795654993.919,book,book_15u_r3,15,book,3,200,162.58,success,Booking BK-004668 is confirmed.
+1795654993.92,book,book_15u_r3,15,book,14,200,159.93,success,Booking BK-004667 is confirmed.
+1795654993.931,book,book_15u_r3,15,book,11,200,166.37,success,Booking BK-004669 is confirmed.
+1795654993.967,book,book_15u_r3,15,api_search,2,200,33.43,ok,
+1795654994.001,book,book_15u_r3,15,prepare,2,200,33.95,ok,
+1795654994.092,book,book_15u_r3,15,book,2,200,90.34,success,Booking BK-004670 is confirmed.
+1795654994.282,book,book_15u_r3,15,api_search,9,200,38.35,ok,
+1795654994.317,book,book_15u_r3,15,prepare,9,200,34.72,ok,
+1795654994.438,book,book_15u_r3,15,book,9,200,120.78,success,Booking BK-004671 is confirmed.
+1795654994.497,book,book_15u_r3,15,api_search,13,200,68.8,ok,
+1795654994.517,book,book_15u_r3,15,prepare,13,200,20.01,ok,
+1795654994.587,book,book_15u_r3,15,api_search,10,200,30.96,ok,
+1795654994.61,book,book_15u_r3,15,book,13,200,92.59,success,Booking BK-004672 is confirmed.
+1795654994.62,book,book_15u_r3,15,prepare,10,200,32.59,ok,
+1795654994.63,book,book_15u_r3,15,api_search,15,200,50.15,ok,
+1795654994.645,book,book_15u_r3,15,api_search,8,200,43.63,ok,
+1795654994.665,book,book_15u_r3,15,prepare,15,200,34.7,ok,
+1795654994.708,book,book_15u_r3,15,api_search,1,200,49.01,ok,
+1795654994.71,book,book_15u_r3,15,prepare,8,200,64.12,ok,
+1795654994.759,book,book_15u_r3,15,prepare,1,200,50.72,ok,
+1795654994.788,book,book_15u_r3,15,book,10,200,167.75,success,Booking BK-004673 is confirmed.
+1795654994.81,book,book_15u_r3,15,api_search,3,200,56.77,ok,
+1795654994.867,book,book_15u_r3,15,prepare,3,200,56.98,ok,
+1795654994.872,book,book_15u_r3,15,api_search,7,200,53.81,ok,
+1795654994.882,book,book_15u_r3,15,book,8,200,172.51,success,Booking BK-004674 is confirmed.
+1795654994.916,book,book_15u_r3,15,book,1,200,157.22,success,Booking BK-004675 is confirmed.
+1795654994.924,book,book_15u_r3,15,api_search,5,200,68.65,ok,
+1795654994.939,book,book_15u_r3,15,prepare,7,200,67.28,ok,
+1795654994.98,book,book_15u_r3,15,prepare,5,200,55.75,ok,
+1795654995.026,book,book_15u_r3,15,book,15,200,360.7,success,Booking BK-004676 is confirmed.
+1795654995.045,book,book_15u_r3,15,book,3,200,177.89,success,Booking BK-004677 is confirmed.
+1795654995.073,book,book_15u_r3,15,book,7,200,133.35,success,Booking BK-004678 is confirmed.
+1795654995.088,book,book_15u_r3,15,book,5,200,108.27,success,Booking BK-004679 is confirmed.
+1795654995.104,book,book_15u_r3,15,api_search,12,200,36.41,ok,
+1795654995.143,book,book_15u_r3,15,api_search,14,200,24.46,ok,
+1795654995.144,book,book_15u_r3,15,prepare,12,200,39.62,ok,
+1795654995.168,book,book_15u_r3,15,prepare,14,200,25.18,ok,
+1795654995.222,book,book_15u_r3,15,api_search,4,200,46.34,ok,
+1795654995.244,book,book_15u_r3,15,book,12,200,99.87,success,Booking BK-004680 is confirmed.
+1795654995.262,book,book_15u_r3,15,book,14,200,93.98,success,Booking BK-004681 is confirmed.
+1795654995.271,book,book_15u_r3,15,prepare,4,200,49.54,ok,
+1795654995.346,book,book_15u_r3,15,book,4,200,74.73,success,Booking BK-004682 is confirmed.
+1795654995.351,book,book_15u_r3,15,api_search,6,200,48.47,ok,
+1795654995.374,book,book_15u_r3,15,prepare,6,200,23.05,ok,
+1795654995.381,book,book_15u_r3,15,api_search,11,200,44.42,ok,
+1795654995.428,book,book_15u_r3,15,prepare,11,200,47.14,ok,
+1795654995.455,book,book_15u_r3,15,api_search,2,200,50.83,ok,
+1795654995.469,book,book_15u_r3,15,book,6,200,94.52,success,Booking BK-004683 is confirmed.
+1795654995.509,book,book_15u_r3,15,prepare,2,200,53.43,ok,
+1795654995.527,book,book_15u_r3,15,api_search,13,200,25.63,ok,
+1795654995.568,book,book_15u_r3,15,prepare,13,200,40.9,ok,
+1795654995.573,book,book_15u_r3,15,book,11,200,144.86,success,Booking BK-004684 is confirmed.
+1795654995.614,book,book_15u_r3,15,book,2,200,104.9,success,Booking BK-004685 is confirmed.
+1795654995.656,book,book_15u_r3,15,book,13,200,88.43,success,Booking BK-004686 is confirmed.
+1795654995.758,book,book_15u_r3,15,api_search,9,200,37.72,ok,
+1795654995.802,book,book_15u_r3,15,prepare,9,200,43.49,ok,
+1795654995.823,book,book_15u_r3,15,api_search,1,200,22.76,ok,
+1795654995.826,book,book_15u_r3,15,api_search,10,200,28.76,ok,
+1795654995.868,book,book_15u_r3,15,prepare,1,200,44.93,ok,
+1795654995.871,book,book_15u_r3,15,prepare,10,200,45.55,ok,
+1795654995.943,book,book_15u_r3,15,book,9,200,140.71,success,Booking BK-004687 is confirmed.
+1795654995.987,book,book_15u_r3,15,book,10,200,115.39,success,Booking BK-004688 is confirmed.
+1795654995.989,book,book_15u_r3,15,book,1,200,120.85,success,Booking BK-004689 is confirmed.
+1795654996.03,book,book_15u_r3,15,api_search,8,200,18.87,ok,
+1795654996.05,book,book_15u_r3,15,prepare,8,200,19.51,ok,
+1795654996.116,book,book_15u_r3,15,api_search,7,200,35.69,ok,
+1795654996.159,book,book_15u_r3,15,book,8,200,108.86,success,Booking BK-004690 is confirmed.
+1795654996.166,book,book_15u_r3,15,prepare,7,200,50.62,ok,
+1795654996.252,book,book_15u_r3,15,book,7,200,85.01,success,Booking BK-004691 is confirmed.
+1795654996.325,book,book_15u_r3,15,api_search,12,200,44.13,ok,
+1795654996.348,book,book_15u_r3,15,prepare,12,200,22.23,ok,
+1795654996.406,book,book_15u_r3,15,api_search,15,200,41.95,ok,
+1795654996.431,book,book_15u_r3,15,api_search,5,200,33.71,ok,
+1795654996.464,book,book_15u_r3,15,prepare,15,200,57.4,ok,
+1795654996.465,book,book_15u_r3,15,book,12,200,117.25,success,Booking BK-004692 is confirmed.
+1795654996.471,book,book_15u_r3,15,prepare,5,200,39.08,ok,
+1795654996.495,book,book_15u_r3,15,api_search,11,200,32.92,ok,
+1795654996.551,book,book_15u_r3,15,prepare,11,200,55.43,ok,
+1795654996.599,book,book_15u_r3,15,book,5,200,128.47,success,Booking BK-004693 is confirmed.
+1795654996.61,book,book_15u_r3,15,book,15,200,145.59,success,Booking BK-004694 is confirmed.
+1795654996.614,book,book_15u_r3,15,api_search,14,200,69.82,ok,
+1795654996.629,book,book_15u_r3,15,api_search,3,200,44.73,ok,
+1795654996.65,book,book_15u_r3,15,prepare,14,200,35.55,ok,
+1795654996.703,book,book_15u_r3,15,prepare,3,200,73.89,ok,
+1795654996.751,book,book_15u_r3,15,book,11,200,199.99,success,Booking BK-004695 is confirmed.
+1795654996.751,book,book_15u_r3,15,api_search,6,200,80.13,ok,
+1795654996.758,book,book_15u_r3,15,api_search,4,200,85.28,ok,
+1795654996.787,book,book_15u_r3,15,api_search,2,200,50.14,ok,
+1795654996.813,book,book_15u_r3,15,prepare,6,200,61.68,ok,
+1795654996.829,book,book_15u_r3,15,prepare,4,200,70.97,ok,
+1795654996.839,book,book_15u_r3,15,prepare,2,200,51.15,ok,
+1795654996.84,book,book_15u_r3,15,book,14,200,189.97,success,Booking BK-004696 is confirmed.
+1795654996.944,book,book_15u_r3,15,book,3,200,240.82,success,Booking BK-004697 is confirmed.
+1795654996.954,book,book_15u_r3,15,book,6,200,140.84,success,Booking BK-004698 is confirmed.
+1795654997.016,book,book_15u_r3,15,api_search,13,200,25.34,ok,
+1795654997.044,book,book_15u_r3,15,book,4,200,214.3,success,Booking BK-004699 is confirmed.
+1795654997.051,book,book_15u_r3,15,prepare,13,200,34.79,ok,
+1795654997.112,book,book_15u_r3,15,api_search,10,200,31.16,ok,
+1795654997.138,book,book_15u_r3,15,book,2,200,299.31,success,Booking BK-004700 is confirmed.
+1795654997.145,book,book_15u_r3,15,book,13,200,94.14,success,Booking BK-004701 is confirmed.
+1795654997.151,book,book_15u_r3,15,prepare,10,200,38.66,ok,
+1795654997.235,book,book_15u_r3,15,api_search,9,200,23.3,ok,
+1795654997.235,book,book_15u_r3,15,book,10,200,84.56,success,Booking BK-004702 is confirmed.
+1795654997.268,book,book_15u_r3,15,prepare,9,200,32.81,ok,
+1795654997.372,book,book_15u_r3,15,book,9,200,104.25,success,Booking BK-004703 is confirmed.
+1795654997.463,book,book_15u_r3,15,api_search,15,200,25.8,ok,
+1795654997.491,book,book_15u_r3,15,api_search,1,200,45.57,ok,
+1795654997.492,book,book_15u_r3,15,api_search,7,200,49.57,ok,
+1795654997.518,book,book_15u_r3,15,prepare,15,200,54.32,ok,
+1795654997.532,book,book_15u_r3,15,prepare,1,200,40.59,ok,
+1795654997.555,book,book_15u_r3,15,prepare,7,200,62.82,ok,
+1795654997.57,book,book_15u_r3,15,api_search,8,200,53.5,ok,
+1795654997.632,book,book_15u_r3,15,prepare,8,200,62.12,ok,
+1795654997.655,book,book_15u_r3,15,api_search,5,200,49.2,ok,
+1795654997.676,book,book_15u_r3,15,book,15,200,158.34,success,Booking BK-004704 is confirmed.
+1795654997.689,book,book_15u_r3,15,book,1,200,156.7,success,Booking BK-004705 is confirmed.
+1795654997.716,book,book_15u_r3,15,book,7,200,160.92,success,Booking BK-004706 is confirmed.
+1795654997.725,book,book_15u_r3,15,prepare,5,200,69.21,ok,
+1795654997.773,book,book_15u_r3,15,book,8,200,140.69,success,Booking BK-004707 is confirmed.
+1795654997.81,book,book_15u_r3,15,api_search,12,200,44.77,ok,
+1795654997.832,book,book_15u_r3,15,prepare,12,200,21.74,ok,
+1795654997.841,book,book_15u_r3,15,book,5,200,116.01,success,Booking BK-004708 is confirmed.
+1795654997.929,book,book_15u_r3,15,book,12,200,97.09,success,Booking BK-004709 is confirmed.
+1795654997.987,book,book_15u_r3,15,api_search,2,200,32.58,ok,
+1795654998.031,book,book_15u_r3,15,prepare,2,200,44.22,ok,
+1795654998.05,book,book_15u_r3,15,api_search,14,200,22.58,ok,
+1795654998.092,book,book_15u_r3,15,prepare,14,200,41.41,ok,
+1795654998.134,book,book_15u_r3,15,book,2,200,103.04,success,Booking BK-004710 is confirmed.
+1795654998.196,book,book_15u_r3,15,book,14,200,103.95,success,Booking BK-004711 is confirmed.
+1795654998.21,book,book_15u_r3,15,api_search,3,200,45.61,ok,
+1795654998.238,book,book_15u_r3,15,api_search,6,200,36.59,ok,
+1795654998.244,book,book_15u_r3,15,prepare,3,200,32.73,ok,
+1795654998.278,book,book_15u_r3,15,api_search,4,200,27.38,ok,
+1795654998.279,book,book_15u_r3,15,prepare,6,200,41.22,ok,
+1795654998.331,book,book_15u_r3,15,prepare,4,200,53.35,ok,
+1795654998.352,book,book_15u_r3,15,api_search,13,200,53.66,ok,
+1795654998.382,book,book_15u_r3,15,api_search,11,200,45.36,ok,
+1795654998.428,book,book_15u_r3,15,book,3,200,184.49,success,Booking BK-004712 is confirmed.
+1795654998.435,book,book_15u_r3,15,prepare,13,200,82.76,ok,
+1795654998.437,book,book_15u_r3,15,book,6,200,157.55,success,Booking BK-004713 is confirmed.
+1795654998.449,book,book_15u_r3,15,prepare,11,200,66.95,ok,
+1795654998.498,book,book_15u_r3,15,book,4,200,166.76,success,Booking BK-004714 is confirmed.
+1795654998.546,book,book_15u_r3,15,book,13,200,110.56,success,Booking BK-004715 is confirmed.
+1795654998.569,book,book_15u_r3,15,book,11,200,119.83,success,Booking BK-004716 is confirmed.
+1795654998.643,book,book_15u_r3,15,api_search,7,200,33.77,ok,
+1795654998.662,book,book_15u_r3,15,prepare,7,200,18.91,ok,
+1795654998.794,book,book_15u_r3,15,book,7,200,132.04,success,Booking BK-004717 is confirmed.
+1795654998.805,book,book_15u_r3,15,api_search,10,200,27.32,ok,
+1795654998.84,book,book_15u_r3,15,prepare,10,200,34.02,ok,
+1795654998.909,book,book_15u_r3,15,api_search,1,200,37.75,ok,
+1795654998.929,book,book_15u_r3,15,book,10,200,89.31,success,Booking BK-004718 is confirmed.
+1795654998.935,book,book_15u_r3,15,prepare,1,200,25.73,ok,
+1795654998.987,book,book_15u_r3,15,api_search,15,200,32.77,ok,
+1795654998.989,book,book_15u_r3,15,api_search,9,200,57.17,ok,
+1795654999.021,book,book_15u_r3,15,prepare,15,200,34.62,ok,
+1795654999.051,book,book_15u_r3,15,prepare,9,200,61.99,ok,
+1795654999.051,book,book_15u_r3,15,book,1,200,115.95,success,Booking BK-004719 is confirmed.
+1795654999.132,book,book_15u_r3,15,api_search,5,200,34.99,ok,
+1795654999.133,book,book_15u_r3,15,book,15,200,111.29,success,Booking BK-004720 is confirmed.
+1795654999.156,book,book_15u_r3,15,book,9,200,105.01,success,Booking BK-004721 is confirmed.
+1795654999.161,book,book_15u_r3,15,prepare,5,200,28.89,ok,
+1795654999.255,book,book_15u_r3,15,api_search,12,200,25.04,ok,
+1795654999.296,book,book_15u_r3,15,book,5,200,134.18,success,Booking BK-004722 is confirmed.
+1795654999.3,book,book_15u_r3,15,prepare,12,200,44.8,ok,
+1795654999.367,book,book_15u_r3,15,book,12,200,66.93,success,Booking BK-004723 is confirmed.
+1795654999.384,book,book_15u_r3,15,api_search,8,200,16.18,ok,
+1795654999.402,book,book_15u_r3,15,prepare,8,200,17.83,ok,
+1795654999.46,book,book_15u_r3,15,api_search,14,200,53.84,ok,
+1795654999.489,book,book_15u_r3,15,prepare,14,200,29.24,ok,
+1795654999.489,book,book_15u_r3,15,book,8,200,86.77,success,Booking BK-004724 is confirmed.
+1795654999.55,book,book_15u_r3,15,book,14,200,60.67,success,Booking BK-004725 is confirmed.
+1795654999.731,book,book_15u_r3,15,api_search,2,200,24.3,ok,
+1795654999.736,book,book_15u_r3,15,api_search,6,200,23.47,ok,
+1795654999.756,book,book_15u_r3,15,prepare,2,200,25.23,ok,
+1795654999.76,book,book_15u_r3,15,prepare,6,200,24.64,ok,
+1795654999.843,book,book_15u_r3,15,api_search,13,200,70.09,ok,
+1795654999.843,book,book_15u_r3,15,api_search,7,200,58.32,ok,
+1795654999.849,book,book_15u_r3,15,api_search,3,200,60.27,ok,
+1795654999.897,book,book_15u_r3,15,prepare,13,200,53.83,ok,
+1795654999.929,book,book_15u_r3,15,api_search,11,200,80.62,ok,
+1795654999.929,book,book_15u_r3,15,book,6,200,168.83,success,Booking BK-004727 is confirmed.
+1795654999.932,book,book_15u_r3,15,prepare,7,200,88.37,ok,
+1795654999.938,book,book_15u_r3,15,book,2,200,181.59,success,Booking BK-004726 is confirmed.
+1795654999.963,book,book_15u_r3,15,prepare,3,200,113.98,ok,
+1795655000.011,book,book_15u_r3,15,api_search,1,200,122.18,ok,
+1795655000.026,book,book_15u_r3,15,api_search,4,200,131.33,ok,
+1795655000.072,book,book_15u_r3,15,prepare,11,200,143.22,ok,
+1795655000.099,book,book_15u_r3,15,api_search,10,200,202.79,ok,
+1795655000.14,book,book_15u_r3,15,prepare,4,200,113.83,ok,
+1795655000.192,book,book_15u_r3,15,prepare,1,200,180.74,ok,
+1795655000.207,book,book_15u_r3,15,prepare,10,200,107.6,ok,
+1795655000.254,book,book_15u_r3,15,book,3,200,290.23,success,Booking BK-004728 is confirmed.
+1795655000.268,book,book_15u_r3,15,book,13,200,370.18,success,Booking BK-004729 is confirmed.
+1795655000.323,book,book_15u_r3,15,api_search,12,200,72.14,ok,
+1795655000.355,book,book_15u_r3,15,book,7,200,422.33,success,Booking BK-004730 is confirmed.
+1795655000.369,book,book_15u_r3,15,book,11,200,296.9,success,Booking BK-004731 is confirmed.
+1795655000.375,book,book_15u_r3,15,api_search,9,200,81.09,ok,
+1795655000.403,book,book_15u_r3,15,prepare,12,200,79.18,ok,
+1795655000.428,book,book_15u_r3,15,book,10,200,221.49,success,Booking BK-004733 is confirmed.
+1795655000.434,book,book_15u_r3,15,book,1,200,241.7,success,Booking BK-004732 is confirmed.
+1795655000.451,book,book_15u_r3,15,prepare,9,200,76.26,ok,
+1795655000.473,book,book_15u_r3,15,book,4,200,332.93,success,Booking BK-004734 is confirmed.
+1795655000.51,book,book_15u_r3,15,book,12,200,107.33,success,Booking BK-004735 is confirmed.
+1795655000.553,book,book_15u_r3,15,book,9,200,101.59,success,Booking BK-004736 is confirmed.
+1795655000.568,book,book_15u_r3,15,api_search,5,200,33.07,ok,
+1795655000.577,book,book_15u_r3,15,api_search,15,200,39.29,ok,
+1795655000.615,book,book_15u_r3,15,prepare,15,200,38.0,ok,
+1795655000.615,book,book_15u_r3,15,prepare,5,200,47.12,ok,
+1795655000.69,book,book_15u_r3,15,book,5,200,74.82,success,Booking BK-004737 is confirmed.
+1795655000.721,book,book_15u_r3,15,book,15,200,106.07,success,Booking BK-004738 is confirmed.
+1795655000.726,book,book_15u_r3,15,api_search,8,200,45.07,ok,
+1795655000.746,book,book_15u_r3,15,prepare,8,200,20.24,ok,
+1795655000.841,book,book_15u_r3,15,book,8,200,93.66,success,Booking BK-004739 is confirmed.
+1795655000.851,book,book_15u_r3,15,api_search,6,200,32.95,ok,
+1795655000.919,book,book_15u_r3,15,prepare,6,200,67.51,ok,
+1795655000.993,book,book_15u_r3,15,book,6,200,74.46,success,Booking BK-004740 is confirmed.
+1795655001.011,book,book_15u_r3,15,api_search,2,200,20.12,ok,
+1795655001.038,book,book_15u_r3,15,api_search,14,200,19.33,ok,
+1795655001.053,book,book_15u_r3,15,prepare,2,200,41.18,ok,
+1795655001.073,book,book_15u_r3,15,prepare,14,200,34.43,ok,
+1795655001.136,book,book_15u_r3,15,api_search,3,200,42.12,ok,
+1795655001.162,book,book_15u_r3,15,book,14,200,88.83,success,Booking BK-004742 is confirmed.
+1795655001.169,book,book_15u_r3,15,prepare,3,200,32.84,ok,
+1795655001.178,book,book_15u_r3,15,book,2,200,125.4,success,Booking BK-004741 is confirmed.
+1795655001.251,book,book_15u_r3,15,book,3,200,81.92,success,Booking BK-004743 is confirmed.
+1795655001.384,book,book_15u_r3,15,api_search,12,200,20.38,ok,
+1795655001.438,book,book_15u_r3,15,prepare,12,200,53.4,ok,
+1795655001.454,book,book_15u_r3,15,api_search,4,200,52.35,ok,
+1795655001.514,book,book_15u_r3,15,prepare,4,200,59.65,ok,
+1795655001.583,book,book_15u_r3,15,book,12,200,144.61,success,Booking BK-004744 is confirmed.
+1795655001.598,book,book_15u_r3,15,api_search,7,200,48.16,ok,
+1795655001.66,book,book_15u_r3,15,book,4,200,145.47,success,Booking BK-004745 is confirmed.
+1795655001.665,book,book_15u_r3,15,prepare,7,200,66.5,ok,
+1795655001.684,book,book_15u_r3,15,api_search,10,200,54.61,ok,
+1795655001.689,book,book_15u_r3,15,api_search,5,200,49.8,ok,
+1795655001.728,book,book_15u_r3,15,prepare,10,200,44.5,ok,
+1795655001.742,book,book_15u_r3,15,prepare,5,200,52.35,ok,
+1795655001.797,book,book_15u_r3,15,book,7,200,132.22,success,Booking BK-004746 is confirmed.
+1795655001.832,book,book_15u_r3,15,book,5,200,90.31,success,Booking BK-004747 is confirmed.
+1795655001.842,book,book_15u_r3,15,book,10,200,113.38,success,Booking BK-004748 is confirmed.
+1795655001.876,book,book_15u_r3,15,api_search,11,200,24.79,ok,
+1795655001.886,book,book_15u_r3,15,api_search,13,200,23.65,ok,
+1795655001.899,book,book_15u_r3,15,prepare,11,200,22.23,ok,
+1795655001.921,book,book_15u_r3,15,prepare,13,200,35.46,ok,
+1795655001.961,book,book_15u_r3,15,api_search,8,200,48.37,ok,
+1795655002.009,book,book_15u_r3,15,book,11,200,110.54,success,Booking BK-004749 is confirmed.
+1795655002.036,book,book_15u_r3,15,prepare,8,200,74.91,ok,
+1795655002.038,book,book_15u_r3,15,api_search,14,200,70.71,ok,
+1795655002.04,book,book_15u_r3,15,api_search,1,200,58.92,ok,
+1795655002.044,book,book_15u_r3,15,api_search,9,200,40.36,ok,
+1795655002.076,book,book_15u_r3,15,book,13,200,154.11,success,Booking BK-004750 is confirmed.
+1795655002.1,book,book_15u_r3,15,prepare,14,200,61.47,ok,
+1795655002.105,book,book_15u_r3,15,prepare,9,200,60.9,ok,
+1795655002.125,book,book_15u_r3,15,prepare,1,200,84.86,ok,
+1795655002.129,book,book_15u_r3,15,api_search,6,200,66.4,ok,
+1795655002.201,book,book_15u_r3,15,prepare,6,200,72.69,ok,
+1795655002.238,book,book_15u_r3,15,book,8,200,202.52,success,Booking BK-004751 is confirmed.
+1795655002.287,book,book_15u_r3,15,book,14,200,186.68,success,Booking BK-004752 is confirmed.
+1795655002.287,book,book_15u_r3,15,book,9,200,182.08,success,Booking BK-004753 is confirmed.
+1795655002.313,book,book_15u_r3,15,api_search,15,200,32.28,ok,
+1795655002.345,book,book_15u_r3,15,book,6,200,143.26,success,Booking BK-004754 is confirmed.
+1795655002.358,book,book_15u_r3,15,prepare,15,200,44.86,ok,
+1795655002.368,book,book_15u_r3,15,api_search,2,200,34.08,ok,
+1795655002.407,book,book_15u_r3,15,book,1,200,282.19,success,Booking BK-004755 is confirmed.
+1795655002.42,book,book_15u_r3,15,prepare,2,200,52.47,ok,
+1795655002.474,book,book_15u_r3,15,book,15,200,115.12,success,Booking BK-004756 is confirmed.
+1795655002.521,book,book_15u_r3,15,book,2,200,100.23,success,Booking BK-004757 is confirmed.
+1795655002.704,book,book_15u_r3,15,api_search,5,200,42.62,ok,
+1795655002.727,book,book_15u_r3,15,prepare,5,200,22.64,ok,
+1795655002.769,book,book_15u_r3,15,api_search,3,200,51.59,ok,
+1795655002.811,book,book_15u_r3,15,api_search,12,200,58.97,ok,
+1795655002.863,book,book_15u_r3,15,prepare,3,200,93.7,ok,
+1795655002.875,book,book_15u_r3,15,prepare,12,200,64.05,ok,
+1795655002.89,book,book_15u_r3,15,book,5,200,162.21,success,Booking BK-004758 is confirmed.
+1795655002.99,book,book_15u_r3,15,api_search,13,200,35.7,ok,
+1795655003.006,book,book_15u_r3,15,book,3,200,142.95,success,Booking BK-004759 is confirmed.
+1795655003.021,book,book_15u_r3,15,book,12,200,146.22,success,Booking BK-004760 is confirmed.
+1795655003.064,book,book_15u_r3,15,prepare,13,200,74.17,ok,
+1795655003.09,book,book_15u_r3,15,api_search,10,200,29.48,ok,
+1795655003.148,book,book_15u_r3,15,api_search,8,200,68.39,ok,
+1795655003.149,book,book_15u_r3,15,prepare,10,200,58.33,ok,
+1795655003.198,book,book_15u_r3,15,api_search,4,200,63.72,ok,
+1795655003.2,book,book_15u_r3,15,prepare,8,200,51.89,ok,
+1795655003.221,book,book_15u_r3,15,book,13,200,157.17,success,Booking BK-004761 is confirmed.
+1795655003.255,book,book_15u_r3,15,prepare,4,200,56.02,ok,
+1795655003.307,book,book_15u_r3,15,book,10,200,157.96,success,Booking BK-004762 is confirmed.
+1795655003.31,book,book_15u_r3,15,api_search,7,200,49.24,ok,
+1795655003.349,book,book_15u_r3,15,book,8,200,148.46,success,Booking BK-004763 is confirmed.
+1795655003.36,book,book_15u_r3,15,prepare,7,200,49.51,ok,
+1795655003.398,book,book_15u_r3,15,book,4,200,142.76,success,Booking BK-004764 is confirmed.
+1795655003.418,book,book_15u_r3,15,api_search,14,200,31.53,ok,
+1795655003.437,book,book_15u_r3,15,api_search,11,200,21.99,ok,
+1795655003.481,book,book_15u_r3,15,prepare,11,200,43.9,ok,
+1795655003.484,book,book_15u_r3,15,book,7,200,123.38,success,Booking BK-004765 is confirmed.
+1795655003.484,book,book_15u_r3,15,prepare,14,200,66.09,ok,
+1795655003.59,book,book_15u_r3,15,book,11,200,108.39,success,Booking BK-004766 is confirmed.
+1795655003.59,book,book_15u_r3,15,book,14,200,105.7,success,Booking BK-004767 is confirmed.
+1795655003.597,book,book_15u_r3,15,api_search,6,200,33.94,ok,
+1795655003.637,book,book_15u_r3,15,prepare,6,200,39.92,ok,
+1795655003.682,book,book_15u_r3,15,api_search,2,200,51.0,ok,
+1795655003.712,book,book_15u_r3,15,prepare,2,200,29.2,ok,
+1795655003.729,book,book_15u_r3,15,book,6,200,91.66,success,Booking BK-004768 is confirmed.
+1795655003.793,book,book_15u_r3,15,book,2,200,81.15,success,Booking BK-004769 is confirmed.
+1795655003.821,book,book_15u_r3,15,api_search,15,200,38.24,ok,
+1795655003.854,book,book_15u_r3,15,prepare,15,200,33.15,ok,
+1795655003.901,book,book_15u_r3,15,api_search,5,200,44.95,ok,
+1795655003.904,book,book_15u_r3,15,api_search,9,200,44.85,ok,
+1795655003.939,book,book_15u_r3,15,prepare,5,200,37.8,ok,
+1795655003.947,book,book_15u_r3,15,prepare,9,200,42.45,ok,
+1795655003.977,book,book_15u_r3,15,book,15,200,122.78,success,Booking BK-004770 is confirmed.
+1795655004.029,book,book_15u_r3,15,api_search,1,200,40.38,ok,
+1795655004.047,book,book_15u_r3,15,book,9,200,100.3,success,Booking BK-004772 is confirmed.
+1795655004.056,book,book_15u_r3,15,book,5,200,116.46,success,Booking BK-004771 is confirmed.
+1795655004.064,book,book_15u_r3,15,prepare,1,200,34.97,ok,
+1795655004.144,book,book_15u_r3,15,book,1,200,79.61,success,Booking BK-004773 is confirmed.
+1795655004.237,book,book_15u_r3,15,api_search,8,200,35.6,ok,
+1795655004.275,book,book_15u_r3,15,prepare,8,200,37.35,ok,
+1795655004.36,book,book_15u_r3,15,book,8,200,84.87,success,Booking BK-004774 is confirmed.
+1795655004.372,book,book_15u_r3,15,api_search,12,200,35.78,ok,
+1795655004.413,book,book_15u_r3,15,prepare,12,200,41.09,ok,
+1795655004.469,book,book_15u_r3,15,book,12,200,56.2,success,Booking BK-004775 is confirmed.
+1795655004.603,book,book_15u_r3,15,api_search,3,200,38.09,ok,
+1795655004.623,book,book_15u_r3,15,prepare,3,200,20.37,ok,
+1795655004.669,book,book_15u_r3,15,api_search,4,200,38.41,ok,
+1795655004.704,book,book_15u_r3,15,prepare,4,200,34.99,ok,
+1795655004.748,book,book_15u_r3,15,book,3,200,124.71,success,Booking BK-004776 is confirmed.
+1795655004.767,book,book_15u_r3,15,api_search,13,200,26.05,ok,
+1795655004.783,book,book_15u_r3,15,book,4,200,78.74,success,Booking BK-004777 is confirmed.
+1795655004.792,book,book_15u_r3,15,prepare,13,200,24.6,ok,
+1795655004.822,book,book_15u_r3,15,api_search,2,200,46.7,ok,
+1795655004.864,book,book_15u_r3,15,prepare,2,200,41.92,ok,
+1795655004.894,book,book_15u_r3,15,api_search,15,200,34.14,ok,
+1795655004.897,book,book_15u_r3,15,book,13,200,105.02,success,Booking BK-004778 is confirmed.
+1795655004.936,book,book_15u_r3,15,api_search,10,200,54.46,ok,
+1795655004.955,book,book_15u_r3,15,prepare,15,200,61.14,ok,
+1795655004.963,book,book_15u_r3,15,api_search,14,200,57.6,ok,
+1795655004.968,book,book_15u_r3,15,api_search,11,200,64.49,ok,
+1795655004.999,book,book_15u_r3,15,api_search,7,200,56.37,ok,
+1795655005.014,book,book_15u_r3,15,prepare,10,200,77.16,ok,
+1795655005.015,book,book_15u_r3,15,api_search,6,200,71.33,ok,
+1795655005.045,book,book_15u_r3,15,book,2,200,180.61,success,Booking BK-004779 is confirmed.
+1795655005.072,book,book_15u_r3,15,prepare,11,200,103.8,ok,
+1795655005.074,book,book_15u_r3,15,prepare,14,200,110.9,ok,
+1795655005.084,book,book_15u_r3,15,api_search,5,200,95.03,ok,
+1795655005.089,book,book_15u_r3,15,prepare,7,200,89.69,ok,
+1795655005.119,book,book_15u_r3,15,prepare,6,200,104.22,ok,
+1795655005.202,book,book_15u_r3,15,prepare,5,200,117.24,ok,
+1795655005.202,book,book_15u_r3,15,book,15,200,246.98,success,Booking BK-004780 is confirmed.
+1795655005.268,book,book_15u_r3,15,book,10,200,254.65,success,Booking BK-004781 is confirmed.
+1795655005.325,book,book_15u_r3,15,api_search,1,200,85.2,ok,
+1795655005.337,book,book_15u_r3,15,book,14,200,262.22,success,Booking BK-004782 is confirmed.
+1795655005.338,book,book_15u_r3,15,book,7,200,249.26,success,Booking BK-004783 is confirmed.
+1795655005.366,book,book_15u_r3,15,book,6,200,246.45,success,Booking BK-004784 is confirmed.
+1795655005.375,book,book_15u_r3,15,prepare,1,200,49.74,ok,
+1795655005.386,book,book_15u_r3,15,book,5,200,184.46,success,Booking BK-004785 is confirmed.
+1795655005.407,book,book_15u_r3,15,book,11,200,335.16,success,Booking BK-004786 is confirmed.
+1795655005.431,book,book_15u_r3,15,api_search,9,200,41.86,ok,
+1795655005.456,book,book_15u_r3,15,prepare,9,200,24.65,ok,
+1795655005.473,book,book_15u_r3,15,book,1,200,98.04,success,Booking BK-004787 is confirmed.
+1795655005.523,book,book_15u_r3,15,api_search,12,200,38.71,ok,
+1795655005.557,book,book_15u_r3,15,book,9,200,101.0,success,Booking BK-004788 is confirmed.
+1795655005.562,book,book_15u_r3,15,prepare,12,200,39.05,ok,
+1795655005.615,book,book_15u_r3,15,book,12,200,52.66,success,Booking BK-004789 is confirmed.
+1795655005.928,book,book_15u_r3,15,api_search,3,200,61.73,ok,
+1795655005.93,book,book_15u_r3,15,api_search,2,200,73.24,ok,
+1795655005.934,book,book_15u_r3,15,api_search,8,200,35.2,ok,
+1795655005.952,book,book_15u_r3,15,prepare,2,200,21.48,ok,
+1795655005.988,book,book_15u_r3,15,prepare,8,200,53.71,ok,
+1795655005.994,book,book_15u_r3,15,prepare,3,200,66.04,ok,
+1795655006.084,book,book_15u_r3,15,book,2,200,132.23,success,Booking BK-004790 is confirmed.
+1795655006.088,book,book_15u_r3,15,api_search,4,200,44.54,ok,
+1795655006.126,book,book_15u_r3,15,prepare,4,200,38.31,ok,
+1795655006.143,book,book_15u_r3,15,book,3,200,148.35,success,Booking BK-004791 is confirmed.
+1795655006.187,book,book_15u_r3,15,book,8,200,198.41,success,Booking BK-004792 is confirmed.
+1795655006.204,book,book_15u_r3,15,book,4,200,77.78,success,Booking BK-004793 is confirmed.
+1795655006.211,book,book_15u_r3,15,api_search,7,200,33.79,ok,
+1795655006.232,book,book_15u_r3,15,prepare,7,200,20.94,ok,
+1795655006.331,book,book_15u_r3,15,book,7,200,97.99,success,Booking BK-004794 is confirmed.
+1795655006.342,book,book_15u_r3,15,api_search,5,200,63.21,ok,
+1795655006.362,book,book_15u_r3,15,api_search,11,200,74.51,ok,
+1795655006.379,book,book_15u_r3,15,api_search,10,200,50.94,ok,
+1795655006.394,book,book_15u_r3,15,prepare,5,200,51.44,ok,
+1795655006.406,book,book_15u_r3,15,prepare,11,200,43.88,ok,
+1795655006.449,book,book_15u_r3,15,prepare,10,200,69.39,ok,
+1795655006.505,book,book_15u_r3,15,api_search,13,200,87.04,ok,
+1795655006.553,book,book_15u_r3,15,book,5,200,158.28,success,Booking BK-004795 is confirmed.
+1795655006.564,book,book_15u_r3,15,prepare,13,200,58.7,ok,
+1795655006.578,book,book_15u_r3,15,book,11,200,171.9,success,Booking BK-004796 is confirmed.
+1795655006.604,book,book_15u_r3,15,book,10,200,154.82,success,Booking BK-004797 is confirmed.
+1795655006.628,book,book_15u_r3,15,api_search,12,200,53.38,ok,
+1795655006.634,book,book_15u_r3,15,api_search,6,200,42.15,ok,
+1795655006.672,book,book_15u_r3,15,prepare,12,200,44.02,ok,
+1795655006.681,book,book_15u_r3,15,prepare,6,200,47.25,ok,
+1795655006.69,book,book_15u_r3,15,book,13,200,125.04,success,Booking BK-004798 is confirmed.
+1795655006.739,book,book_15u_r3,15,api_search,15,200,46.02,ok,
+1795655006.795,book,book_15u_r3,15,api_search,9,200,43.27,ok,
+1795655006.795,book,book_15u_r3,15,prepare,15,200,56.24,ok,
+1795655006.795,book,book_15u_r3,15,api_search,14,200,43.95,ok,
+1795655006.817,book,book_15u_r3,15,book,12,200,144.8,success,Booking BK-004800 is confirmed.
+1795655006.831,book,book_15u_r3,15,book,6,200,149.73,success,Booking BK-004799 is confirmed.
+1795655006.855,book,book_15u_r3,15,prepare,9,200,59.94,ok,
+1795655006.856,book,book_15u_r3,15,prepare,14,200,60.76,ok,
+1795655006.962,book,book_15u_r3,15,book,15,200,166.29,success,Booking BK-004801 is confirmed.
+1795655006.984,book,book_15u_r3,15,book,9,200,129.39,success,Booking BK-004802 is confirmed.
+1795655006.994,book,book_15u_r3,15,book,14,200,136.99,success,Booking BK-004803 is confirmed.
+1795655007.068,book,book_15u_r3,15,api_search,1,200,33.19,ok,
+1795655007.111,book,book_15u_r3,15,prepare,1,200,42.99,ok,
+1795655007.228,book,book_15u_r3,15,api_search,8,200,75.65,ok,
+1795655007.319,book,book_15u_r3,15,prepare,8,200,90.62,ok,
+1795655007.33,book,book_15u_r3,15,book,1,200,219.08,success,Booking BK-004804 is confirmed.
+1795655007.407,book,book_15u_r3,15,book,8,200,87.81,success,Booking BK-004805 is confirmed.
+1795655007.527,book,book_15u_r3,15,api_search,2,200,41.72,ok,
+1795655007.532,book,book_15u_r3,15,api_search,11,200,45.46,ok,
+1795655007.552,book,book_15u_r3,15,prepare,2,200,24.93,ok,
+1795655007.569,book,book_15u_r3,15,prepare,11,200,37.31,ok,
+1795655007.651,book,book_15u_r3,15,book,2,200,99.3,success,Booking BK-004806 is confirmed.
+1795655007.663,book,book_15u_r3,15,book,11,200,93.09,success,Booking BK-004807 is confirmed.
+1795655007.693,book,book_15u_r3,15,api_search,6,200,30.12,ok,
+1795655007.716,book,book_15u_r3,15,prepare,6,200,22.19,ok,
+1795655007.731,book,book_15u_r3,15,api_search,3,200,34.11,ok,
+1795655007.762,book,book_15u_r3,15,prepare,3,200,31.0,ok,
+1795655007.804,book,book_15u_r3,15,book,6,200,87.79,success,Booking BK-004808 is confirmed.
+1795655007.827,book,book_15u_r3,15,api_search,4,200,24.99,ok,
+1795655007.848,book,book_15u_r3,15,book,3,200,85.17,success,Booking BK-004809 is confirmed.
+1795655007.864,book,book_15u_r3,15,prepare,4,200,36.75,ok,
+1795655007.938,book,book_15u_r3,15,api_search,15,200,33.36,ok,
+1795655007.973,book,book_15u_r3,15,api_search,7,200,58.75,ok,
+1795655007.993,book,book_15u_r3,15,book,4,200,128.8,success,Booking BK-004810 is confirmed.
+1795655008.012,book,book_15u_r3,15,api_search,14,200,77.8,ok,
+1795655008.045,book,book_15u_r3,15,prepare,15,200,107.41,ok,
+1795655008.049,book,book_15u_r3,15,api_search,5,200,89.66,ok,
+1795655008.055,book,book_15u_r3,15,prepare,7,200,82.61,ok,
+1795655008.081,book,book_15u_r3,15,api_search,10,200,106.04,ok,
+1795655008.105,book,book_15u_r3,15,api_search,13,200,87.46,ok,
+1795655008.107,book,book_15u_r3,15,prepare,14,200,95.0,ok,
+1795655008.13,book,book_15u_r3,15,prepare,5,200,80.34,ok,
+1795655008.265,book,book_15u_r3,15,prepare,10,200,183.79,ok,
+1795655008.271,book,book_15u_r3,15,prepare,13,200,165.55,ok,
+1795655008.375,book,book_15u_r3,15,api_search,8,200,106.84,ok,
+1795655008.378,book,book_15u_r3,15,book,15,200,332.81,success,Booking BK-004811 is confirmed.
+1795655008.391,book,book_15u_r3,15,api_search,12,200,96.55,ok,
+1795655008.398,book,book_15u_r3,15,book,7,200,342.71,success,Booking BK-004812 is confirmed.
+1795655008.451,book,book_15u_r3,15,book,14,200,343.81,success,Booking BK-004813 is confirmed.
+1795655008.465,book,book_15u_r3,15,prepare,8,200,89.42,ok,
+1795655008.471,book,book_15u_r3,15,prepare,12,200,79.65,ok,
+1795655008.474,book,book_15u_r3,15,book,5,200,343.72,success,Booking BK-004814 is confirmed.
+1795655008.504,book,book_15u_r3,15,book,13,200,233.62,success,Booking BK-004815 is confirmed.
+1795655008.533,book,book_15u_r3,15,book,10,200,267.44,success,Booking BK-004816 is confirmed.
+1795655008.589,book,book_15u_r3,15,book,8,200,124.16,success,Booking BK-004817 is confirmed.
+1795655008.597,book,book_15u_r3,15,book,12,200,126.62,success,Booking BK-004818 is confirmed.
+1795655008.611,book,book_15u_r3,15,api_search,9,200,36.33,ok,
+1795655008.655,book,book_15u_r3,15,prepare,9,200,44.29,ok,
+1795655008.719,book,book_15u_r3,15,book,9,200,63.23,success,Booking BK-004819 is confirmed.
+1795655008.874,book,book_15u_r3,15,api_search,6,200,28.8,ok,
+1795655008.907,book,book_15u_r3,15,prepare,6,200,33.38,ok,
+1795655008.972,book,book_15u_r3,15,api_search,1,200,45.76,ok,
+1795655008.993,book,book_15u_r3,15,book,6,200,85.59,success,Booking BK-004820 is confirmed.
+1795655009.005,book,book_15u_r3,15,prepare,1,200,32.71,ok,
+1795655009.068,book,book_15u_r3,15,api_search,4,200,63.25,ok,
+1795655009.077,book,book_15u_r3,15,api_search,11,200,59.77,ok,
+1795655009.081,book,book_15u_r3,15,api_search,3,200,49.83,ok,
+1795655009.081,book,book_15u_r3,15,api_search,2,200,49.84,ok,
+1795655009.117,book,book_15u_r3,15,book,1,200,112.34,success,Booking BK-004821 is confirmed.
+1795655009.121,book,book_15u_r3,15,prepare,4,200,52.01,ok,
+1795655009.131,book,book_15u_r3,15,prepare,11,200,54.0,ok,
+1795655009.141,book,book_15u_r3,15,prepare,2,200,59.02,ok,
+1795655009.142,book,book_15u_r3,15,prepare,3,200,61.21,ok,
+1795655009.229,book,book_15u_r3,15,book,4,200,108.32,success,Booking BK-004822 is confirmed.
+1795655009.258,book,book_15u_r3,15,api_search,15,200,43.29,ok,
+1795655009.276,book,book_15u_r3,15,book,2,200,134.85,success,Booking BK-004824 is confirmed.
+1795655009.277,book,book_15u_r3,15,book,11,200,145.34,success,Booking BK-004823 is confirmed.
+1795655009.314,book,book_15u_r3,15,prepare,15,200,56.1,ok,
+1795655009.361,book,book_15u_r3,15,book,3,200,218.84,success,Booking BK-004825 is confirmed.
+1795655009.441,book,book_15u_r3,15,book,15,200,126.22,success,Booking BK-004826 is confirmed.
+1795655009.482,book,book_15u_r3,15,api_search,14,200,21.44,ok,
+1795655009.523,book,book_15u_r3,15,prepare,14,200,40.64,ok,
+1795655009.618,book,book_15u_r3,15,book,14,200,94.23,success,Booking BK-004827 is confirmed.
+1795655009.67,book,book_15u_r3,15,api_search,13,200,20.44,ok,
+1795655009.69,book,book_15u_r3,15,prepare,13,200,19.74,ok,
+1795655009.71,book,book_15u_r3,15,api_search,8,200,17.54,ok,
+1795655009.756,book,book_15u_r3,15,prepare,8,200,45.78,ok,
+1795655009.763,book,book_15u_r3,15,api_search,12,200,51.73,ok,
+1795655009.817,book,book_15u_r3,15,api_search,7,200,106.49,ok,
+1795655009.837,book,book_15u_r3,15,api_search,10,200,112.5,ok,
+1795655009.884,book,book_15u_r3,15,prepare,12,200,120.59,ok,
+1795655009.94,book,book_15u_r3,15,book,13,200,249.58,success,Booking BK-004828 is confirmed.
+1795655009.941,book,book_15u_r3,15,prepare,7,200,123.5,ok,
+1795655009.972,book,book_15u_r3,15,prepare,10,200,134.54,ok,
+1795655010.113,book,book_15u_r3,15,book,8,200,356.14,success,Booking BK-004829 is confirmed.
+1795655010.184,book,book_15u_r3,15,api_search,5,200,120.35,ok,
+1795655010.195,book,book_15u_r3,15,api_search,9,200,85.84,ok,
+1795655010.261,book,book_15u_r3,15,book,12,200,376.97,success,Booking BK-004830 is confirmed.
+1795655010.27,book,book_15u_r3,15,api_search,4,200,113.96,ok,
+1795655010.281,book,book_15u_r3,15,book,10,200,308.7,success,Booking BK-004831 is confirmed.
+1795655010.301,book,book_15u_r3,15,prepare,5,200,116.57,ok,
+1795655010.304,book,book_15u_r3,15,book,7,200,362.48,success,Booking BK-004832 is confirmed.
+1795655010.343,book,book_15u_r3,15,prepare,9,200,145.11,ok,
+1795655010.445,book,book_15u_r3,15,prepare,4,200,174.81,ok,
+1795655010.446,book,book_15u_r3,15,api_search,2,200,153.35,ok,
+1795655010.447,book,book_15u_r3,15,api_search,6,200,173.93,ok,
+1795655010.592,book,book_15u_r3,15,prepare,6,200,144.61,ok,
+1795655010.622,book,book_15u_r3,15,prepare,2,200,176.29,ok,
+1795655010.639,book,book_15u_r3,15,api_search,15,200,142.61,ok,
+1795655010.643,book,book_15u_r3,15,api_search,1,200,166.66,ok,
+1795655010.648,book,book_15u_r3,15,api_search,11,200,125.87,ok,
+1795655010.809,book,book_15u_r3,15,prepare,15,200,170.18,ok,
+1795655010.882,book,book_15u_r3,15,prepare,11,200,234.23,ok,
+1795655010.886,book,book_15u_r3,15,prepare,1,200,241.95,ok,
+1795655010.887,book,book_15u_r3,15,book,5,200,585.34,success,Booking BK-004833 is confirmed.
+1795655011.005,book,book_15u_r3,15,api_search,3,200,158.0,ok,
+1795655011.079,book,book_15u_r3,15,book,4,200,634.25,success,Booking BK-004834 is confirmed.
+1795655011.146,book,book_15u_r3,15,book,6,200,553.74,success,Booking BK-004836 is confirmed.
+1795655011.152,book,book_15u_r3,15,book,2,200,529.42,success,Booking BK-004835 is confirmed.
+1795655011.205,book,book_15u_r3,15,prepare,3,200,200.01,ok,
+1795655011.251,book,book_15u_r3,15,book,9,200,907.62,success,Booking BK-004837 is confirmed.
+1795655011.288,book,book_15u_r3,15,book,15,200,478.8,success,Booking BK-004838 is confirmed.
+1795655011.294,book,book_15u_r3,15,api_search,14,200,134.94,ok,
+1795655011.39,book,book_15u_r3,15,api_search,13,200,142.12,ok,
+1795655011.422,book,book_15u_r3,15,prepare,14,200,127.78,ok,
+1795655011.443,book,book_15u_r3,15,book,1,200,557.12,success,Booking BK-004839 is confirmed.
+1795655011.482,book,book_15u_r3,15,prepare,13,200,91.52,ok,
+1795655011.568,book,book_15u_r3,15,book,3,200,363.19,success,Booking BK-004841 is confirmed.
+1795655011.582,book,book_15u_r3,15,book,11,200,699.78,success,Booking BK-004840 is confirmed.
+1795655011.626,book,book_15u_r3,15,api_search,8,200,142.44,ok,
+1795655011.642,book,book_15u_r3,15,api_search,10,200,123.67,ok,
+1795655011.668,book,book_15u_r3,15,api_search,7,200,110.07,ok,
+1795655011.718,book,book_15u_r3,15,api_search,12,200,127.87,ok,
+1795655011.76,book,book_15u_r3,15,prepare,8,200,133.23,ok,
+1795655011.777,book,book_15u_r3,15,prepare,10,200,135.07,ok,
+1795655011.806,book,book_15u_r3,15,prepare,7,200,137.11,ok,
+1795655011.816,book,book_15u_r3,15,book,14,200,393.57,success,Booking BK-004842 is confirmed.
+1795655011.857,book,book_15u_r3,15,book,13,200,375.07,success,Booking BK-004843 is confirmed.
+1795655011.859,book,book_15u_r3,15,prepare,12,200,140.86,ok,
+1795655011.972,book,book_15u_r3,15,book,8,200,211.85,success,Booking BK-004844 is confirmed.
+1795655011.988,book,book_15u_r3,15,book,7,200,182.64,success,Booking BK-004846 is confirmed.
+1795655011.995,book,book_15u_r3,15,book,10,200,217.21,success,Booking BK-004845 is confirmed.
+1795655012.019,book,book_15u_r3,15,book,12,200,160.43,success,Booking BK-004847 is confirmed.
+1795655012.103,book,book_15u_r3,15,api_search,5,200,16.5,ok,
+1795655012.142,book,book_15u_r3,15,prepare,5,200,38.34,ok,
+1795655012.239,book,book_15u_r3,15,book,5,200,97.07,success,Booking BK-004848 is confirmed.
+1795655012.26,book,book_15u_r3,15,api_search,6,200,22.82,ok,
+1795655012.29,book,book_15u_r3,15,prepare,6,200,29.5,ok,
+1795655012.298,book,book_15u_r3,15,api_search,4,200,45.29,ok,
+1795655012.367,book,book_15u_r3,15,prepare,4,200,68.21,ok,
+1795655012.373,book,book_15u_r3,15,api_search,15,200,65.22,ok,
+1795655012.377,book,book_15u_r3,15,api_search,2,200,59.7,ok,
+1795655012.381,book,book_15u_r3,15,api_search,9,200,73.45,ok,
+1795655012.438,book,book_15u_r3,15,prepare,15,200,64.58,ok,
+1795655012.438,book,book_15u_r3,15,prepare,2,200,61.29,ok,
+1795655012.448,book,book_15u_r3,15,prepare,9,200,66.52,ok,
+1795655012.479,book,book_15u_r3,15,book,6,200,189.39,success,Booking BK-004849 is confirmed.
+1795655012.538,book,book_15u_r3,15,book,4,200,170.87,success,Booking BK-004850 is confirmed.
+1795655012.569,book,book_15u_r3,15,book,2,200,130.25,success,Booking BK-004852 is confirmed.
+1795655012.573,book,book_15u_r3,15,book,15,200,134.72,success,Booking BK-004853 is confirmed.
+1795655012.573,book,book_15u_r3,15,book,9,200,125.07,success,Booking BK-004851 is confirmed.
+1795655012.704,book,book_15u_r3,15,api_search,1,200,53.0,ok,
+1795655012.706,book,book_15u_r3,15,api_search,11,200,45.33,ok,
+1795655012.731,book,book_15u_r3,15,prepare,1,200,26.0,ok,
+1795655012.733,book,book_15u_r3,15,prepare,11,200,26.86,ok,
+1795655012.75,book,book_15u_r3,15,api_search,3,200,18.84,ok,
+1795655012.808,book,book_15u_r3,15,prepare,3,200,58.67,ok,
+1795655012.866,book,book_15u_r3,15,api_search,12,200,31.74,ok,
+1795655012.879,book,book_15u_r3,15,book,1,200,148.65,success,Booking BK-004855 is confirmed.
+1795655012.885,book,book_15u_r3,15,book,11,200,151.65,success,Booking BK-004854 is confirmed.
+1795655012.898,book,book_15u_r3,15,prepare,12,200,31.97,ok,
+1795655012.917,book,book_15u_r3,15,book,3,200,108.81,success,Booking BK-004856 is confirmed.
+1795655012.937,book,book_15u_r3,15,api_search,8,200,41.81,ok,
+1795655012.971,book,book_15u_r3,15,book,12,200,73.4,success,Booking BK-004857 is confirmed.
+1795655012.98,book,book_15u_r3,15,prepare,8,200,42.61,ok,
+1795655013.054,book,book_15u_r3,15,book,8,200,73.3,success,Booking BK-004858 is confirmed.
+1795655013.061,book,book_15u_r3,15,api_search,14,200,38.31,ok,
+1795655013.087,book,book_15u_r3,15,prepare,14,200,26.08,ok,
+1795655013.176,book,book_15u_r3,15,book,14,200,88.31,success,Booking BK-004859 is confirmed.
+1795655013.181,book,book_15u_r3,15,api_search,13,200,44.05,ok,
+1795655013.22,book,book_15u_r3,15,prepare,13,200,38.95,ok,
+1795655013.318,book,book_15u_r3,15,book,13,200,97.46,success,Booking BK-004860 is confirmed.
+1795655013.382,book,book_15u_r3,15,api_search,5,200,48.38,ok,
+1795655013.404,book,book_15u_r3,15,prepare,5,200,21.78,ok,
+1795655013.44,book,book_15u_r3,15,api_search,10,200,47.38,ok,
+1795655013.479,book,book_15u_r3,15,prepare,10,200,39.35,ok,
+1795655013.514,book,book_15u_r3,15,book,5,200,109.56,success,Booking BK-004861 is confirmed.
+1795655013.562,book,book_15u_r3,15,api_search,7,200,18.29,ok,
+1795655013.574,book,book_15u_r3,15,book,10,200,94.95,success,Booking BK-004862 is confirmed.
+1795655013.604,book,book_15u_r3,15,prepare,7,200,42.02,ok,
+1795655013.644,book,book_15u_r3,15,api_search,9,200,43.23,ok,
+1795655013.67,book,book_15u_r3,15,prepare,9,200,25.8,ok,
+1795655013.698,book,book_15u_r3,15,book,7,200,93.53,success,Booking BK-004863 is confirmed.
+1795655013.737,book,book_15u_r3,15,book,9,200,66.88,success,Booking BK-004864 is confirmed.
+1795655013.864,book,book_15u_r3,15,api_search,6,200,26.48,ok,
+1795655013.899,book,book_15u_r3,15,api_search,11,200,36.34,ok,
+1795655013.901,book,book_15u_r3,15,prepare,6,200,36.34,ok,
+1795655013.902,book,book_15u_r3,15,api_search,4,200,48.54,ok,
+1795655013.95,book,book_15u_r3,15,api_search,2,200,63.49,ok,
+1795655013.95,book,book_15u_r3,15,prepare,11,200,51.15,ok,
+1795655013.952,book,book_15u_r3,15,prepare,4,200,50.12,ok,
+1795655014.009,book,book_15u_r3,15,prepare,2,200,58.83,ok,
+1795655014.042,book,book_15u_r3,15,api_search,15,200,60.65,ok,
+1795655014.089,book,book_15u_r3,15,prepare,15,200,47.58,ok,
+1795655014.14,book,book_15u_r3,15,book,6,200,239.25,success,Booking BK-004865 is confirmed.
+1795655014.153,book,book_15u_r3,15,book,11,200,202.89,success,Booking BK-004866 is confirmed.
+1795655014.174,book,book_15u_r3,15,book,4,200,221.45,success,Booking BK-004867 is confirmed.
+1795655014.195,book,book_15u_r3,15,api_search,3,200,107.23,ok,
+1795655014.207,book,book_15u_r3,15,api_search,1,200,67.59,ok,
+1795655014.209,book,book_15u_r3,15,book,2,200,199.58,success,Booking BK-004868 is confirmed.
+1795655014.244,book,book_15u_r3,15,prepare,1,200,37.36,ok,
+1795655014.253,book,book_15u_r3,15,prepare,3,200,57.48,ok,
+1795655014.284,book,book_15u_r3,15,api_search,13,200,47.54,ok,
+1795655014.349,book,book_15u_r3,15,prepare,13,200,65.47,ok,
+1795655014.366,book,book_15u_r3,15,book,15,200,276.43,success,Booking BK-004869 is confirmed.
+1795655014.421,book,book_15u_r3,15,book,1,200,177.06,success,Booking BK-004870 is confirmed.
+1795655014.434,book,book_15u_r3,15,api_search,14,200,62.98,ok,
+1795655014.445,book,book_15u_r3,15,book,3,200,192.1,success,Booking BK-004871 is confirmed.
+1795655014.45,book,book_15u_r3,15,api_search,8,200,39.45,ok,
+1795655014.471,book,book_15u_r3,15,book,13,200,122.03,success,Booking BK-004872 is confirmed.
+1795655014.486,book,book_15u_r3,15,prepare,14,200,51.85,ok,
+1795655014.486,book,book_15u_r3,15,prepare,8,200,36.42,ok,
+1795655014.576,book,book_15u_r3,15,book,14,200,90.11,success,Booking BK-004873 is confirmed.
+1795655014.585,book,book_15u_r3,15,api_search,12,200,40.84,ok,
+1795655014.585,book,book_15u_r3,15,book,8,200,98.78,success,Booking BK-004874 is confirmed.
+1795655014.603,book,book_15u_r3,15,prepare,12,200,18.28,ok,
+1795655014.663,book,book_15u_r3,15,book,12,200,60.13,success,Booking BK-004875 is confirmed.
+1795655014.673,book,book_15u_r3,15,api_search,10,200,37.62,ok,
+1795655014.721,book,book_15u_r3,15,api_search,9,200,50.09,ok,
+1795655014.727,book,book_15u_r3,15,prepare,10,200,53.1,ok,
+1795655014.756,book,book_15u_r3,15,prepare,9,200,34.46,ok,
+1795655014.812,book,book_15u_r3,15,book,10,200,85.03,success,Booking BK-004876 is confirmed.
+1795655014.852,book,book_15u_r3,15,book,9,200,95.94,success,Booking BK-004877 is confirmed.
+1795655014.989,book,book_15u_r3,15,api_search,5,200,35.95,ok,
+1795655015.02,book,book_15u_r3,15,prepare,5,200,30.89,ok,
+1795655015.102,book,book_15u_r3,15,book,5,200,81.02,success,Booking BK-004878 is confirmed.
+1795655015.274,book,book_15u_r3,15,api_search,2,200,36.58,ok,
+1795655015.279,book,book_15u_r3,15,api_search,7,200,26.14,ok,
+1795655015.314,book,book_15u_r3,15,prepare,2,200,40.2,ok,
+1795655015.33,book,book_15u_r3,15,prepare,7,200,51.43,ok,
+1795655015.349,book,book_15u_r3,15,api_search,13,200,57.96,ok,
+1795655015.417,book,book_15u_r3,15,prepare,13,200,67.88,ok,
+1795655015.432,book,book_15u_r3,15,api_search,6,200,63.31,ok,
+1795655015.44,book,book_15u_r3,15,api_search,11,200,65.62,ok,
+1795655015.447,book,book_15u_r3,15,book,2,200,132.38,success,Booking BK-004879 is confirmed.
+1795655015.457,book,book_15u_r3,15,book,7,200,126.98,success,Booking BK-004880 is confirmed.
+1795655015.486,book,book_15u_r3,15,api_search,4,200,60.5,ok,
+1795655015.503,book,book_15u_r3,15,prepare,6,200,71.11,ok,
+1795655015.514,book,book_15u_r3,15,prepare,11,200,73.72,ok,
+1795655015.535,book,book_15u_r3,15,prepare,4,200,48.59,ok,
+1795655015.553,book,book_15u_r3,15,book,13,200,135.43,success,Booking BK-004881 is confirmed.
+1795655015.686,book,book_15u_r3,15,book,11,200,172.41,success,Booking BK-004883 is confirmed.
+1795655015.703,book,book_15u_r3,15,book,6,200,200.11,success,Booking BK-004882 is confirmed.
+1795655015.737,book,book_15u_r3,15,book,4,200,202.24,success,Booking BK-004884 is confirmed.
+1795655015.755,book,book_15u_r3,15,api_search,1,200,43.63,ok,
+1795655015.781,book,book_15u_r3,15,prepare,1,200,25.83,ok,
+1795655015.82,book,book_15u_r3,15,api_search,15,200,26.17,ok,
+1795655015.87,book,book_15u_r3,15,prepare,15,200,50.06,ok,
+1795655015.936,book,book_15u_r3,15,api_search,3,200,49.04,ok,
+1795655015.988,book,book_15u_r3,15,api_search,5,200,69.7,ok,
+1795655015.997,book,book_15u_r3,15,book,1,200,216.35,success,Booking BK-004885 is confirmed.
+1795655016.012,book,book_15u_r3,15,api_search,10,200,94.27,ok,
+1795655016.017,book,book_15u_r3,15,api_search,12,200,92.08,ok,
+1795655016.018,book,book_15u_r3,15,prepare,3,200,81.52,ok,
+1795655016.037,book,book_15u_r3,15,book,15,200,166.78,success,Booking BK-004886 is confirmed.
+1795655016.082,book,book_15u_r3,15,prepare,5,200,93.84,ok,
+1795655016.088,book,book_15u_r3,15,prepare,10,200,75.52,ok,
+1795655016.102,book,book_15u_r3,15,api_search,14,200,85.27,ok,
+1795655016.114,book,book_15u_r3,15,api_search,9,200,92.02,ok,
+1795655016.116,book,book_15u_r3,15,prepare,12,200,98.45,ok,
+1795655016.216,book,book_15u_r3,15,prepare,9,200,101.68,ok,
+1795655016.222,book,book_15u_r3,15,prepare,14,200,120.19,ok,
+1795655016.282,book,book_15u_r3,15,api_search,8,200,123.23,ok,
+1795655016.378,book,book_15u_r3,15,book,3,200,359.92,success,Booking BK-004888 is confirmed.
+1795655016.379,book,book_15u_r3,15,book,5,200,296.69,success,Booking BK-004887 is confirmed.
+1795655016.397,book,book_15u_r3,15,book,10,200,308.83,success,Booking BK-004889 is confirmed.
+1795655016.41,book,book_15u_r3,15,prepare,8,200,127.73,ok,
+1795655016.445,book,book_15u_r3,15,book,9,200,229.38,success,Booking BK-004890 is confirmed.
+1795655016.454,book,book_15u_r3,15,book,14,200,231.44,success,Booking BK-004891 is confirmed.
+1795655016.505,book,book_15u_r3,15,book,12,200,388.38,success,Booking BK-004892 is confirmed.
+1795655016.564,book,book_15u_r3,15,book,8,200,154.19,success,Booking BK-004893 is confirmed.
+1795655016.579,book,book_15u_r3,15,api_search,2,200,36.45,ok,
+1795655016.61,book,book_15u_r3,15,prepare,2,200,31.09,ok,
+1795655016.631,book,book_15u_r3,15,api_search,11,200,30.44,ok,
+1795655016.676,book,book_15u_r3,15,prepare,11,200,44.84,ok,
+1795655016.682,book,book_15u_r3,15,api_search,6,200,76.21,ok,
+1795655016.724,book,book_15u_r3,15,api_search,7,200,58.55,ok,
+1795655016.749,book,book_15u_r3,15,prepare,6,200,66.35,ok,
+1795655016.773,book,book_15u_r3,15,book,2,200,162.31,success,Booking BK-004894 is confirmed.
+1795655016.789,book,book_15u_r3,15,prepare,7,200,64.83,ok,
+1795655016.828,book,book_15u_r3,15,book,11,200,151.48,success,Booking BK-004895 is confirmed.
+1795655016.884,book,book_15u_r3,15,book,6,200,134.93,success,Booking BK-004896 is confirmed.
+1795655016.913,book,book_15u_r3,15,book,7,200,123.65,success,Booking BK-004897 is confirmed.
+1795655016.941,book,book_15u_r3,15,api_search,13,200,53.98,ok,
+1795655016.982,book,book_15u_r3,15,prepare,13,200,40.75,ok,
+1795655017.101,book,book_15u_r3,15,book,13,200,118.08,success,Booking BK-004898 is confirmed.
+1795655017.147,book,book_15u_r3,15,api_search,1,200,41.52,ok,
+1795655017.172,book,book_15u_r3,15,prepare,1,200,25.22,ok,
+1795655017.287,book,book_15u_r3,15,book,1,200,114.51,success,Booking BK-004899 is confirmed.
+1795655017.332,book,book_15u_r3,15,api_search,4,200,56.06,ok,
+1795655017.36,book,book_15u_r3,15,prepare,4,200,28.27,ok,
+1795655017.459,book,book_15u_r3,15,book,4,200,98.48,success,Booking BK-004900 is confirmed.
+1795655017.508,book,book_15u_r3,15,api_search,15,200,42.5,ok,
+1795655017.554,book,book_15u_r3,15,prepare,15,200,45.14,ok,
+1795655017.598,book,book_15u_r3,15,api_search,14,200,34.6,ok,
+1795655017.646,book,book_15u_r3,15,prepare,14,200,47.93,ok,
+1795655017.653,book,book_15u_r3,15,book,15,200,99.05,success,Booking BK-004901 is confirmed.
+1795655017.738,book,book_15u_r3,15,book,14,200,91.63,success,Booking BK-004902 is confirmed.
+1795655017.76,book,book_15u_r3,15,api_search,10,200,47.08,ok,
+1795655017.787,book,book_15u_r3,15,prepare,10,200,27.44,ok,
+1795655017.793,book,book_15u_r3,15,api_search,2,200,44.89,ok,
+1795655017.848,book,book_15u_r3,15,prepare,2,200,55.15,ok,
+1795655017.905,book,book_15u_r3,15,api_search,12,200,42.57,ok,
+1795655017.961,book,book_15u_r3,15,book,10,200,173.31,success,Booking BK-004903 is confirmed.
+1795655017.987,book,book_15u_r3,15,prepare,12,200,82.42,ok,
+1795655018.007,book,book_15u_r3,15,api_search,9,200,73.47,ok,
+1795655018.014,book,book_15u_r3,15,api_search,5,200,72.12,ok,
+1795655018.034,book,book_15u_r3,15,api_search,3,200,63.72,ok,
+1795655018.058,book,book_15u_r3,15,api_search,6,200,52.87,ok,
+1795655018.11,book,book_15u_r3,15,prepare,5,200,96.08,ok,
+1795655018.116,book,book_15u_r3,15,prepare,9,200,108.86,ok,
+1795655018.121,book,book_15u_r3,15,book,2,200,272.8,success,Booking BK-004904 is confirmed.
+1795655018.142,book,book_15u_r3,15,prepare,3,200,107.49,ok,
+1795655018.144,book,book_15u_r3,15,prepare,6,200,85.46,ok,
+1795655018.147,book,book_15u_r3,15,api_search,11,200,95.07,ok,
+1795655018.253,book,book_15u_r3,15,api_search,8,200,100.24,ok,
+1795655018.318,book,book_15u_r3,15,prepare,11,200,170.76,ok,
+1795655018.322,book,book_15u_r3,15,book,12,200,334.58,success,Booking BK-004905 is confirmed.
+1795655018.372,book,book_15u_r3,15,prepare,8,200,118.84,ok,
+1795655018.389,book,book_15u_r3,15,api_search,4,200,106.82,ok,
+1795655018.441,book,book_15u_r3,15,book,5,200,330.54,success,Booking BK-004906 is confirmed.
+1795655018.442,book,book_15u_r3,15,book,9,200,325.69,success,Booking BK-004907 is confirmed.
+1795655018.473,book,book_15u_r3,15,api_search,1,200,109.04,ok,
+1795655018.495,book,book_15u_r3,15,prepare,4,200,105.89,ok,
+1795655018.497,book,book_15u_r3,15,book,6,200,353.19,success,Booking BK-004908 is confirmed.
+1795655018.551,book,book_15u_r3,15,book,3,200,409.09,success,Booking BK-004909 is confirmed.
+1795655018.558,book,book_15u_r3,15,api_search,7,200,50.92,ok,
+1795655018.566,book,book_15u_r3,15,prepare,1,200,92.64,ok,
+1795655018.638,book,book_15u_r3,15,book,11,200,319.47,success,Booking BK-004910 is confirmed.
+1795655018.66,book,book_15u_r3,15,prepare,7,200,102.04,ok,
+1795655018.71,book,book_15u_r3,15,api_search,13,200,73.12,ok,
+1795655018.768,book,book_15u_r3,15,book,8,200,396.18,success,Booking BK-004912 is confirmed.
+1795655018.782,book,book_15u_r3,15,api_search,14,200,113.78,ok,
+1795655018.799,book,book_15u_r3,15,book,4,200,303.41,success,Booking BK-004911 is confirmed.
+1795655018.803,book,book_15u_r3,15,api_search,15,200,94.32,ok,
+1795655018.827,book,book_15u_r3,15,prepare,13,200,117.32,ok,
+1795655018.858,book,book_15u_r3,15,prepare,14,200,75.95,ok,
+1795655018.861,book,book_15u_r3,15,prepare,15,200,57.31,ok,
+1795655018.891,book,book_15u_r3,15,book,1,200,324.92,success,Booking BK-004913 is confirmed.
+1795655018.928,book,book_15u_r3,15,book,7,200,268.5,success,Booking BK-004914 is confirmed.
+1795655018.999,book,book_15u_r3,15,book,13,200,171.63,success,Booking BK-004915 is confirmed.
+1795655019.019,book,book_15u_r3,15,book,15,200,158.08,success,Booking BK-004916 is confirmed.
+1795655019.033,book,book_15u_r3,15,book,14,200,174.89,success,Booking BK-004917 is confirmed.
+1795655019.097,book,book_15u_r3,15,api_search,10,200,45.62,ok,
+1795655019.123,book,book_15u_r3,15,prepare,10,200,25.91,ok,
+1795655019.244,book,book_15u_r3,15,book,10,200,120.72,success,Booking BK-004918 is confirmed.
+1795655019.386,book,book_15u_r3,15,api_search,2,200,26.78,ok,
+1795655019.412,book,book_15u_r3,15,prepare,2,200,25.81,ok,
+1795655019.487,book,book_15u_r3,15,api_search,12,200,26.24,ok,
+1795655019.518,book,book_15u_r3,15,api_search,11,200,63.19,ok,
+1795655019.52,book,book_15u_r3,15,book,2,200,108.27,success,Booking BK-004919 is confirmed.
+1795655019.537,book,book_15u_r3,15,prepare,12,200,49.39,ok,
+1795655019.553,book,book_15u_r3,15,api_search,6,200,32.37,ok,
+1795655019.561,book,book_15u_r3,15,prepare,11,200,42.56,ok,
+1795655019.619,book,book_15u_r3,15,prepare,6,200,65.84,ok,
+1795655019.672,book,book_15u_r3,15,book,12,200,135.18,success,Booking BK-004920 is confirmed.
+1795655019.696,book,book_15u_r3,15,book,11,200,134.67,success,Booking BK-004921 is confirmed.
+1795655019.718,book,book_15u_r3,15,book,6,200,98.78,success,Booking BK-004922 is confirmed.
+1795655019.777,book,book_15u_r3,15,api_search,9,200,34.48,ok,
+1795655019.819,book,book_15u_r3,15,api_search,5,200,68.74,ok,
+1795655019.837,book,book_15u_r3,15,prepare,9,200,59.13,ok,
+1795655019.837,book,book_15u_r3,15,api_search,1,200,49.05,ok,
+1795655019.863,book,book_15u_r3,15,prepare,5,200,43.88,ok,
+1795655019.873,book,book_15u_r3,15,prepare,1,200,35.87,ok,
+1795655019.97,book,book_15u_r3,15,api_search,13,200,43.98,ok,
+1795655020.003,book,book_15u_r3,15,book,9,200,166.45,success,Booking BK-004923 is confirmed.
+1795655020.006,book,book_15u_r3,15,api_search,3,200,66.91,ok,
+1795655020.009,book,book_15u_r3,15,book,1,200,135.56,success,Booking BK-004924 is confirmed.
+1795655020.022,book,book_15u_r3,15,prepare,13,200,52.14,ok,
+1795655020.035,book,book_15u_r3,15,book,5,200,171.53,success,Booking BK-004925 is confirmed.
+1795655020.044,book,book_15u_r3,15,prepare,3,200,37.17,ok,
+1795655020.158,book,book_15u_r3,15,api_search,4,200,89.91,ok,
+1795655020.166,book,book_15u_r3,15,api_search,10,200,69.83,ok,
+1795655020.173,book,book_15u_r3,15,api_search,7,200,63.9,ok,
+1795655020.216,book,book_15u_r3,15,book,13,200,193.87,success,Booking BK-004926 is confirmed.
+1795655020.226,book,book_15u_r3,15,prepare,4,200,67.97,ok,
+1795655020.228,book,book_15u_r3,15,prepare,10,200,62.07,ok,
+1795655020.246,book,book_15u_r3,15,book,3,200,202.41,success,Booking BK-004927 is confirmed.
+1795655020.256,book,book_15u_r3,15,prepare,7,200,82.5,ok,
+1795655020.335,book,book_15u_r3,15,api_search,8,200,62.89,ok,
+1795655020.382,book,book_15u_r3,15,prepare,8,200,47.0,ok,
+1795655020.384,book,book_15u_r3,15,book,4,200,157.25,success,Booking BK-004928 is confirmed.
+1795655020.405,book,book_15u_r3,15,book,10,200,177.08,success,Booking BK-004929 is confirmed.
+1795655020.429,book,book_15u_r3,15,book,7,200,173.05,success,Booking BK-004930 is confirmed.
+1795655020.492,book,book_15u_r3,15,book,8,200,110.37,success,Booking BK-004931 is confirmed.
+1795655020.509,book,book_15u_r3,15,api_search,15,200,27.37,ok,
+1795655020.534,book,book_15u_r3,15,prepare,15,200,24.28,ok,
+1795655020.56,book,book_15u_r3,15,api_search,14,200,49.37,ok,
+1795655020.598,book,book_15u_r3,15,prepare,14,200,37.25,ok,
+1795655020.627,book,book_15u_r3,15,api_search,6,200,47.29,ok,
+1795655020.661,book,book_15u_r3,15,book,15,200,127.36,success,Booking BK-004932 is confirmed.
+1795655020.714,book,book_15u_r3,15,prepare,6,200,87.15,ok,
+1795655020.724,book,book_15u_r3,15,api_search,2,200,27.83,ok,
+1795655020.759,book,book_15u_r3,15,book,14,200,161.53,success,Booking BK-004933 is confirmed.
+1795655020.769,book,book_15u_r3,15,prepare,2,200,44.23,ok,
+1795655020.832,book,book_15u_r3,15,book,6,200,117.23,success,Booking BK-004934 is confirmed.
+1795655020.882,book,book_15u_r3,15,book,2,200,113.26,success,Booking BK-004935 is confirmed.
+1795655020.895,book,book_15u_r3,15,api_search,12,200,40.15,ok,
+1795655020.916,book,book_15u_r3,15,prepare,12,200,20.33,ok,
+1795655020.999,book,book_15u_r3,15,book,12,200,82.43,success,Booking BK-004936 is confirmed.
+1795655021.079,book,book_15u_r3,15,api_search,13,200,40.17,ok,
+1795655021.099,book,book_15u_r3,15,prepare,13,200,19.63,ok,
+1795655021.133,book,book_15u_r3,15,api_search,11,200,36.67,ok,
+1795655021.172,book,book_15u_r3,15,prepare,11,200,38.97,ok,
+1795655021.201,book,book_15u_r3,15,book,13,200,102.54,success,Booking BK-004937 is confirmed.
+1795655021.268,book,book_15u_r3,15,book,11,200,95.14,success,Booking BK-004938 is confirmed.
+1795655021.383,book,book_15u_r3,15,api_search,10,200,23.05,ok,
+1795655021.394,book,book_15u_r3,15,api_search,1,200,26.66,ok,
+1795655021.406,book,book_15u_r3,15,prepare,10,200,22.93,ok,
+1795655021.429,book,book_15u_r3,15,prepare,1,200,35.41,ok,
+1795655021.562,book,book_15u_r3,15,book,10,200,155.96,success,Booking BK-004940 is confirmed.
+1795655021.568,book,book_15u_r3,15,api_search,5,200,72.43,ok,
+1795655021.576,book,book_15u_r3,15,book,1,200,146.57,success,Booking BK-004939 is confirmed.
+1795655021.587,book,book_15u_r3,15,api_search,9,200,73.45,ok,
+1795655021.608,book,book_15u_r3,15,api_search,3,200,36.0,ok,
+1795655021.609,book,book_15u_r3,15,prepare,5,200,41.18,ok,
+1795655021.636,book,book_15u_r3,15,prepare,9,200,48.52,ok,
+1795655021.648,book,book_15u_r3,15,prepare,3,200,40.47,ok,
+1795655021.756,book,book_15u_r3,15,api_search,14,200,54.44,ok,
+1795655021.771,book,book_15u_r3,15,book,5,200,162.1,success,Booking BK-004941 is confirmed.
+1795655021.781,book,book_15u_r3,15,api_search,4,200,62.71,ok,
+1795655021.788,book,book_15u_r3,15,book,9,200,151.87,success,Booking BK-004942 is confirmed.
+1795655021.788,book,book_15u_r3,15,api_search,7,200,54.85,ok,
+1795655021.804,book,book_15u_r3,15,prepare,14,200,48.59,ok,
+1795655021.833,book,book_15u_r3,15,book,3,200,184.13,success,Booking BK-004943 is confirmed.
+1795655021.848,book,book_15u_r3,15,prepare,7,200,59.38,ok,
+1795655021.849,book,book_15u_r3,15,prepare,4,200,68.24,ok,
+1795655021.955,book,book_15u_r3,15,book,14,200,149.93,success,Booking BK-004944 is confirmed.
+1795655022.009,book,book_15u_r3,15,api_search,6,200,45.28,ok,
+1795655022.035,book,book_15u_r3,15,book,4,200,185.28,success,Booking BK-004945 is confirmed.
+1795655022.063,book,book_15u_r3,15,prepare,6,200,53.96,ok,
+1795655022.087,book,book_15u_r3,15,api_search,8,200,68.79,ok,
+1795655022.094,book,book_15u_r3,15,book,7,200,246.45,success,Booking BK-004946 is confirmed.
+1795655022.112,book,book_15u_r3,15,api_search,13,200,42.01,ok,
+1795655022.123,book,book_15u_r3,15,prepare,8,200,36.38,ok,
+1795655022.184,book,book_15u_r3,15,prepare,13,200,71.13,ok,
+1795655022.279,book,book_15u_r3,15,book,6,200,215.28,success,Booking BK-004947 is confirmed.
+1795655022.353,book,book_15u_r3,15,book,8,200,229.34,success,Booking BK-004948 is confirmed.
+1795655022.355,book,book_15u_r3,15,api_search,15,200,99.19,ok,
+1795655022.367,book,book_15u_r3,15,api_search,12,200,102.69,ok,
+1795655022.396,book,book_15u_r3,15,prepare,15,200,40.84,ok,
+1795655022.418,book,book_15u_r3,15,prepare,12,200,51.45,ok,
+1795655022.432,book,book_15u_r3,15,book,13,200,247.81,success,Booking BK-004949 is confirmed.
+1795655022.458,book,book_15u_r3,15,api_search,2,200,52.05,ok,
+1795655022.502,book,book_15u_r3,15,prepare,2,200,43.53,ok,
+1795655022.544,book,book_15u_r3,15,book,15,200,148.2,success,Booking BK-004950 is confirmed.
+1795655022.551,book,book_15u_r3,15,book,12,200,132.17,success,Booking BK-004951 is confirmed.
+1795655022.583,book,book_15u_r3,15,book,2,200,81.58,success,Booking BK-004952 is confirmed.
+1795655022.601,book,book_15u_r3,15,api_search,1,200,30.7,ok,
+1795655022.606,book,book_15u_r3,15,api_search,11,200,32.73,ok,
+1795655022.626,book,book_15u_r3,15,prepare,1,200,24.87,ok,
+1795655022.636,book,book_15u_r3,15,prepare,11,200,29.28,ok,
+1795655022.719,book,book_15u_r3,15,book,11,200,82.55,success,Booking BK-004954 is confirmed.
+1795655022.719,book,book_15u_r3,15,book,1,200,92.77,success,Booking BK-004953 is confirmed.
+1795655022.788,book,book_15u_r3,15,api_search,9,200,36.24,ok,
+1795655022.805,book,book_15u_r3,15,prepare,9,200,17.24,ok,
+1795655022.832,book,book_15u_r3,15,api_search,10,200,27.32,ok,
+1795655022.878,book,book_15u_r3,15,prepare,10,200,45.85,ok,
+1795655022.931,book,book_15u_r3,15,book,9,200,125.72,success,Booking BK-004955 is confirmed.
+1795655022.99,book,book_15u_r3,15,book,10,200,111.47,success,Booking BK-004956 is confirmed.
+1795655023.197,book,book_15u_r3,15,api_search,3,200,35.83,ok,
+1795655023.213,book,book_15u_r3,15,api_search,6,200,38.22,ok,
+1795655023.22,book,book_15u_r3,15,prepare,3,200,22.79,ok,
+1795655023.241,book,book_15u_r3,15,api_search,5,200,34.47,ok,
+1795655023.257,book,book_15u_r3,15,prepare,6,200,44.52,ok,
+1795655023.281,book,book_15u_r3,15,prepare,5,200,39.3,ok,
+1795655023.35,book,book_15u_r3,15,book,3,200,129.93,success,Booking BK-004957 is confirmed.
+1795655023.359,book,book_15u_r3,15,api_search,7,200,65.02,ok,
+1795655023.397,book,book_15u_r3,15,api_search,14,200,32.32,ok,
+1795655023.408,book,book_15u_r3,15,prepare,7,200,48.53,ok,
+1795655023.426,book,book_15u_r3,15,book,6,200,168.39,success,Booking BK-004958 is confirmed.
+1795655023.431,book,book_15u_r3,15,book,5,200,150.03,success,Booking BK-004959 is confirmed.
+1795655023.453,book,book_15u_r3,15,prepare,14,200,56.28,ok,
+1795655023.514,book,book_15u_r3,15,api_search,8,200,56.71,ok,
+1795655023.536,book,book_15u_r3,15,api_search,4,200,24.76,ok,
+1795655023.55,book,book_15u_r3,15,book,7,200,141.99,success,Booking BK-004960 is confirmed.
+1795655023.566,book,book_15u_r3,15,prepare,8,200,51.41,ok,
+1795655023.582,book,book_15u_r3,15,prepare,4,200,45.55,ok,
+1795655023.681,book,book_15u_r3,15,book,14,200,227.28,success,Booking BK-004961 is confirmed.
+1795655023.684,book,book_15u_r3,15,book,4,200,102.22,success,Booking BK-004963 is confirmed.
+1795655023.688,book,book_15u_r3,15,book,8,200,121.59,success,Booking BK-004962 is confirmed.
+1795655023.703,book,book_15u_r3,15,api_search,2,200,19.7,ok,
+1795655023.722,book,book_15u_r3,15,prepare,2,200,18.82,ok,
+1795655023.777,book,book_15u_r3,15,api_search,11,200,52.28,ok,
+1795655023.8,book,book_15u_r3,15,prepare,11,200,22.6,ok,
+1795655023.817,book,book_15u_r3,15,book,2,200,95.09,success,Booking BK-004964 is confirmed.
+1795655023.857,book,book_15u_r3,15,api_search,15,200,57.16,ok,
+1795655023.861,book,book_15u_r3,15,api_search,13,200,46.47,ok,
+1795655023.91,book,book_15u_r3,15,book,11,200,109.19,success,Booking BK-004965 is confirmed.
+1795655023.916,book,book_15u_r3,15,prepare,13,200,53.97,ok,
+1795655023.92,book,book_15u_r3,15,prepare,15,200,62.94,ok,
+1795655023.999,book,book_15u_r3,15,book,15,200,79.06,success,Booking BK-004967 is confirmed.
+1795655024.006,book,book_15u_r3,15,book,13,200,89.96,success,Booking BK-004966 is confirmed.
+1795655024.053,book,book_15u_r3,15,api_search,12,200,38.6,ok,
+1795655024.102,book,book_15u_r3,15,prepare,12,200,48.49,ok,
+1795655024.171,book,book_15u_r3,15,book,12,200,68.7,success,Booking BK-004968 is confirmed.
+1795655024.248,book,book_15u_r3,15,api_search,10,200,33.97,ok,
+1795655024.296,book,book_15u_r3,15,prepare,10,200,47.97,ok,
+1795655024.32,book,book_15u_r3,15,api_search,9,200,39.28,ok,
+1795655024.346,book,book_15u_r3,15,api_search,1,200,46.76,ok,
+1795655024.356,book,book_15u_r3,15,prepare,9,200,36.32,ok,
+1795655024.384,book,book_15u_r3,15,book,10,200,87.9,success,Booking BK-004969 is confirmed.
+1795655024.41,book,book_15u_r3,15,prepare,1,200,63.41,ok,
+1795655024.446,book,book_15u_r3,15,api_search,3,200,28.86,ok,
+1795655024.487,book,book_15u_r3,15,api_search,5,200,61.75,ok,
+1795655024.522,book,book_15u_r3,15,book,9,200,165.27,success,Booking BK-004970 is confirmed.
+1795655024.533,book,book_15u_r3,15,prepare,3,200,87.6,ok,
+1795655024.546,book,book_15u_r3,15,api_search,7,200,80.96,ok,
+1795655024.554,book,book_15u_r3,15,prepare,5,200,66.71,ok,
+1795655024.569,book,book_15u_r3,15,book,1,200,158.42,success,Booking BK-004971 is confirmed.
+1795655024.613,book,book_15u_r3,15,api_search,6,200,53.22,ok,
+1795655024.631,book,book_15u_r3,15,prepare,7,200,84.48,ok,
+1795655024.66,book,book_15u_r3,15,prepare,6,200,46.73,ok,
+1795655024.682,book,book_15u_r3,15,book,3,200,148.38,success,Booking BK-004972 is confirmed.
+1795655024.72,book,book_15u_r3,15,book,5,200,165.82,success,Booking BK-004973 is confirmed.
+1795655024.779,book,book_15u_r3,15,book,7,200,148.28,success,Booking BK-004974 is confirmed.
+1795655024.804,book,book_15u_r3,15,book,6,200,143.9,success,Booking BK-004975 is confirmed.
+1795655025.035,book,book_15u_r3,15,api_search,11,200,27.31,ok,
+1795655025.069,book,book_15u_r3,15,prepare,11,200,34.53,ok,
+1795655025.087,book,book_15u_r3,15,api_search,4,200,40.05,ok,
+1795655025.126,book,book_15u_r3,15,prepare,4,200,38.85,ok,
+1795655025.143,book,book_15u_r3,15,api_search,14,200,50.82,ok,
+1795655025.174,book,book_15u_r3,15,prepare,14,200,31.45,ok,
+1795655025.182,book,book_15u_r3,15,book,11,200,112.4,success,Booking BK-004976 is confirmed.
+1795655025.313,book,book_15u_r3,15,api_search,2,200,48.44,ok,
+1795655025.339,book,book_15u_r3,15,api_search,8,200,72.3,ok,
+1795655025.344,book,book_15u_r3,15,book,4,200,217.64,success,Booking BK-004977 is confirmed.
+1795655025.349,book,book_15u_r3,15,book,14,200,174.86,success,Booking BK-004978 is confirmed.
+1795655025.364,book,book_15u_r3,15,prepare,2,200,51.31,ok,
+1795655025.376,book,book_15u_r3,15,prepare,8,200,37.52,ok,
+1795655025.445,book,book_15u_r3,15,api_search,13,200,38.5,ok,
+1795655025.472,book,book_15u_r3,15,api_search,12,200,39.23,ok,
+1795655025.492,book,book_15u_r3,15,book,2,200,127.03,success,Booking BK-004979 is confirmed.
+1795655025.498,book,book_15u_r3,15,prepare,13,200,52.34,ok,
+1795655025.504,book,book_15u_r3,15,api_search,9,200,49.9,ok,
+1795655025.526,book,book_15u_r3,15,book,8,200,149.75,success,Booking BK-004980 is confirmed.
+1795655025.531,book,book_15u_r3,15,prepare,12,200,59.12,ok,
+1795655025.553,book,book_15u_r3,15,prepare,9,200,49.24,ok,
+1795655025.593,book,book_15u_r3,15,api_search,15,200,51.72,ok,
+1795655025.668,book,book_15u_r3,15,book,13,200,169.76,success,Booking BK-004981 is confirmed.
+1795655025.672,book,book_15u_r3,15,prepare,15,200,79.29,ok,
+1795655025.673,book,book_15u_r3,15,book,12,200,141.66,success,Booking BK-004982 is confirmed.
+1795655025.678,book,book_15u_r3,15,api_search,10,200,83.68,ok,
+1795655025.69,book,book_15u_r3,15,book,9,200,136.73,success,Booking BK-004983 is confirmed.
+1795655025.724,book,book_15u_r3,15,prepare,10,200,45.72,ok,
+1795655025.805,book,book_15u_r3,15,book,10,200,81.27,success,Booking BK-004985 is confirmed.
+1795655025.814,book,book_15u_r3,15,book,15,200,141.71,success,Booking BK-004984 is confirmed.
+1795655025.815,book,book_15u_r3,15,api_search,3,200,51.02,ok,
+1795655025.839,book,book_15u_r3,15,prepare,3,200,24.14,ok,
+1795655025.918,book,book_15u_r3,15,api_search,1,200,39.24,ok,
+1795655025.943,book,book_15u_r3,15,prepare,1,200,24.78,ok,
+1795655025.951,book,book_15u_r3,15,book,3,200,112.1,success,Booking BK-004986 is confirmed.
+1795655026.046,book,book_15u_r3,15,book,1,200,103.01,success,Booking BK-004987 is confirmed.
+1795655026.221,book,book_15u_r3,15,api_search,5,200,24.21,ok,
+1795655026.242,book,book_15u_r3,15,prepare,5,200,20.48,ok,
+1795655026.316,book,book_15u_r3,15,book,5,200,73.89,success,Booking BK-004988 is confirmed.
+1795655026.337,book,book_15u_r3,15,api_search,4,200,47.65,ok,
+1795655026.357,book,book_15u_r3,15,prepare,4,200,19.41,ok,
+1795655026.406,book,book_15u_r3,15,api_search,7,200,56.87,ok,
+1795655026.423,book,book_15u_r3,15,api_search,6,200,52.49,ok,
+1795655026.443,book,book_15u_r3,15,prepare,7,200,36.86,ok,
+1795655026.453,book,book_15u_r3,15,prepare,6,200,30.28,ok,
+1795655026.494,book,book_15u_r3,15,book,4,200,136.96,success,Booking BK-004989 is confirmed.
+1795655026.548,book,book_15u_r3,15,api_search,2,200,61.32,ok,
+1795655026.579,book,book_15u_r3,15,api_search,13,200,50.08,ok,
+1795655026.615,book,book_15u_r3,15,prepare,2,200,67.15,ok,
+1795655026.631,book,book_15u_r3,15,book,7,200,187.57,success,Booking BK-004991 is confirmed.
+1795655026.658,book,book_15u_r3,15,api_search,14,200,93.48,ok,
+1795655026.673,book,book_15u_r3,15,prepare,13,200,93.68,ok,
+1795655026.674,book,book_15u_r3,15,api_search,12,200,69.28,ok,
+1795655026.675,book,book_15u_r3,15,book,6,200,221.97,success,Booking BK-004990 is confirmed.
+1795655026.718,book,book_15u_r3,15,api_search,15,200,75.2,ok,
+1795655026.761,book,book_15u_r3,15,prepare,14,200,102.77,ok,
+1795655026.764,book,book_15u_r3,15,prepare,12,200,89.24,ok,
+1795655026.802,book,book_15u_r3,15,api_search,10,200,80.63,ok,
+1795655026.825,book,book_15u_r3,15,prepare,15,200,106.91,ok,
+1795655026.836,book,book_15u_r3,15,api_search,11,200,75.13,ok,
+1795655026.887,book,book_15u_r3,15,prepare,10,200,84.83,ok,
+1795655026.912,book,book_15u_r3,15,book,2,200,296.51,success,Booking BK-004992 is confirmed.
+1795655026.94,book,book_15u_r3,15,api_search,9,200,92.92,ok,
+1795655026.945,book,book_15u_r3,15,prepare,11,200,108.9,ok,
+1795655027.01,book,book_15u_r3,15,book,12,200,245.84,success,Booking BK-004993 is confirmed.
+1795655027.027,book,book_15u_r3,15,prepare,9,200,87.26,ok,
+1795655027.036,book,book_15u_r3,15,api_search,8,200,76.42,ok,
+1795655027.077,book,book_15u_r3,15,book,14,200,315.46,success,Booking BK-004994 is confirmed.
+1795655027.096,book,book_15u_r3,15,api_search,3,200,114.89,ok,
+1795655027.122,book,book_15u_r3,15,prepare,8,200,85.68,ok,
+1795655027.133,book,book_15u_r3,15,book,15,200,307.61,success,Booking BK-004995 is confirmed.
+1795655027.145,book,book_15u_r3,15,book,13,200,471.89,success,Booking BK-004996 is confirmed.
+1795655027.164,book,book_15u_r3,15,prepare,3,200,68.34,ok,
+1795655027.198,book,book_15u_r3,15,book,10,200,310.62,success,Booking BK-004997 is confirmed.
+1795655027.241,book,book_15u_r3,15,book,11,200,295.76,success,Booking BK-004998 is confirmed.
+1795655027.268,book,book_15u_r3,15,book,9,200,240.82,success,Booking BK-004999 is confirmed.
+1795655027.304,book,book_15u_r3,15,book,8,200,181.77,success,Booking BK-005000 is confirmed.
+1795655027.314,book,book_15u_r3,15,book,3,200,149.83,success,Booking BK-005001 is confirmed.
+1795655027.619,book,book_15u_r3,15,api_search,4,200,39.35,ok,
+1795655027.621,book,book_15u_r3,15,api_search,5,200,41.83,ok,
+1795655027.641,book,book_15u_r3,15,prepare,4,200,21.65,ok,
+1795655027.652,book,book_15u_r3,15,prepare,5,200,31.47,ok,
+1795655027.685,book,book_15u_r3,15,api_search,1,200,39.98,ok,
+1795655027.734,book,book_15u_r3,15,prepare,1,200,48.87,ok,
+1795655027.756,book,book_15u_r3,15,book,4,200,114.81,success,Booking BK-005002 is confirmed.
+1795655027.822,book,book_15u_r3,15,api_search,7,200,57.54,ok,
+1795655027.887,book,book_15u_r3,15,book,5,200,234.58,success,Booking BK-005003 is confirmed.
+1795655027.888,book,book_15u_r3,15,book,1,200,154.2,success,Booking BK-005004 is confirmed.
+1795655027.895,book,book_15u_r3,15,prepare,7,200,73.24,ok,
+1795655027.995,book,book_15u_r3,15,api_search,12,200,23.88,ok,
+1795655028.002,book,book_15u_r3,15,book,7,200,106.61,success,Booking BK-005005 is confirmed.
+1795655028.037,book,book_15u_r3,15,prepare,12,200,42.14,ok,
+1795655028.117,book,book_15u_r3,15,book,12,200,79.36,success,Booking BK-005006 is confirmed.
+1795655028.153,book,book_15u_r3,15,api_search,6,200,22.08,ok,
+1795655028.216,book,book_15u_r3,15,prepare,6,200,63.54,ok,
+1795655028.217,book,book_15u_r3,15,api_search,3,200,67.9,ok,
+1795655028.217,book,book_15u_r3,15,api_search,9,200,69.86,ok,
+1795655028.242,book,book_15u_r3,15,api_search,2,200,36.74,ok,
+1795655028.258,book,book_15u_r3,15,prepare,3,200,41.65,ok,
+1795655028.297,book,book_15u_r3,15,prepare,9,200,80.11,ok,
+1795655028.306,book,book_15u_r3,15,prepare,2,200,64.21,ok,
+1795655028.354,book,book_15u_r3,15,api_search,13,200,59.59,ok,
+1795655028.414,book,book_15u_r3,15,book,6,200,197.76,success,Booking BK-005007 is confirmed.
+1795655028.443,book,book_15u_r3,15,prepare,13,200,89.37,ok,
+1795655028.451,book,book_15u_r3,15,api_search,10,200,91.23,ok,
+1795655028.466,book,book_15u_r3,15,book,3,200,207.6,success,Booking BK-005008 is confirmed.
+1795655028.501,book,book_15u_r3,15,prepare,10,200,50.83,ok,
+1795655028.626,book,book_15u_r3,15,api_search,14,200,68.04,ok,
+1795655028.63,book,book_15u_r3,15,book,13,200,186.59,success,Booking BK-005009 is confirmed.
+1795655028.631,book,book_15u_r3,15,book,9,200,333.77,success,Booking BK-005010 is confirmed.
+1795655028.661,book,book_15u_r3,15,book,10,200,159.65,success,Booking BK-005011 is confirmed.
+1795655028.676,book,book_15u_r3,15,prepare,14,200,49.77,ok,
+1795655028.709,book,book_15u_r3,15,api_search,15,200,42.31,ok,
+1795655028.786,book,book_15u_r3,15,api_search,1,200,59.3,ok,
+1795655028.787,book,book_15u_r3,15,prepare,15,200,77.49,ok,
+1795655028.787,book,book_15u_r3,15,book,2,200,480.71,success,Booking BK-005012 is confirmed.
+1795655028.79,book,book_15u_r3,15,api_search,11,200,67.98,ok,
+1795655028.842,book,book_15u_r3,15,prepare,11,200,51.88,ok,
+1795655028.849,book,book_15u_r3,15,book,14,200,171.98,success,Booking BK-005013 is confirmed.
+1795655028.855,book,book_15u_r3,15,prepare,1,200,68.78,ok,
+1795655028.897,book,book_15u_r3,15,api_search,8,200,59.54,ok,
+1795655028.948,book,book_15u_r3,15,prepare,8,200,50.67,ok,
+1795655028.966,book,book_15u_r3,15,book,15,200,179.25,success,Booking BK-005014 is confirmed.
+1795655029.012,book,book_15u_r3,15,book,1,200,156.48,success,Booking BK-005015 is confirmed.
+1795655029.041,book,book_15u_r3,15,book,11,200,198.31,success,Booking BK-005016 is confirmed.
+1795655029.101,book,book_15u_r3,15,book,8,200,153.23,success,Booking BK-005017 is confirmed.
+1795655029.252,book,book_15u_r3,15,api_search,4,200,24.83,ok,
+1795655029.254,book,book_15u_r3,15,api_search,5,200,22.93,ok,
+1795655029.287,book,book_15u_r3,15,prepare,5,200,32.16,ok,
+1795655029.3,book,book_15u_r3,15,api_search,7,200,42.3,ok,
+1795655029.3,book,book_15u_r3,15,prepare,4,200,48.57,ok,
+1795655029.368,book,book_15u_r3,15,prepare,7,200,67.78,ok,
+1795655029.37,book,book_15u_r3,15,api_search,12,200,49.47,ok,
+1795655029.413,book,book_15u_r3,15,prepare,12,200,42.45,ok,
+1795655029.444,book,book_15u_r3,15,book,5,200,157.53,success,Booking BK-005018 is confirmed.
+1795655029.445,book,book_15u_r3,15,book,4,200,144.62,success,Booking BK-005019 is confirmed.
+1795655029.487,book,book_15u_r3,15,book,7,200,119.07,success,Booking BK-005020 is confirmed.
+1795655029.519,book,book_15u_r3,15,book,12,200,106.17,success,Booking BK-005021 is confirmed.
+1795655029.577,book,book_15u_r3,15,api_search,10,200,22.01,ok,
+1795655029.621,book,book_15u_r3,15,prepare,10,200,43.74,ok,
+1795655029.653,book,book_15u_r3,15,api_search,3,200,47.77,ok,
+1795655029.686,book,book_15u_r3,15,api_search,13,200,31.81,ok,
+1795655029.711,book,book_15u_r3,15,prepare,3,200,57.78,ok,
+1795655029.711,book,book_15u_r3,15,api_search,6,200,61.75,ok,
+1795655029.724,book,book_15u_r3,15,prepare,13,200,38.14,ok,
+1795655029.745,book,book_15u_r3,15,book,10,200,123.64,success,Booking BK-005022 is confirmed.
+1795655029.77,book,book_15u_r3,15,prepare,6,200,58.34,ok,
+1795655029.854,book,book_15u_r3,15,book,3,200,142.68,success,Booking BK-005023 is confirmed.
+1795655029.864,book,book_15u_r3,15,book,13,200,139.24,success,Booking BK-005024 is confirmed.
+1795655029.873,book,book_15u_r3,15,book,6,200,102.84,success,Booking BK-005025 is confirmed.
+1795655029.95,book,book_15u_r3,15,api_search,9,200,28.31,ok,
+1795655029.996,book,book_15u_r3,15,prepare,9,200,46.4,ok,
+1795655030.029,book,book_15u_r3,15,api_search,15,200,22.97,ok,
+1795655030.068,book,book_15u_r3,15,prepare,15,200,38.8,ok,
+1795655030.085,book,book_15u_r3,15,api_search,8,200,52.08,ok,
+1795655030.14,book,book_15u_r3,15,api_search,11,200,50.41,ok,
+1795655030.148,book,book_15u_r3,15,api_search,2,200,65.3,ok,
+1795655030.159,book,book_15u_r3,15,prepare,8,200,74.04,ok,
+1795655030.204,book,book_15u_r3,15,book,9,200,207.75,success,Booking BK-005026 is confirmed.
+1795655030.207,book,book_15u_r3,15,prepare,2,200,59.57,ok,
+1795655030.209,book,book_15u_r3,15,prepare,11,200,68.22,ok,
+1795655030.273,book,book_15u_r3,15,book,15,200,204.48,success,Booking BK-005027 is confirmed.
+1795655030.336,book,book_15u_r3,15,book,8,200,176.29,success,Booking BK-005028 is confirmed.
+1795655030.348,book,book_15u_r3,15,api_search,1,200,51.11,ok,
+1795655030.369,book,book_15u_r3,15,book,2,200,161.39,success,Booking BK-005030 is confirmed.
+1795655030.369,book,book_15u_r3,15,book,11,200,160.7,success,Booking BK-005029 is confirmed.
+1795655030.395,book,book_15u_r3,15,prepare,1,200,47.02,ok,
+1795655030.43,book,book_15u_r3,15,api_search,14,200,39.64,ok,
+1795655030.464,book,book_15u_r3,15,prepare,14,200,33.43,ok,
+1795655030.523,book,book_15u_r3,15,book,1,200,126.98,success,Booking BK-005031 is confirmed.
+1795655030.59,book,book_15u_r3,15,book,14,200,125.51,success,Booking BK-005032 is confirmed.
+1795655030.668,book,book_15u_r3,15,api_search,7,200,44.15,ok,
+1795655030.669,book,book_15u_r3,15,api_search,12,200,47.23,ok,
+1795655030.68,book,book_15u_r3,15,api_search,5,200,39.88,ok,
+1795655030.695,book,book_15u_r3,15,prepare,7,200,26.87,ok,
+1795655030.713,book,book_15u_r3,15,prepare,12,200,44.06,ok,
+1795655030.732,book,book_15u_r3,15,prepare,5,200,52.25,ok,
+1795655030.786,book,book_15u_r3,15,api_search,4,200,57.56,ok,
+1795655030.834,book,book_15u_r3,15,prepare,4,200,48.26,ok,
+1795655030.867,book,book_15u_r3,15,book,5,200,134.3,success,Booking BK-005035 is confirmed.
+1795655030.88,book,book_15u_r3,15,book,12,200,166.48,success,Booking BK-005034 is confirmed.
+1795655030.881,book,book_15u_r3,15,api_search,3,200,58.38,ok,
+1795655030.885,book,book_15u_r3,15,book,7,200,189.65,success,Booking BK-005033 is confirmed.
+1795655030.919,book,book_15u_r3,15,prepare,3,200,37.58,ok,
+1795655030.958,book,book_15u_r3,15,book,4,200,123.43,success,Booking BK-005036 is confirmed.
+1795655030.963,book,book_15u_r3,15,api_search,13,200,41.4,ok,
+1795655030.995,book,book_15u_r3,15,prepare,13,200,32.14,ok,
+1795655031.01,book,book_15u_r3,15,book,3,200,90.85,success,Booking BK-005037 is confirmed.
+1795655031.095,book,book_15u_r3,15,book,13,200,99.25,success,Booking BK-005038 is confirmed.
+1795655031.114,book,book_15u_r3,15,api_search,10,200,36.47,ok,
+1795655031.162,book,book_15u_r3,15,prepare,10,200,47.65,ok,
+1795655031.211,book,book_15u_r3,15,api_search,6,200,41.73,ok,
+1795655031.234,book,book_15u_r3,15,prepare,6,200,23.03,ok,
+1795655031.263,book,book_15u_r3,15,book,10,200,101.39,success,Booking BK-005039 is confirmed.
+1795655031.277,book,book_15u_r3,15,api_search,9,200,63.2,ok,
+1795655031.293,book,book_15u_r3,15,api_search,8,200,51.62,ok,
+1795655031.313,book,book_15u_r3,15,prepare,9,200,35.61,ok,
+1795655031.333,book,book_15u_r3,15,prepare,8,200,39.5,ok,
+1795655031.35,book,book_15u_r3,15,book,6,200,115.89,success,Booking BK-005040 is confirmed.
+1795655031.449,book,book_15u_r3,15,book,8,200,116.64,success,Booking BK-005042 is confirmed.
+1795655031.461,book,book_15u_r3,15,book,9,200,148.28,success,Booking BK-005041 is confirmed.
+1795655031.555,book,book_15u_r3,15,api_search,2,200,47.6,ok,
+1795655031.576,book,book_15u_r3,15,prepare,2,200,20.74,ok,
+1795655031.636,book,book_15u_r3,15,api_search,1,200,50.67,ok,
+1795655031.645,book,book_15u_r3,15,api_search,14,200,53.12,ok,
+1795655031.691,book,book_15u_r3,15,book,2,200,114.66,success,Booking BK-005043 is confirmed.
+1795655031.696,book,book_15u_r3,15,prepare,14,200,51.52,ok,
+1795655031.697,book,book_15u_r3,15,prepare,1,200,60.97,ok,
+1795655031.793,book,book_15u_r3,15,book,1,200,95.85,success,Booking BK-005045 is confirmed.
+1795655031.793,book,book_15u_r3,15,book,14,200,96.91,success,Booking BK-005044 is confirmed.
+1795655031.811,book,book_15u_r3,15,api_search,11,200,40.96,ok,
+1795655031.834,book,book_15u_r3,15,prepare,11,200,23.25,ok,
+1795655031.844,book,book_15u_r3,15,api_search,15,200,27.07,ok,
+1795655031.881,book,book_15u_r3,15,prepare,15,200,36.91,ok,
+1795655031.931,book,book_15u_r3,15,book,11,200,96.52,success,Booking BK-005046 is confirmed.
+1795655031.971,book,book_15u_r3,15,book,15,200,90.2,success,Booking BK-005047 is confirmed.
+1795655032.094,book,book_15u_r3,15,api_search,7,200,49.22,ok,
+1795655032.096,book,book_15u_r3,15,api_search,12,200,54.85,ok,
+1795655032.14,book,book_15u_r3,15,prepare,7,200,45.74,ok,
+1795655032.14,book,book_15u_r3,15,prepare,12,200,43.74,ok,
+1795655032.275,book,book_15u_r3,15,api_search,13,200,62.31,ok,
+1795655032.309,book,book_15u_r3,15,prepare,13,200,33.22,ok,
+1795655032.317,book,book_15u_r3,15,book,7,200,177.76,success,Booking BK-005048 is confirmed.
+1795655032.375,book,book_15u_r3,15,api_search,4,200,54.2,ok,
+1795655032.42,book,book_15u_r3,15,prepare,4,200,44.72,ok,
+1795655032.471,book,book_15u_r3,15,book,12,200,331.0,success,Booking BK-005049 is confirmed.
+1795655032.497,book,book_15u_r3,15,book,13,200,188.29,success,Booking BK-005050 is confirmed.
+1795655032.514,book,book_15u_r3,15,api_search,8,200,62.63,ok,
+1795655032.543,book,book_15u_r3,15,api_search,5,200,76.22,ok,
+1795655032.594,book,book_15u_r3,15,api_search,10,200,60.83,ok,
+1795655032.604,book,book_15u_r3,15,api_search,2,200,66.73,ok,
+1795655032.604,book,book_15u_r3,15,api_search,9,200,99.67,ok,
+1795655032.607,book,book_15u_r3,15,prepare,8,200,93.14,ok,
+1795655032.609,book,book_15u_r3,15,api_search,3,200,73.88,ok,
+1795655032.634,book,book_15u_r3,15,prepare,5,200,91.38,ok,
+1795655032.658,book,book_15u_r3,15,prepare,10,200,63.67,ok,
+1795655032.667,book,book_15u_r3,15,book,4,200,247.36,success,Booking BK-005051 is confirmed.
+1795655032.701,book,book_15u_r3,15,prepare,9,200,96.72,ok,
+1795655032.72,book,book_15u_r3,15,prepare,2,200,115.98,ok,
+1795655032.746,book,book_15u_r3,15,prepare,3,200,137.17,ok,
+1795655032.785,book,book_15u_r3,15,api_search,6,200,97.45,ok,
+1795655032.813,book,book_15u_r3,15,api_search,14,200,76.61,ok,
+1795655032.903,book,book_15u_r3,15,api_search,11,200,156.73,ok,
+1795655032.918,book,book_15u_r3,15,prepare,6,200,133.15,ok,
+1795655032.919,book,book_15u_r3,15,book,8,200,312.18,success,Booking BK-005052 is confirmed.
+1795655032.934,book,book_15u_r3,15,prepare,14,200,120.41,ok,
+1795655032.976,book,book_15u_r3,15,prepare,11,200,72.47,ok,
+1795655033.022,book,book_15u_r3,15,book,5,200,388.14,success,Booking BK-005053 is confirmed.
+1795655033.069,book,book_15u_r3,15,book,2,200,349.34,success,Booking BK-005056 is confirmed.
+1795655033.076,book,book_15u_r3,15,book,9,200,374.6,success,Booking BK-005055 is confirmed.
+1795655033.109,book,book_15u_r3,15,book,10,200,450.47,success,Booking BK-005054 is confirmed.
+1795655033.144,book,book_15u_r3,15,book,3,200,397.89,success,Booking BK-005057 is confirmed.
+1795655033.163,book,book_15u_r3,15,api_search,15,200,65.94,ok,
+1795655033.195,book,book_15u_r3,15,book,6,200,276.74,success,Booking BK-005058 is confirmed.
+1795655033.221,book,book_15u_r3,15,book,14,200,287.05,success,Booking BK-005059 is confirmed.
+1795655033.24,book,book_15u_r3,15,book,11,200,263.62,success,Booking BK-005060 is confirmed.
+1795655033.24,book,book_15u_r3,15,prepare,15,200,76.94,ok,
+1795655033.241,book,book_15u_r3,15,api_search,7,200,69.72,ok,
+1795655033.294,book,book_15u_r3,15,prepare,7,200,52.37,ok,
+1795655033.341,book,book_15u_r3,15,api_search,12,200,57.89,ok,
+1795655033.386,book,book_15u_r3,15,book,15,200,145.67,success,Booking BK-005061 is confirmed.
+1795655033.392,book,book_15u_r3,15,api_search,1,200,40.88,ok,
+1795655033.404,book,book_15u_r3,15,prepare,12,200,62.33,ok,
+1795655033.434,book,book_15u_r3,15,prepare,1,200,41.02,ok,
+1795655033.435,book,book_15u_r3,15,book,7,200,141.53,success,Booking BK-005062 is confirmed.
+1795655033.527,book,book_15u_r3,15,book,12,200,122.5,success,Booking BK-005063 is confirmed.
+1795655033.577,book,book_15u_r3,15,book,1,200,143.16,success,Booking BK-005064 is confirmed.
+1795655033.661,book,book_15u_r3,15,api_search,4,200,44.28,ok,
+1795655033.727,book,book_15u_r3,15,prepare,4,200,65.77,ok,
+1795655033.743,book,book_15u_r3,15,api_search,13,200,76.46,ok,
+1795655033.78,book,book_15u_r3,15,prepare,13,200,36.57,ok,
+1795655033.867,book,book_15u_r3,15,api_search,8,200,34.58,ok,
+1795655033.87,book,book_15u_r3,15,book,4,200,142.53,success,Booking BK-005065 is confirmed.
+1795655033.89,book,book_15u_r3,15,book,13,200,109.62,success,Booking BK-005066 is confirmed.
+1795655033.907,book,book_15u_r3,15,prepare,8,200,38.97,ok,
+1795655033.998,book,book_15u_r3,15,book,8,200,91.01,success,Booking BK-005067 is confirmed.
+1795655034.006,book,book_15u_r3,15,api_search,2,200,27.71,ok,
+1795655034.037,book,book_15u_r3,15,prepare,2,200,31.15,ok,
+1795655034.106,book,book_15u_r3,15,api_search,9,200,28.09,ok,
+1795655034.145,book,book_15u_r3,15,book,2,200,107.33,success,Booking BK-005068 is confirmed.
+1795655034.168,book,book_15u_r3,15,prepare,9,200,61.04,ok,
+1795655034.218,book,book_15u_r3,15,api_search,3,200,51.26,ok,
+1795655034.254,book,book_15u_r3,15,prepare,3,200,36.17,ok,
+1795655034.289,book,book_15u_r3,15,api_search,14,200,46.67,ok,
+1795655034.301,book,book_15u_r3,15,book,9,200,133.18,success,Booking BK-005069 is confirmed.
+1795655034.328,book,book_15u_r3,15,prepare,14,200,39.45,ok,
+1795655034.363,book,book_15u_r3,15,book,3,200,108.5,success,Booking BK-005070 is confirmed.
+1795655034.38,book,book_15u_r3,15,api_search,10,200,52.49,ok,
+1795655034.402,book,book_15u_r3,15,api_search,5,200,35.14,ok,
+1795655034.417,book,book_15u_r3,15,prepare,10,200,36.89,ok,
+1795655034.432,book,book_15u_r3,15,prepare,5,200,30.21,ok,
+1795655034.471,book,book_15u_r3,15,book,14,200,142.79,success,Booking BK-005071 is confirmed.
+1795655034.519,book,book_15u_r3,15,api_search,6,200,44.08,ok,
+1795655034.54,book,book_15u_r3,15,book,10,200,123.41,success,Booking BK-005072 is confirmed.
+1795655034.548,book,book_15u_r3,15,prepare,6,200,29.66,ok,
+1795655034.562,book,book_15u_r3,15,book,5,200,129.0,success,Booking BK-005073 is confirmed.
+1795655034.633,book,book_15u_r3,15,book,6,200,84.05,success,Booking BK-005074 is confirmed.
+1795655034.741,book,book_15u_r3,15,api_search,13,200,49.64,ok,
+1795655034.814,book,book_15u_r3,15,prepare,13,200,73.15,ok,
+1795655034.815,book,book_15u_r3,15,api_search,11,200,59.19,ok,
+1795655034.868,book,book_15u_r3,15,prepare,11,200,53.22,ok,
+1795655034.889,book,book_15u_r3,15,api_search,7,200,59.14,ok,
+1795655034.903,book,book_15u_r3,15,api_search,4,200,37.55,ok,
+1795655034.922,book,book_15u_r3,15,api_search,15,200,73.74,ok,
+1795655034.965,book,book_15u_r3,15,prepare,7,200,76.52,ok,
+1795655034.969,book,book_15u_r3,15,book,13,200,154.29,success,Booking BK-005075 is confirmed.
+1795655034.975,book,book_15u_r3,15,prepare,4,200,71.89,ok,
+1795655034.99,book,book_15u_r3,15,prepare,15,200,68.27,ok,
+1795655035.075,book,book_15u_r3,15,book,11,200,207.08,success,Booking BK-005076 is confirmed.
+1795655035.1,book,book_15u_r3,15,api_search,12,200,71.33,ok,
+1795655035.144,book,book_15u_r3,15,book,7,200,178.51,success,Booking BK-005077 is confirmed.
+1795655035.147,book,book_15u_r3,15,prepare,12,200,46.78,ok,
+1795655035.165,book,book_15u_r3,15,book,4,200,189.94,success,Booking BK-005078 is confirmed.
+1795655035.175,book,book_15u_r3,15,api_search,1,200,57.81,ok,
+1795655035.188,book,book_15u_r3,15,book,15,200,197.42,success,Booking BK-005079 is confirmed.
+1795655035.218,book,book_15u_r3,15,prepare,1,200,43.31,ok,
+1795655035.272,book,book_15u_r3,15,book,12,200,125.27,success,Booking BK-005080 is confirmed.
+1795655035.302,book,book_15u_r3,15,book,1,200,83.44,success,Booking BK-005081 is confirmed.
+1795655035.401,book,book_15u_r3,15,api_search,2,200,45.59,ok,
+1795655035.404,book,book_15u_r3,15,api_search,9,200,50.79,ok,
+1795655035.404,book,book_15u_r3,15,api_search,10,200,42.14,ok,
+1795655035.437,book,book_15u_r3,15,prepare,9,200,33.17,ok,
+1795655035.441,book,book_15u_r3,15,prepare,2,200,39.36,ok,
+1795655035.446,book,book_15u_r3,15,prepare,10,200,41.07,ok,
+1795655035.473,book,book_15u_r3,15,api_search,8,200,50.89,ok,
+1795655035.526,book,book_15u_r3,15,api_search,5,200,78.6,ok,
+1795655035.552,book,book_15u_r3,15,prepare,8,200,79.09,ok,
+1795655035.594,book,book_15u_r3,15,prepare,5,200,67.92,ok,
+1795655035.675,book,book_15u_r3,15,book,2,200,234.37,success,Booking BK-005084 is confirmed.
+1795655035.693,book,book_15u_r3,15,api_search,3,200,57.45,ok,
+1795655035.696,book,book_15u_r3,15,book,9,200,258.36,success,Booking BK-005083 is confirmed.
+1795655035.706,book,book_15u_r3,15,book,10,200,260.16,success,Booking BK-005082 is confirmed.
+1795655035.742,book,book_15u_r3,15,prepare,3,200,48.97,ok,
+1795655035.772,book,book_15u_r3,15,book,8,200,220.17,success,Booking BK-005085 is confirmed.
+1795655035.83,book,book_15u_r3,15,book,3,200,87.4,success,Booking BK-005087 is confirmed.
+1795655035.836,book,book_15u_r3,15,book,5,200,241.67,success,Booking BK-005086 is confirmed.
+1795655035.853,book,book_15u_r3,15,api_search,13,200,17.6,ok,
+1795655035.87,book,book_15u_r3,15,prepare,13,200,16.99,ok,
+1795655035.915,book,book_15u_r3,15,api_search,6,200,22.49,ok,
+1795655035.935,book,book_15u_r3,15,api_search,14,200,25.27,ok,
+1795655035.942,book,book_15u_r3,15,book,13,200,71.68,success,Booking BK-005088 is confirmed.
+1795655035.947,book,book_15u_r3,15,prepare,6,200,31.37,ok,
+1795655035.963,book,book_15u_r3,15,prepare,14,200,27.85,ok,
+1795655036.023,book,book_15u_r3,15,book,6,200,75.88,success,Booking BK-005089 is confirmed.
+1795655036.052,book,book_15u_r3,15,book,14,200,88.74,success,Booking BK-005090 is confirmed.
+1795655036.15,book,book_15u_r3,15,api_search,1,200,37.55,ok,
+1795655036.167,book,book_15u_r3,15,prepare,1,200,16.96,ok,
+1795655036.221,book,book_15u_r3,15,api_search,11,200,24.56,ok,
+1795655036.24,book,book_15u_r3,15,prepare,11,200,18.61,ok,
+1795655036.255,book,book_15u_r3,15,book,1,200,87.96,success,Booking BK-005091 is confirmed.
+1795655036.34,book,book_15u_r3,15,book,11,200,100.06,success,Booking BK-005092 is confirmed.
+1795655036.391,book,book_15u_r3,15,api_search,12,200,38.12,ok,
+1795655036.399,book,book_15u_r3,15,api_search,7,200,31.54,ok,
+1795655036.403,book,book_15u_r3,15,api_search,4,200,33.82,ok,
+1795655036.425,book,book_15u_r3,15,prepare,7,200,25.16,ok,
+1795655036.431,book,book_15u_r3,15,prepare,12,200,40.16,ok,
+1795655036.443,book,book_15u_r3,15,prepare,4,200,39.09,ok,
+1795655036.545,book,book_15u_r3,15,book,7,200,120.43,success,Booking BK-005093 is confirmed.
+1795655036.556,book,book_15u_r3,15,book,4,200,112.72,success,Booking BK-005094 is confirmed.
+1795655036.571,book,book_15u_r3,15,book,12,200,139.67,success,Booking BK-005095 is confirmed.
+1795655036.639,book,book_15u_r3,15,api_search,15,200,30.55,ok,
+1795655036.673,book,book_15u_r3,15,prepare,15,200,34.27,ok,
+1795655036.751,book,book_15u_r3,15,api_search,9,200,39.4,ok,
+1795655036.779,book,book_15u_r3,15,prepare,9,200,27.81,ok,
+1795655036.788,book,book_15u_r3,15,book,15,200,114.49,success,Booking BK-005096 is confirmed.
+1795655036.809,book,book_15u_r3,15,api_search,10,200,32.19,ok,
+1795655036.842,book,book_15u_r3,15,prepare,10,200,32.63,ok,
+1795655036.852,book,book_15u_r3,15,book,9,200,73.21,success,Booking BK-005097 is confirmed.
+1795655036.931,book,book_15u_r3,15,api_search,14,200,42.57,ok,
+1795655036.933,book,book_15u_r3,15,book,10,200,90.64,success,Booking BK-005098 is confirmed.
+1795655036.951,book,book_15u_r3,15,prepare,14,200,19.68,ok,
+1795655037.004,book,book_15u_r3,15,api_search,5,200,27.91,ok,
+1795655037.019,book,book_15u_r3,15,api_search,2,200,32.26,ok,
+1795655037.033,book,book_15u_r3,15,book,14,200,81.67,success,Booking BK-005099 is confirmed.
+1795655037.051,book,book_15u_r3,15,prepare,5,200,46.76,ok,
+1795655037.066,book,book_15u_r3,15,prepare,2,200,47.42,ok,
+1795655037.097,book,book_15u_r3,15,api_search,3,200,27.01,ok,
+1795655037.151,book,book_15u_r3,15,prepare,3,200,53.89,ok,
+1795655037.175,book,book_15u_r3,15,api_search,8,200,53.3,ok,
+1795655037.195,book,book_15u_r3,15,book,5,200,144.06,success,Booking BK-005100 is confirmed.
+1795655037.226,book,book_15u_r3,15,prepare,8,200,51.04,ok,
+1795655037.229,book,book_15u_r3,15,book,2,200,162.62,success,Booking BK-005101 is confirmed.
+1795655037.302,book,book_15u_r3,15,book,3,200,150.87,success,Booking BK-005102 is confirmed.
+1795655037.309,book,book_15u_r3,15,book,8,200,83.07,success,Booking BK-005103 is confirmed.
+1795655037.375,book,book_15u_r3,15,api_search,6,200,17.83,ok,
+1795655037.405,book,book_15u_r3,15,prepare,6,200,29.26,ok,
+1795655037.511,book,book_15u_r3,15,book,6,200,106.48,success,Booking BK-005104 is confirmed.
+1795655037.514,book,book_15u_r3,15,api_search,13,200,26.58,ok,
+1795655037.532,book,book_15u_r3,15,prepare,13,200,18.56,ok,
+1795655037.589,book,book_15u_r3,15,book,13,200,56.16,success,Booking BK-005105 is confirmed.
+1795655037.682,book,book_15u_r3,15,api_search,11,200,30.56,ok,
+1795655037.714,book,book_15u_r3,15,api_search,12,200,45.2,ok,
+1795655037.714,book,book_15u_r3,15,prepare,11,200,31.6,ok,
+1795655037.769,book,book_15u_r3,15,prepare,12,200,55.05,ok,
+1795655037.848,book,book_15u_r3,15,api_search,9,200,34.76,ok,
+1795655037.853,book,book_15u_r3,15,book,11,200,138.62,success,Booking BK-005106 is confirmed.
+1795655037.853,book,book_15u_r3,15,book,12,200,83.97,success,Booking BK-005107 is confirmed.
+1795655037.885,book,book_15u_r3,15,prepare,9,200,37.08,ok,
+1795655037.903,book,book_15u_r3,15,api_search,1,200,47.36,ok,
+1795655037.943,book,book_15u_r3,15,api_search,4,200,54.22,ok,
+1795655037.95,book,book_15u_r3,15,prepare,1,200,47.65,ok,
+1795655037.978,book,book_15u_r3,15,api_search,7,200,44.5,ok,
+1795655038.009,book,book_15u_r3,15,book,9,200,123.75,success,Booking BK-005108 is confirmed.
+1795655038.018,book,book_15u_r3,15,prepare,4,200,74.73,ok,
+1795655038.046,book,book_15u_r3,15,prepare,7,200,67.81,ok,
+1795655038.126,book,book_15u_r3,15,book,1,200,174.93,success,Booking BK-005109 is confirmed.
+1795655038.13,book,book_15u_r3,15,api_search,10,200,67.37,ok,
+1795655038.19,book,book_15u_r3,15,book,4,200,171.66,success,Booking BK-005110 is confirmed.
+1795655038.191,book,book_15u_r3,15,prepare,10,200,61.0,ok,
+1795655038.192,book,book_15u_r3,15,book,7,200,146.12,success,Booking BK-005111 is confirmed.
+1795655038.312,book,book_15u_r3,15,book,10,200,120.92,success,Booking BK-005112 is confirmed.
+1795655038.317,book,book_15u_r3,15,api_search,8,200,54.08,ok,
+1795655038.353,book,book_15u_r3,15,api_search,5,200,40.35,ok,
+1795655038.374,book,book_15u_r3,15,prepare,8,200,57.18,ok,
+1795655038.375,book,book_15u_r3,15,api_search,15,200,33.47,ok,
+1795655038.402,book,book_15u_r3,15,prepare,5,200,48.74,ok,
+1795655038.416,book,book_15u_r3,15,prepare,15,200,41.04,ok,
+1795655038.501,book,book_15u_r3,15,book,8,200,126.17,success,Booking BK-005113 is confirmed.
+1795655038.52,book,book_15u_r3,15,book,15,200,104.11,success,Booking BK-005114 is confirmed.
+1795655038.595,book,book_15u_r3,15,book,5,200,192.32,success,Booking BK-005115 is confirmed.
+1795655038.599,book,book_15u_r3,15,api_search,14,200,31.19,ok,
+1795655038.617,book,book_15u_r3,15,prepare,14,200,18.24,ok,
+1795655038.713,book,book_15u_r3,15,book,14,200,95.96,success,Booking BK-005116 is confirmed.
+1795655038.72,book,book_15u_r3,15,api_search,6,200,24.56,ok,
+1795655038.74,book,book_15u_r3,15,api_search,13,200,21.21,ok,
+1795655038.748,book,book_15u_r3,15,api_search,3,200,22.3,ok,
+1795655038.766,book,book_15u_r3,15,prepare,6,200,45.82,ok,
+1795655038.775,book,book_15u_r3,15,prepare,3,200,26.58,ok,
+1795655038.783,book,book_15u_r3,15,prepare,13,200,42.23,ok,
+1795655038.854,book,book_15u_r3,15,api_search,2,200,54.7,ok,
+1795655038.88,book,book_15u_r3,15,book,6,200,113.05,success,Booking BK-005117 is confirmed.
+1795655038.903,book,book_15u_r3,15,book,3,200,127.74,success,Booking BK-005118 is confirmed.
+1795655038.903,book,book_15u_r3,15,prepare,2,200,49.43,ok,
+1795655038.911,book,book_15u_r3,15,book,13,200,127.77,success,Booking BK-005119 is confirmed.
+1795655038.998,book,book_15u_r3,15,book,2,200,95.12,success,Booking BK-005120 is confirmed.
+1795655039.244,book,book_15u_r3,15,api_search,12,200,34.57,ok,
+1795655039.267,book,book_15u_r3,15,prepare,12,200,22.8,ok,
+1795655039.295,book,book_15u_r3,15,api_search,11,200,42.75,ok,
+1795655039.327,book,book_15u_r3,15,prepare,11,200,31.71,ok,
+1795655039.355,book,book_15u_r3,15,api_search,1,200,29.36,ok,
+1795655039.387,book,book_15u_r3,15,book,12,200,119.84,success,Booking BK-005121 is confirmed.
+1795655039.403,book,book_15u_r3,15,prepare,1,200,46.98,ok,
+1795655039.443,book,book_15u_r3,15,book,11,200,115.95,success,Booking BK-005122 is confirmed.
+1795655039.489,book,book_15u_r3,15,book,1,200,86.38,success,Booking BK-005123 is confirmed.
+1795655039.622,book,book_15u_r3,15,api_search,9,200,34.73,ok,
+1795655039.665,book,book_15u_r3,15,api_search,7,200,37.67,ok,
+1795655039.669,book,book_15u_r3,15,prepare,9,200,46.53,ok,
+1795655039.703,book,book_15u_r3,15,api_search,4,200,53.89,ok,
+1795655039.712,book,book_15u_r3,15,prepare,7,200,47.2,ok,
+1795655039.77,book,book_15u_r3,15,prepare,4,200,67.61,ok,
+1795655039.825,book,book_15u_r3,15,book,9,200,156.01,success,Booking BK-005124 is confirmed.
+1795655039.84,book,book_15u_r3,15,api_search,8,200,79.59,ok,
+1795655039.878,book,book_15u_r3,15,api_search,10,200,62.39,ok,
+1795655039.893,book,book_15u_r3,15,prepare,8,200,52.93,ok,
+1795655039.925,book,book_15u_r3,15,book,7,200,212.07,success,Booking BK-005125 is confirmed.
+1795655039.929,book,book_15u_r3,15,prepare,10,200,50.78,ok,
+1795655039.931,book,book_15u_r3,15,api_search,14,200,58.47,ok,
+1795655039.983,book,book_15u_r3,15,api_search,2,200,74.0,ok,
+1795655040.006,book,book_15u_r3,15,api_search,5,200,88.07,ok,
+1795655040.038,book,book_15u_r3,15,api_search,6,200,87.55,ok,
+1795655040.043,book,book_15u_r3,15,api_search,3,200,108.85,ok,
+1795655040.044,book,book_15u_r3,15,book,4,200,273.59,success,Booking BK-005126 is confirmed.
+1795655040.048,book,book_15u_r3,15,prepare,14,200,117.22,ok,
+1795655040.058,book,book_15u_r3,15,api_search,13,200,90.64,ok,
+1795655040.112,book,book_15u_r3,15,prepare,2,200,129.23,ok,
+1795655040.124,book,book_15u_r3,15,prepare,13,200,66.39,ok,
+1795655040.127,book,book_15u_r3,15,prepare,5,200,121.26,ok,
+1795655040.133,book,book_15u_r3,15,prepare,3,200,90.38,ok,
+1795655040.182,book,book_15u_r3,15,prepare,6,200,143.91,ok,
+1795655040.184,book,book_15u_r3,15,book,8,200,290.82,success,Booking BK-005127 is confirmed.
+1795655040.227,book,book_15u_r3,15,api_search,15,200,113.3,ok,
+1795655040.318,book,book_15u_r3,15,api_search,12,200,110.12,ok,
+1795655040.37,book,book_15u_r3,15,book,10,200,441.1,success,Booking BK-005128 is confirmed.
+1795655040.384,book,book_15u_r3,15,prepare,15,200,156.78,ok,
+1795655040.416,book,book_15u_r3,15,prepare,12,200,97.37,ok,
+1795655040.45,book,book_15u_r3,15,book,14,200,401.08,success,Booking BK-005129 is confirmed.
+1795655040.505,book,book_15u_r3,15,book,5,200,377.19,success,Booking BK-005131 is confirmed.
+1795655040.528,book,book_15u_r3,15,book,2,200,415.83,success,Booking BK-005130 is confirmed.
+1795655040.584,book,book_15u_r3,15,api_search,11,200,113.57,ok,
+1795655040.587,book,book_15u_r3,15,book,13,200,462.24,success,Booking BK-005132 is confirmed.
+1795655040.589,book,book_15u_r3,15,book,3,200,456.26,success,Booking BK-005133 is confirmed.
+1795655040.625,book,book_15u_r3,15,book,6,200,442.83,success,Booking BK-005134 is confirmed.
+1795655040.626,book,book_15u_r3,15,prepare,11,200,41.32,ok,
+1795655040.663,book,book_15u_r3,15,book,12,200,247.0,success,Booking BK-005136 is confirmed.
+1795655040.664,book,book_15u_r3,15,book,15,200,279.52,success,Booking BK-005135 is confirmed.
+1795655040.712,book,book_15u_r3,15,book,11,200,86.42,success,Booking BK-005137 is confirmed.
+1795655040.795,book,book_15u_r3,15,api_search,7,200,30.87,ok,
+1795655040.824,book,book_15u_r3,15,prepare,7,200,28.82,ok,
+1795655040.847,book,book_15u_r3,15,api_search,1,200,27.2,ok,
+1795655040.895,book,book_15u_r3,15,prepare,1,200,47.88,ok,
+1795655040.969,book,book_15u_r3,15,book,7,200,144.44,success,Booking BK-005138 is confirmed.
+1795655041.016,book,book_15u_r3,15,book,1,200,120.48,success,Booking BK-005139 is confirmed.
+1795655041.06,book,book_15u_r3,15,api_search,4,200,33.96,ok,
+1795655041.079,book,book_15u_r3,15,prepare,4,200,19.35,ok,
+1795655041.148,book,book_15u_r3,15,book,4,200,68.62,success,Booking BK-005140 is confirmed.
+1795655041.367,book,book_15u_r3,15,api_search,9,200,43.86,ok,
+1795655041.403,book,book_15u_r3,15,prepare,9,200,36.1,ok,
+1795655041.47,book,book_15u_r3,15,api_search,5,200,42.32,ok,
+1795655041.489,book,book_15u_r3,15,book,9,200,85.37,success,Booking BK-005141 is confirmed.
+1795655041.518,book,book_15u_r3,15,prepare,5,200,47.74,ok,
+1795655041.585,book,book_15u_r3,15,api_search,8,200,24.84,ok,
+1795655041.6,book,book_15u_r3,15,book,5,200,81.9,success,Booking BK-005142 is confirmed.
+1795655041.604,book,book_15u_r3,15,api_search,2,200,36.83,ok,
+1795655041.615,book,book_15u_r3,15,prepare,8,200,29.82,ok,
+1795655041.636,book,book_15u_r3,15,prepare,2,200,32.01,ok,
+1795655041.636,book,book_15u_r3,15,api_search,15,200,36.72,ok,
+1795655041.686,book,book_15u_r3,15,prepare,15,200,49.73,ok,
+1795655041.688,book,book_15u_r3,15,api_search,12,200,44.86,ok,
+1795655041.737,book,book_15u_r3,15,prepare,12,200,49.03,ok,
+1795655041.744,book,book_15u_r3,15,api_search,10,200,59.64,ok,
+1795655041.781,book,book_15u_r3,15,book,8,200,165.68,success,Booking BK-005143 is confirmed.
+1795655041.789,book,book_15u_r3,15,prepare,10,200,45.05,ok,
+1795655041.805,book,book_15u_r3,15,book,2,200,168.91,success,Booking BK-005144 is confirmed.
+1795655041.822,book,book_15u_r3,15,api_search,7,200,47.95,ok,
+1795655041.869,book,book_15u_r3,15,book,15,200,182.03,success,Booking BK-005145 is confirmed.
+1795655041.879,book,book_15u_r3,15,prepare,7,200,56.86,ok,
+1795655041.904,book,book_15u_r3,15,api_search,6,200,30.28,ok,
+1795655041.905,book,book_15u_r3,15,book,12,200,168.33,success,Booking BK-005146 is confirmed.
+1795655041.918,book,book_15u_r3,15,book,10,200,129.53,success,Booking BK-005147 is confirmed.
+1795655041.948,book,book_15u_r3,15,prepare,6,200,43.27,ok,
+1795655042.0,book,book_15u_r3,15,api_search,11,200,30.72,ok,
+1795655042.004,book,book_15u_r3,15,api_search,14,200,39.64,ok,
+1795655042.018,book,book_15u_r3,15,book,7,200,138.78,success,Booking BK-005148 is confirmed.
+1795655042.067,book,book_15u_r3,15,prepare,14,200,63.02,ok,
+1795655042.067,book,book_15u_r3,15,api_search,13,200,60.95,ok,
+1795655042.069,book,book_15u_r3,15,book,6,200,120.71,success,Booking BK-005149 is confirmed.
+1795655042.069,book,book_15u_r3,15,prepare,11,200,68.98,ok,
+1795655042.081,book,book_15u_r3,15,api_search,3,200,46.57,ok,
+1795655042.129,book,book_15u_r3,15,prepare,13,200,61.52,ok,
+1795655042.139,book,book_15u_r3,15,prepare,3,200,58.23,ok,
+1795655042.168,book,book_15u_r3,15,api_search,4,200,52.37,ok,
+1795655042.235,book,book_15u_r3,15,prepare,4,200,67.38,ok,
+1795655042.239,book,book_15u_r3,15,book,14,200,171.66,success,Booking BK-005150 is confirmed.
+1795655042.252,book,book_15u_r3,15,book,11,200,182.09,success,Booking BK-005151 is confirmed.
+1795655042.279,book,book_15u_r3,15,book,3,200,139.1,success,Booking BK-005153 is confirmed.
+1795655042.28,book,book_15u_r3,15,book,13,200,151.19,success,Booking BK-005152 is confirmed.
+1795655042.322,book,book_15u_r3,15,book,4,200,86.56,success,Booking BK-005154 is confirmed.
+1795655042.542,book,book_15u_r3,15,api_search,5,200,34.84,ok,
+1795655042.583,book,book_15u_r3,15,api_search,1,200,43.28,ok,
+1795655042.587,book,book_15u_r3,15,api_search,9,200,57.42,ok,
+1795655042.59,book,book_15u_r3,15,prepare,5,200,47.32,ok,
+1795655042.607,book,book_15u_r3,15,prepare,1,200,23.43,ok,
+1795655042.65,book,book_15u_r3,15,prepare,9,200,62.94,ok,
+1795655042.752,book,book_15u_r3,15,book,5,200,161.88,success,Booking BK-005155 is confirmed.
+1795655042.76,book,book_15u_r3,15,book,1,200,152.85,success,Booking BK-005156 is confirmed.
+1795655042.854,book,book_15u_r3,15,book,9,200,204.31,success,Booking BK-005157 is confirmed.
+1795655042.906,book,book_15u_r3,15,api_search,12,200,37.49,ok,
+1795655042.945,book,book_15u_r3,15,api_search,15,200,44.21,ok,
+1795655042.945,book,book_15u_r3,15,prepare,12,200,39.22,ok,
+1795655042.986,book,book_15u_r3,15,prepare,15,200,40.31,ok,
+1795655043.04,book,book_15u_r3,15,book,12,200,94.27,success,Booking BK-005158 is confirmed.
+1795655043.09,book,book_15u_r3,15,book,15,200,104.29,success,Booking BK-005159 is confirmed.
+1795655043.111,book,book_15u_r3,15,api_search,2,200,29.19,ok,
+1795655043.147,book,book_15u_r3,15,prepare,2,200,35.87,ok,
+1795655043.242,book,book_15u_r3,15,book,2,200,94.85,success,Booking BK-005160 is confirmed.
+1795655043.28,book,book_15u_r3,15,api_search,10,200,28.31,ok,
+1795655043.307,book,book_15u_r3,15,prepare,10,200,26.68,ok,
+1795655043.309,book,book_15u_r3,15,api_search,6,200,44.08,ok,
+1795655043.327,book,book_15u_r3,15,api_search,8,200,27.67,ok,
+1795655043.366,book,book_15u_r3,15,prepare,6,200,56.97,ok,
+1795655043.398,book,book_15u_r3,15,api_search,11,200,69.01,ok,
+1795655043.405,book,book_15u_r3,15,prepare,8,200,78.04,ok,
+1795655043.449,book,book_15u_r3,15,api_search,14,200,53.44,ok,
+1795655043.476,book,book_15u_r3,15,book,10,200,168.7,success,Booking BK-005161 is confirmed.
+1795655043.48,book,book_15u_r3,15,prepare,11,200,82.15,ok,
+1795655043.504,book,book_15u_r3,15,prepare,14,200,54.72,ok,
+1795655043.567,book,book_15u_r3,15,api_search,7,200,57.24,ok,
+1795655043.568,book,book_15u_r3,15,book,6,200,202.53,success,Booking BK-005162 is confirmed.
+1795655043.635,book,book_15u_r3,15,api_search,13,200,61.98,ok,
+1795655043.642,book,book_15u_r3,15,prepare,7,200,74.83,ok,
+1795655043.672,book,book_15u_r3,15,book,11,200,191.5,success,Booking BK-005163 is confirmed.
+1795655043.691,book,book_15u_r3,15,book,14,200,186.74,success,Booking BK-005164 is confirmed.
+1795655043.692,book,book_15u_r3,15,prepare,13,200,56.32,ok,
+1795655043.73,book,book_15u_r3,15,api_search,4,200,65.01,ok,
+1795655043.781,book,book_15u_r3,15,prepare,4,200,51.4,ok,
+1795655043.804,book,book_15u_r3,15,book,7,200,161.69,success,Booking BK-005165 is confirmed.
+1795655043.853,book,book_15u_r3,15,book,13,200,160.71,success,Booking BK-005167 is confirmed.
+1795655043.859,book,book_15u_r3,15,book,8,200,453.12,success,Booking BK-005166 is confirmed.
+1795655043.873,book,book_15u_r3,15,api_search,5,200,41.48,ok,
+1795655043.895,book,book_15u_r3,15,api_search,3,200,39.19,ok,
+1795655043.918,book,book_15u_r3,15,book,4,200,136.11,success,Booking BK-005168 is confirmed.
+1795655043.93,book,book_15u_r3,15,prepare,5,200,56.86,ok,
+1795655043.934,book,book_15u_r3,15,prepare,3,200,39.22,ok,
+1795655043.935,book,book_15u_r3,15,api_search,1,200,49.98,ok,
+1795655043.992,book,book_15u_r3,15,prepare,1,200,57.3,ok,
+1795655044.019,book,book_15u_r3,15,api_search,15,200,63.61,ok,
+1795655044.061,book,book_15u_r3,15,book,5,200,131.16,success,Booking BK-005169 is confirmed.
+1795655044.065,book,book_15u_r3,15,prepare,15,200,45.64,ok,
+1795655044.097,book,book_15u_r3,15,book,3,200,162.85,success,Booking BK-005170 is confirmed.
+1795655044.115,book,book_15u_r3,15,book,1,200,122.08,success,Booking BK-005171 is confirmed.
+1795655044.164,book,book_15u_r3,15,api_search,2,200,23.37,ok,
+1795655044.171,book,book_15u_r3,15,book,15,200,105.81,success,Booking BK-005172 is confirmed.
+1795655044.211,book,book_15u_r3,15,prepare,2,200,46.38,ok,
+1795655044.32,book,book_15u_r3,15,book,2,200,109.05,success,Booking BK-005173 is confirmed.
+1795655044.324,book,book_15u_r3,15,api_search,9,200,36.77,ok,
+1795655044.345,book,book_15u_r3,15,prepare,9,200,21.58,ok,
+1795655044.434,book,book_15u_r3,15,book,9,200,88.3,success,Booking BK-005174 is confirmed.
+1795655044.583,book,book_15u_r3,15,api_search,10,200,23.92,ok,
+1795655044.605,book,book_15u_r3,15,prepare,10,200,22.61,ok,
+1795655044.631,book,book_15u_r3,15,api_search,12,200,38.11,ok,
+1795655044.658,book,book_15u_r3,15,prepare,12,200,26.65,ok,
+1795655044.727,book,book_15u_r3,15,book,10,200,121.15,success,Booking BK-005175 is confirmed.
+1795655044.75,book,book_15u_r3,15,book,12,200,91.48,success,Booking BK-005176 is confirmed.
+1795655044.763,book,book_15u_r3,15,api_search,7,200,40.55,ok,
+1795655044.767,book,book_15u_r3,15,api_search,14,200,45.15,ok,
+1795655044.786,book,book_15u_r3,15,prepare,7,200,23.42,ok,
+1795655044.791,book,book_15u_r3,15,prepare,14,200,23.61,ok,
+1795655044.804,book,book_15u_r3,15,api_search,8,200,34.89,ok,
+1795655044.855,book,book_15u_r3,15,prepare,8,200,51.27,ok,
+1795655044.921,book,book_15u_r3,15,book,7,200,134.16,success,Booking BK-005177 is confirmed.
+1795655044.982,book,book_15u_r3,15,book,8,200,126.96,success,Booking BK-005178 is confirmed.
+1795655045.013,book,book_15u_r3,15,book,14,200,221.9,success,Booking BK-005179 is confirmed.
+1795655045.068,book,book_15u_r3,15,api_search,6,200,34.97,ok,
+1795655045.095,book,book_15u_r3,15,api_search,15,200,45.21,ok,
+1795655045.095,book,book_15u_r3,15,prepare,6,200,27.54,ok,
+1795655045.117,book,book_15u_r3,15,prepare,15,200,22.59,ok,
+1795655045.202,book,book_15u_r3,15,api_search,11,200,51.6,ok,
+1795655045.204,book,book_15u_r3,15,book,6,200,108.4,success,Booking BK-005180 is confirmed.
+1795655045.232,book,book_15u_r3,15,prepare,11,200,29.38,ok,
+1795655045.243,book,book_15u_r3,15,book,15,200,125.33,success,Booking BK-005181 is confirmed.
+1795655045.356,book,book_15u_r3,15,book,11,200,124.62,success,Booking BK-005182 is confirmed.
+1795655045.464,book,book_15u_r3,15,api_search,13,200,19.16,ok,
+1795655045.485,book,book_15u_r3,15,prepare,13,200,21.17,ok,
+1795655045.507,book,book_15u_r3,15,api_search,4,200,22.26,ok,
+1795655045.553,book,book_15u_r3,15,prepare,4,200,46.62,ok,
+1795655045.593,book,book_15u_r3,15,book,13,200,107.52,success,Booking BK-005183 is confirmed.
+1795655045.625,book,book_15u_r3,15,book,4,200,71.63,success,Booking BK-005184 is confirmed.
+1795655045.629,book,book_15u_r3,15,api_search,5,200,43.56,ok,
+1795655045.655,book,book_15u_r3,15,prepare,5,200,25.76,ok,
+1795655045.655,book,book_15u_r3,15,api_search,3,200,43.64,ok,
+1795655045.708,book,book_15u_r3,15,prepare,3,200,52.76,ok,
+1795655045.727,book,book_15u_r3,15,api_search,1,200,41.6,ok,
+1795655045.755,book,book_15u_r3,15,book,5,200,100.33,success,Booking BK-005185 is confirmed.
+1795655045.776,book,book_15u_r3,15,prepare,1,200,48.39,ok,
+1795655045.807,book,book_15u_r3,15,api_search,12,200,36.94,ok,
+1795655045.82,book,book_15u_r3,15,book,3,200,111.25,success,Booking BK-005186 is confirmed.
+1795655045.845,book,book_15u_r3,15,prepare,12,200,37.93,ok,
+1795655045.886,book,book_15u_r3,15,book,1,200,109.76,success,Booking BK-005187 is confirmed.
+1795655045.896,book,book_15u_r3,15,api_search,9,200,31.48,ok,
+1795655045.936,book,book_15u_r3,15,prepare,9,200,39.1,ok,
+1795655045.944,book,book_15u_r3,15,book,12,200,99.52,success,Booking BK-005188 is confirmed.
+1795655045.959,book,book_15u_r3,15,api_search,2,200,44.39,ok,
+1795655045.996,book,book_15u_r3,15,prepare,2,200,37.33,ok,
+1795655046.074,book,book_15u_r3,15,api_search,7,200,68.51,ok,
+1795655046.075,book,book_15u_r3,15,book,9,200,138.62,success,Booking BK-005189 is confirmed.
+1795655046.088,book,book_15u_r3,15,api_search,14,200,36.41,ok,
+1795655046.109,book,book_15u_r3,15,prepare,7,200,34.48,ok,
+1795655046.129,book,book_15u_r3,15,book,2,200,132.33,success,Booking BK-005190 is confirmed.
+1795655046.136,book,book_15u_r3,15,prepare,14,200,47.95,ok,
+1795655046.218,book,book_15u_r3,15,book,7,200,108.81,success,Booking BK-005191 is confirmed.
+1795655046.233,book,book_15u_r3,15,book,14,200,96.25,success,Booking BK-005192 is confirmed.
+1795655046.24,book,book_15u_r3,15,api_search,10,200,24.41,ok,
+1795655046.278,book,book_15u_r3,15,prepare,10,200,37.68,ok,
+1795655046.349,book,book_15u_r3,15,book,10,200,70.67,success,Booking BK-005193 is confirmed.
+1795655046.364,book,book_15u_r3,15,api_search,8,200,22.26,ok,
+1795655046.381,book,book_15u_r3,15,prepare,8,200,16.79,ok,
+1795655046.454,book,book_15u_r3,15,book,8,200,72.29,success,Booking BK-005194 is confirmed.
+1795655046.627,book,book_15u_r3,15,api_search,11,200,38.82,ok,
+1795655046.651,book,book_15u_r3,15,prepare,11,200,24.09,ok,
+1795655046.732,book,book_15u_r3,15,api_search,4,200,32.3,ok,
+1795655046.757,book,book_15u_r3,15,book,11,200,105.12,success,Booking BK-005195 is confirmed.
+1795655046.762,book,book_15u_r3,15,prepare,4,200,30.16,ok,
+1795655046.768,book,book_15u_r3,15,api_search,6,200,45.26,ok,
+1795655046.819,book,book_15u_r3,15,prepare,6,200,50.83,ok,
+1795655046.868,book,book_15u_r3,15,book,4,200,105.63,success,Booking BK-005196 is confirmed.
+1795655046.875,book,book_15u_r3,15,api_search,15,200,39.47,ok,
+1795655046.897,book,book_15u_r3,15,prepare,15,200,22.72,ok,
+1795655046.943,book,book_15u_r3,15,book,6,200,124.29,success,Booking BK-005197 is confirmed.
+1795655046.97,book,book_15u_r3,15,api_search,5,200,50.91,ok,
+1795655046.988,book,book_15u_r3,15,api_search,2,200,45.3,ok,
+1795655046.999,book,book_15u_r3,15,api_search,9,200,45.55,ok,
+1795655047.013,book,book_15u_r3,15,prepare,5,200,43.33,ok,
+1795655047.037,book,book_15u_r3,15,prepare,2,200,48.95,ok,
+1795655047.052,book,book_15u_r3,15,book,15,200,154.22,success,Booking BK-005198 is confirmed.
+1795655047.072,book,book_15u_r3,15,prepare,9,200,73.18,ok,
+1795655047.089,book,book_15u_r3,15,api_search,13,200,57.95,ok,
+1795655047.149,book,book_15u_r3,15,api_search,3,200,72.21,ok,
+1795655047.173,book,book_15u_r3,15,prepare,13,200,84.03,ok,
+1795655047.196,book,book_15u_r3,15,prepare,3,200,47.31,ok,
+1795655047.235,book,book_15u_r3,15,book,2,200,197.62,success,Booking BK-005200 is confirmed.
+1795655047.284,book,book_15u_r3,15,book,5,200,270.52,success,Booking BK-005199 is confirmed.
+1795655047.286,book,book_15u_r3,15,book,9,200,212.89,success,Booking BK-005201 is confirmed.
+1795655047.311,book,book_15u_r3,15,api_search,1,200,49.34,ok,
+1795655047.335,book,book_15u_r3,15,book,13,200,162.17,success,Booking BK-005202 is confirmed.
+1795655047.344,book,book_15u_r3,15,prepare,1,200,33.21,ok,
+1795655047.356,book,book_15u_r3,15,book,3,200,159.72,success,Booking BK-005203 is confirmed.
+1795655047.434,book,book_15u_r3,15,api_search,12,200,48.98,ok,
+1795655047.444,book,book_15u_r3,15,book,1,200,99.27,success,Booking BK-005204 is confirmed.
+1795655047.472,book,book_15u_r3,15,prepare,12,200,38.25,ok,
+1795655047.515,book,book_15u_r3,15,api_search,7,200,36.76,ok,
+1795655047.547,book,book_15u_r3,15,prepare,7,200,30.9,ok,
+1795655047.569,book,book_15u_r3,15,api_search,14,200,28.2,ok,
+1795655047.599,book,book_15u_r3,15,book,12,200,127.14,success,Booking BK-005205 is confirmed.
+1795655047.611,book,book_15u_r3,15,prepare,14,200,42.53,ok,
+1795655047.656,book,book_15u_r3,15,book,7,200,108.95,success,Booking BK-005206 is confirmed.
+1795655047.713,book,book_15u_r3,15,api_search,4,200,41.19,ok,
+1795655047.732,book,book_15u_r3,15,book,14,200,120.98,success,Booking BK-005207 is confirmed.
+1795655047.755,book,book_15u_r3,15,prepare,4,200,41.81,ok,
+1795655047.805,book,book_15u_r3,15,api_search,11,200,27.07,ok,
+1795655047.845,book,book_15u_r3,15,prepare,11,200,39.75,ok,
+1795655047.87,book,book_15u_r3,15,book,4,200,114.51,success,Booking BK-005208 is confirmed.
+1795655047.906,book,book_15u_r3,15,api_search,10,200,34.38,ok,
+1795655047.945,book,book_15u_r3,15,book,11,200,99.97,success,Booking BK-005209 is confirmed.
+1795655047.952,book,book_15u_r3,15,prepare,10,200,45.45,ok,
+1795655048.021,book,book_15u_r3,15,api_search,8,200,35.93,ok,
+1795655048.064,book,book_15u_r3,15,book,10,200,112.0,success,Booking BK-005210 is confirmed.
+1795655048.069,book,book_15u_r3,15,prepare,8,200,47.4,ok,
+1795655048.131,book,book_15u_r3,15,api_search,6,200,23.77,ok,
+1795655048.178,book,book_15u_r3,15,book,8,200,108.85,success,Booking BK-005211 is confirmed.
+1795655048.178,book,book_15u_r3,15,prepare,6,200,47.2,ok,
+1795655048.183,book,book_15u_r3,15,api_search,5,200,38.5,ok,
+1795655048.219,book,book_15u_r3,15,prepare,5,200,35.7,ok,
+1795655048.271,book,book_15u_r3,15,book,6,200,92.46,success,Booking BK-005212 is confirmed.
+1795655048.299,book,book_15u_r3,15,book,5,200,79.79,success,Booking BK-005213 is confirmed.
+1795655048.342,book,book_15u_r3,15,api_search,9,200,23.59,ok,
+1795655048.381,book,book_15u_r3,15,prepare,9,200,38.74,ok,
+1795655048.443,book,book_15u_r3,15,api_search,3,200,52.74,ok,
+1795655048.474,book,book_15u_r3,15,book,9,200,93.7,success,Booking BK-005214 is confirmed.
+1795655048.479,book,book_15u_r3,15,prepare,3,200,35.95,ok,
+1795655048.507,book,book_15u_r3,15,api_search,12,200,20.14,ok,
+1795655048.537,book,book_15u_r3,15,prepare,12,200,30.01,ok,
+1795655048.6,book,book_15u_r3,15,book,3,200,120.69,success,Booking BK-005215 is confirmed.
+1795655048.641,book,book_15u_r3,15,api_search,13,200,36.0,ok,
+1795655048.643,book,book_15u_r3,15,api_search,15,200,20.97,ok,
+1795655048.654,book,book_15u_r3,15,book,12,200,116.76,success,Booking BK-005216 is confirmed.
+1795655048.67,book,book_15u_r3,15,prepare,15,200,27.1,ok,
+1795655048.674,book,book_15u_r3,15,prepare,13,200,33.49,ok,
+1795655048.732,book,book_15u_r3,15,api_search,2,200,56.31,ok,
+1795655048.759,book,book_15u_r3,15,prepare,2,200,27.12,ok,
+1795655048.783,book,book_15u_r3,15,book,15,200,111.93,success,Booking BK-005217 is confirmed.
+1795655048.817,book,book_15u_r3,15,api_search,1,200,41.84,ok,
+1795655048.849,book,book_15u_r3,15,api_search,4,200,76.04,ok,
+1795655048.869,book,book_15u_r3,15,prepare,1,200,51.8,ok,
+1795655048.92,book,book_15u_r3,15,prepare,4,200,70.63,ok,
+1795655048.932,book,book_15u_r3,15,api_search,7,200,69.75,ok,
+1795655048.943,book,book_15u_r3,15,book,13,200,268.72,success,Booking BK-005218 is confirmed.
+1795655048.966,book,book_15u_r3,15,api_search,10,200,52.2,ok,
+1795655049.008,book,book_15u_r3,15,book,2,200,249.0,success,Booking BK-005219 is confirmed.
+1795655049.018,book,book_15u_r3,15,prepare,7,200,85.07,ok,
+1795655049.041,book,book_15u_r3,15,api_search,14,200,65.02,ok,
+1795655049.046,book,book_15u_r3,15,prepare,10,200,79.73,ok,
+1795655049.081,book,book_15u_r3,15,book,1,200,211.29,success,Booking BK-005220 is confirmed.
+1795655049.117,book,book_15u_r3,15,prepare,14,200,75.87,ok,
+1795655049.137,book,book_15u_r3,15,book,4,200,216.54,success,Booking BK-005221 is confirmed.
+1795655049.199,book,book_15u_r3,15,book,7,200,180.84,success,Booking BK-005222 is confirmed.
+1795655049.225,book,book_15u_r3,15,book,10,200,179.16,success,Booking BK-005223 is confirmed.
+1795655049.249,book,book_15u_r3,15,book,14,200,131.75,success,Booking BK-005224 is confirmed.
+1795655049.425,book,book_15u_r3,15,api_search,11,200,45.94,ok,
+1795655049.445,book,book_15u_r3,15,prepare,11,200,20.03,ok,
+1795655049.54,book,book_15u_r3,15,book,11,200,94.9,success,Booking BK-005225 is confirmed.
+1795655049.556,book,book_15u_r3,15,api_search,8,200,34.06,ok,
+1795655049.587,book,book_15u_r3,15,prepare,8,200,31.45,ok,
+1795655049.638,book,book_15u_r3,15,api_search,5,200,47.83,ok,
+1795655049.68,book,book_15u_r3,15,prepare,5,200,41.7,ok,
+1795655049.692,book,book_15u_r3,15,book,8,200,104.31,success,Booking BK-005226 is confirmed.
+1795655049.726,book,book_15u_r3,15,api_search,15,200,40.56,ok,
+1795655049.756,book,book_15u_r3,15,api_search,3,200,43.98,ok,
+1795655049.781,book,book_15u_r3,15,api_search,9,200,48.19,ok,
+1795655049.784,book,book_15u_r3,15,prepare,15,200,57.69,ok,
+1795655049.807,book,book_15u_r3,15,api_search,6,200,59.08,ok,
+1795655049.814,book,book_15u_r3,15,book,5,200,134.19,success,Booking BK-005227 is confirmed.
+1795655049.829,book,book_15u_r3,15,prepare,3,200,72.8,ok,
+1795655049.831,book,book_15u_r3,15,prepare,9,200,49.21,ok,
+1795655049.876,book,book_15u_r3,15,prepare,6,200,68.79,ok,
+1795655049.966,book,book_15u_r3,15,book,15,200,181.58,success,Booking BK-005228 is confirmed.
+1795655049.971,book,book_15u_r3,15,book,3,200,141.39,success,Booking BK-005229 is confirmed.
+1795655049.993,book,book_15u_r3,15,book,9,200,162.3,success,Booking BK-005230 is confirmed.
+1795655049.996,book,book_15u_r3,15,api_search,4,200,25.25,ok,
+1795655050.019,book,book_15u_r3,15,book,6,200,143.24,success,Booking BK-005231 is confirmed.
+1795655050.029,book,book_15u_r3,15,prepare,4,200,32.38,ok,
+1795655050.044,book,book_15u_r3,15,api_search,12,200,20.89,ok,
+1795655050.074,book,book_15u_r3,15,prepare,12,200,29.7,ok,
+1795655050.118,book,book_15u_r3,15,book,4,200,89.27,success,Booking BK-005232 is confirmed.
+1795655050.168,book,book_15u_r3,15,book,12,200,93.09,success,Booking BK-005233 is confirmed.
+1795655050.338,book,book_15u_r3,15,api_search,13,200,23.35,ok,
+1795655050.386,book,book_15u_r3,15,api_search,14,200,27.59,ok,
+1795655050.398,book,book_15u_r3,15,api_search,1,200,49.63,ok,
+1795655050.399,book,book_15u_r3,15,prepare,13,200,61.2,ok,
+1795655050.436,book,book_15u_r3,15,prepare,1,200,38.31,ok,
+1795655050.448,book,book_15u_r3,15,prepare,14,200,62.69,ok,
+1795655050.485,book,book_15u_r3,15,api_search,2,200,48.22,ok,
+1795655050.543,book,book_15u_r3,15,book,13,200,143.69,success,Booking BK-005234 is confirmed.
+1795655050.552,book,book_15u_r3,15,prepare,2,200,66.21,ok,
+1795655050.568,book,book_15u_r3,15,api_search,10,200,40.0,ok,
+1795655050.605,book,book_15u_r3,15,book,1,200,168.67,success,Booking BK-005235 is confirmed.
+1795655050.622,book,book_15u_r3,15,prepare,10,200,53.23,ok,
+1795655050.631,book,book_15u_r3,15,book,14,200,182.65,success,Booking BK-005236 is confirmed.
+1795655050.679,book,book_15u_r3,15,book,2,200,127.46,success,Booking BK-005237 is confirmed.
+1795655050.701,book,book_15u_r3,15,api_search,7,200,25.27,ok,
+1795655050.73,book,book_15u_r3,15,prepare,7,200,28.83,ok,
+1795655050.74,book,book_15u_r3,15,book,10,200,117.63,success,Booking BK-005238 is confirmed.
+1795655050.845,book,book_15u_r3,15,book,7,200,115.64,success,Booking BK-005239 is confirmed.

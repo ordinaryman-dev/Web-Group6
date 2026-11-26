@@ -1,7 +1,7 @@
 # 测试数据准备：创建虚拟用户、冲突夹具房型与唯一一间房，并可清理上一轮压测产生的订单。
 """Database fixtures used only by the HTTP test harness."""
 
-from datetime import date
+from datetime import date, timedelta
 
 import pymysql
 from werkzeug.security import generate_password_hash
@@ -14,6 +14,7 @@ from ..config import (
     MANAGER_EMAIL,
     MANAGER_PASSWORD,
     database_settings,
+    hotel_today,
 )
 from ..lib.http import GuestClient
 
@@ -180,6 +181,153 @@ def remove_conflict_fixture():
             cursor.execute(
                 "SELECT id FROM room_types WHERE code = %s", (CONFLICT_ROOM_TYPE_CODE,)
             )
+            row = cursor.fetchone()
+            if not row:
+                return
+            room_type_id = row["id"]
+            _delete_bookings(cursor, "WHERE b.room_type_id = %s", (room_type_id,))
+            cursor.execute("DELETE FROM room_blocks WHERE room_id IN "
+                           "(SELECT id FROM rooms WHERE room_type_id = %s)", (room_type_id,))
+            cursor.execute("DELETE FROM rooms WHERE room_type_id = %s", (room_type_id,))
+            cursor.execute("DELETE FROM room_types WHERE id = %s", (room_type_id,))
+        connection.commit()
+
+
+def _insert_fixture_booking(cursor, *, customer_id, actor_user_id, room_type_id, room_id,
+                            check_in, check_out, price, label):
+    """Insert one confirmed fixture booking with its nights and price lines."""
+
+    nights = (check_out - check_in).days
+    cursor.execute(
+        "INSERT INTO bookings (customer_id, room_id, room_type_id, actor_user_id, "
+        "idempotency_key, request_digest, check_in, check_out, guests, status, total, note) "
+        "VALUES (%s, %s, %s, %s, %s, 'dense-fixture', %s, %s, 1, 'confirmed', %s, %s)",
+        (customer_id, room_id, room_type_id, actor_user_id, f"dense-fixture-{label}",
+         check_in, check_out, price * nights, "peak-season fixture"),
+    )
+    booking_id = cursor.lastrowid
+    for day in range(nights):
+        night = check_in + timedelta(days=day)
+        cursor.execute(
+            "INSERT INTO room_nights (room_id, stay_date, booking_id) VALUES (%s, %s, %s)",
+            (room_id, night, booking_id),
+        )
+        cursor.execute(
+            "INSERT INTO booking_price_lines (booking_id, stay_date, amount) "
+            "VALUES (%s, %s, %s)",
+            (booking_id, night, price),
+        )
+    return booking_id
+
+
+def ensure_dense_fixture(code, room_prefix, start_offset=20, nights=3, rooms=6):
+    """Build a high-pressure fixture with two free rooms that have different gaps.
+
+    Four of six rooms are occupied on the target night, so projected pressure is
+    ``(4 + 1) / 6 = 83.3%`` and the dense strategy applies.  The two free rooms
+    have the same room type but different continuous gaps:
+
+    * ``<prefix>905`` - occupied six nights before, one night after: slack 1,
+      load 7.
+    * ``<prefix>906`` - one night before, one night after: slack 5, load 2.
+
+    Dense allocation should pick 905 (least slack); balanced allocation (a
+    threshold above 83.3%) should pick 906 (lower load).  The fixture is
+    idempotent: previous bookings for this room type are removed first.
+    """
+
+    start = hotel_today() + timedelta(days=start_offset)
+    end = start + timedelta(days=nights)
+    account = ensure_guest_accounts(1, prefix="vu")[0]
+    with connect() as connection:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT id FROM customers WHERE user_id = %s",
+                           (account["user_id"],))
+            customer_id = cursor.fetchone()["id"]
+            cursor.execute("SELECT id FROM room_types WHERE code = %s", (code,))
+            row = cursor.fetchone()
+            if row is None:
+                cursor.execute(
+                    "INSERT INTO room_types "
+                    "(code, name, description, capacity, base_price, listed, bed_type) "
+                    "VALUES (%s, %s, %s, 2, 300.00, 1, 'double')",
+                    (code, f"Load Test Dense {room_prefix}", "Peak-season allocation fixture."),
+                )
+                room_type_id = cursor.lastrowid
+            else:
+                room_type_id = row["id"]
+            room_ids = []
+            for index in range(rooms):
+                number = f"{room_prefix}{901 + index}"
+                cursor.execute("SELECT id FROM rooms WHERE number = %s", (number,))
+                row = cursor.fetchone()
+                if row is None:
+                    cursor.execute(
+                        "INSERT INTO rooms (number, room_type_id, operational_from, "
+                        "housekeeping, has_window) VALUES (%s, %s, %s, 'clean', 1)",
+                        (number, room_type_id, date(2020, 1, 1)),
+                    )
+                    room_ids.append(cursor.lastrowid)
+                else:
+                    room_ids.append(row["id"])
+                    cursor.execute(
+                        "UPDATE rooms SET room_type_id = %s, housekeeping = 'clean', "
+                        "operational_until = NULL, last_allocated_at = NULL WHERE id = %s",
+                        (room_type_id, row["id"]),
+                    )
+            _delete_bookings(cursor, "WHERE b.room_type_id = %s", (room_type_id,))
+            for room_id in room_ids[:4]:
+                _insert_fixture_booking(
+                    cursor, customer_id=customer_id, actor_user_id=account["user_id"],
+                    room_type_id=room_type_id, room_id=room_id,
+                    check_in=start, check_out=start + timedelta(days=1),
+                    price=300, label=f"night1-{room_id}",
+                )
+            _insert_fixture_booking(
+                cursor, customer_id=customer_id, actor_user_id=account["user_id"],
+                room_type_id=room_type_id, room_id=room_ids[4],
+                check_in=start - timedelta(days=6), check_out=start,
+                price=300, label=f"before-long-{room_ids[4]}",
+            )
+            _insert_fixture_booking(
+                cursor, customer_id=customer_id, actor_user_id=account["user_id"],
+                room_type_id=room_type_id, room_id=room_ids[4],
+                check_in=end + timedelta(days=1), check_out=end + timedelta(days=2),
+                price=300, label=f"after-one-{room_ids[4]}",
+            )
+            _insert_fixture_booking(
+                cursor, customer_id=customer_id, actor_user_id=account["user_id"],
+                room_type_id=room_type_id, room_id=room_ids[5],
+                check_in=start - timedelta(days=2), check_out=start - timedelta(days=1),
+                price=300, label=f"before-one-{room_ids[5]}",
+            )
+            _insert_fixture_booking(
+                cursor, customer_id=customer_id, actor_user_id=account["user_id"],
+                room_type_id=room_type_id, room_id=room_ids[5],
+                check_in=end + timedelta(days=7), check_out=end + timedelta(days=8),
+                price=300, label=f"after-four-{room_ids[5]}",
+            )
+        connection.commit()
+    return {
+        "code": code,
+        "room_type_id": room_type_id,
+        "rooms": room_ids,
+        "numbers": [f"{room_prefix}{901 + index}" for index in range(rooms)],
+        "check_in": start.isoformat(),
+        "check_out": end.isoformat(),
+        "nights": nights,
+        "expected_dense_room": room_ids[4],
+        "expected_balanced_room": room_ids[5],
+        "fixture_pressure": "5/6",
+    }
+
+
+def remove_dense_fixture(code):
+    """Remove a dense fixture's bookings and rooms after the suite."""
+
+    with connect() as connection:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT id FROM room_types WHERE code = %s", (code,))
             row = cursor.fetchone()
             if not row:
                 return

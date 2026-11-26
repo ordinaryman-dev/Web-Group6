@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hero Hotel Booking System — HTTP Concurrency, Stress and Data-Consistency Test Report</title>
+<style>
+  :root {
+    --green: #1f4d3a;
+    --green-soft: #e8f0eb;
+    --gold: #b8860b;
+    --red: #a33a2a;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #dfe6e1;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Calibri", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    font-size: 10.2pt;
+    line-height: 1.65;
+  }
+  @page { size: A4; margin: 16mm 14mm 15mm; }
+  h1, h2, h3, h4 { color: var(--green); line-height: 1.3; }
+  h1 { font-size: 25pt; margin: 0 0 8pt; }
+  h2 {
+    font-size: 16.5pt;
+    margin: 0 0 10pt;
+    padding: 0 0 6pt 10pt;
+    border-left: 6px solid var(--green);
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 12pt; margin: 15pt 0 6pt; }
+  h4 { font-size: 10.8pt; margin: 12pt 0 4pt; color: #2f5d4a; }
+  p { margin: 5pt 0; text-align: justify; }
+  ul, ol { margin: 5pt 0 5pt 18pt; padding: 0; }
+  li { margin: 2.5pt 0; }
+  a { color: var(--green); text-decoration: none; }
+  code {
+    font-family: Consolas, "Cascadia Mono", monospace;
+    font-size: 8.8pt;
+    background: #f2f6f3;
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+  pre {
+    font-family: Consolas, "Cascadia Mono", monospace;
+    font-size: 8.4pt;
+    line-height: 1.5;
+    background: #f7faf8;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--green);
+    padding: 8pt 10pt;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    page-break-inside: avoid;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 7pt 0 9pt;
+    font-size: 8.6pt;
+    page-break-inside: avoid;
+  }
+  th {
+    background: var(--green-soft);
+    color: var(--green);
+    font-weight: 600;
+    text-align: left;
+    padding: 5pt 6pt;
+    border: 1px solid var(--line);
+    vertical-align: bottom;
+  }
+  td {
+    padding: 4.5pt 6pt;
+    border: 1px solid var(--line);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) td { background: #fbfcfb; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.center, th.center { text-align: center; }
+  .small { font-size: 8.6pt; color: var(--muted); }
+  .cover {
+    background: var(--green);
+    color: #f5f2e9;
+    padding: 34mm 18mm 20mm;
+    margin: -16mm -14mm 0;
+    min-height: 261mm;
+    position: relative;
+  }
+  .cover .eyebrow {
+    letter-spacing: 2.2pt;
+    font-size: 9pt;
+    color: #cdbf9a;
+    text-transform: uppercase;
+    margin-bottom: 22mm;
+  }
+  .cover h1 { color: #ffffff; font-size: 34pt; margin-bottom: 4mm; }
+  .cover .subtitle {
+    font-size: 17pt;
+    color: #e9e1cd;
+    font-weight: 300;
+    margin-bottom: 28mm;
+  }
+  .cover .rule { width: 38mm; height: 2px; background: #cdbf9a; margin: 0 0 10mm; }
+  .cover .meta { font-size: 9.6pt; color: #e6e0d0; line-height: 1.9; }
+  .cover .meta b { color: #ffffff; font-weight: 600; }
+  .cover .foot {
+    position: absolute;
+    left: 18mm; right: 18mm; bottom: 16mm;
+    font-size: 8.4pt;
+    color: #b9c9bf;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 5mm;
+  }
+  .cover-kpis { display: flex; gap: 4mm; margin-top: 20mm; }
+  .cover-kpis div {
+    flex: 1;
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 5mm 4mm;
+    border-radius: 2mm;
+  }
+  .cover-kpis b { display: block; font-size: 20pt; color: #ffffff; line-height: 1.2; }
+  .cover-kpis span { font-size: 8.2pt; color: #cfdcd4; }
+  .page-break { page-break-before: always; }
+  .toc { margin-top: 6mm; }
+  .toc ol { margin-left: 20pt; }
+  .toc li { margin: 4pt 0; font-size: 10.4pt; }
+  .toc .sub { margin-left: 16pt; font-size: 9.2pt; color: var(--muted); }
+  .kpi-grid { display: flex; gap: 3mm; margin: 8pt 0 12pt; }
+  .kpi {
+    flex: 1;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--green);
+    padding: 7pt 8pt 6pt;
+    background: #fbfdfb;
+  }
+  .kpi b { display: block; font-size: 17pt; color: var(--green); line-height: 1.25; }
+  .kpi span { font-size: 8.2pt; color: var(--muted); }
+  .callout {
+    border-left: 4px solid var(--green);
+    background: var(--green-soft);
+    padding: 7pt 10pt;
+    margin: 9pt 0;
+    border-radius: 0 3px 3px 0;
+  }
+  .callout.warn { border-left-color: var(--gold); background: #fbf5e4; }
+  .callout.bad { border-left-color: var(--red); background: #fbeeeb; }
+  .pass { color: #1f6b47; font-weight: 600; }
+  .fail { color: var(--red); font-weight: 600; }
+  .warn-text { color: #8a6508; font-weight: 600; }
+  figure {
+    margin: 10pt 0 12pt;
+    page-break-inside: avoid;
+    text-align: center;
+  }
+  figure img {
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  }
+  figcaption {
+    margin-top: 4pt;
+    font-size: 8.4pt;
+    color: var(--muted);
+    text-align: center;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 7.8pt;
+    padding: 1px 6px;
+    border-radius: 10px;
+    background: var(--green-soft);
+    color: var(--green);
+    margin-right: 4px;
+  }
+  .tag.red { background: #fbeeeb; color: var(--red); }
+  .tag.gold { background: #fbf5e4; color: #8a6508; }
+  .note { font-size: 8.6pt; color: var(--muted); }
+  .sig { margin-top: 18pt; font-size: 9pt; color: var(--muted); }
+</style>
+<body>
+
+<!-- ============================ COVER ============================ -->
+<div class="cover">
+  <div class="eyebrow">COMP3019J Group 6 · Milestone 2 · Test Report</div>
+  <h1>Hero Hotel<br>Booking System</h1>
+  <div class="subtitle">Peak-Season Allocation, Concurrency, Stress and Asynchronous Client Tests</div>
+  <div class="rule"></div>
+  <div class="meta">
+    <div><b>Version tested:</b> main @ 3d98ba5 — dual-mode room allocation (70% pressure switch)</div>
+    <div><b>Changes:</b> peak-season allocation; no database migration; UI unchanged</div>
+    <div><b>Test date:</b> 2026-11-26</div>
+    <div><b>Method:</b> black-box HTTP (threaded and asyncio clients), real login and CSRF</div>
+    <div><b>Environment:</b> Windows 10.0.26300 · Python 3.13.5 · MySQL 8.0.29 InnoDB</div>
+  </div>
+  <div class="cover-kpis">
+    <div><b>153</b><span>automated tests passed</span></div>
+    <div><b>7 / 7</b><span>sync rounds, one booking each</span></div>
+    <div><b>3 / 3</b><span>async rounds, one booking each</span></div>
+    <div><b>67,000+</b><span>HTTP requests recorded</span></div>
+    <div><b>0</b><span>5xx responses</span></div>
+  </div>
+  <div class="foot">Hero Hotel · 293 rooms · Hangzhou　|　Test code: <code style="background:rgba(255,255,255,.12);color:#f5f2e9">loadtest/</code>　|　Report: <code style="background:rgba(255,255,255,.12);color:#f5f2e9">docs/test-report-2026-11-26/</code></div>
+</div>
+
+<!-- ============================ CONTENTS ============================ -->
+<h2 style="margin-top:0">Contents</h2>
+<div class="toc">
+<ol>
+  <li>Overview <span class="sub">1.1 Version and changes　1.2 Objectives　1.3 Environment　1.4 Data and tooling</span></li>
+  <li>Test strategy <span class="sub">2.1 Layer coverage　2.2 Peak-season allocation design　2.3 Conflict design　2.4 Stress scenarios　2.5 Invariants　2.6 Exit criteria</span></li>
+  <li>Automated regression results</li>
+  <li>Concurrency and conflict results <span class="sub">4.1 Same-room contention　4.2 Idempotency　4.3 False sold-out probe　4.4 Database evidence</span></li>
+  <li>Peak-season allocation results <span class="sub">5.1 Pressure fixture　5.2 Dense vs balanced　5.3 Concurrent high pressure　5.4 Findings</span></li>
+  <li>Stress-test results <span class="sub">6.1 Three scenarios　6.2 Ramp and saturation　6.3 Outcomes and stability　6.4 Saturation analysis</span></li>
+  <li>Asynchronous client tests <span class="sub">7.1 Method　7.2 Correctness　7.3 Async vs threaded throughput</span></li>
+  <li>Old vs new allocation A/B <span class="sub">8.1 Method　8.2 Results　8.3 Root cause and recommendation</span></li>
+  <li>Data-consistency checks</li>
+  <li>UI and end-to-end evidence</li>
+  <li>Defects and risks</li>
+  <li>Conclusion and exit-criteria review</li>
+  <li>Reproduction steps and test-code inventory</li>
+</ol>
+</div>
+
+<div class="callout">
+<b>Verdict in one paragraph.</b> The peak-season allocation algorithm is functionally correct: at 83.3% projected pressure it chose the room with the least remaining slack (room 299, one spare night) while the same fixture under a 100% threshold chose the low-load room (306, five spare nights); 20 clients competing for the two free rooms produced exactly two bookings and six room-nights. All 153 MySQL regression tests, 15/15 consistency invariants and 9/9 seed checks pass, with no 5xx. The new pressure queries, however, run twice per allocation — the second time while holding the room row lock — and under the bursty 20-VU mixed workload this cuts throughput from 45.5 to 27.5 req/s and pushes P95 from 0.30 s to 1.06 s. The design load is therefore validated at 15 VU for mixed traffic, and the ranking step should be optimised before production or before raising the load.
+</div>
+
+<!-- ============================ 1 ============================ -->
+<h2 class="page-break">1　Overview</h2>
+
+<h3>1.1 Version and changes</h3>
+<table>
+<tr><th style="width:22%">Item</th><th>Detail</th></tr>
+<tr><td>Repository</td><td><code>hotel_booking_website</code>, branch <code>main</code></td></tr>
+<tr><td>Base commit</td><td><code>67a2ee7</code> — English edition of the previous M2 report (application code identical to <code>17a21e4</code>)</td></tr>
+<tr><td>Version tested</td><td><code>3d98ba5</code> — “按70%预订压力切换分房策略，兼顾轮换与连续空档”</td></tr>
+<tr><td>Application change</td><td>Dual-mode allocation: below the threshold, the previous load/rotation order; at or above it, the smallest continuous free gap first. New <code>booking_pressure</code> and <code>gap_scores</code> in <code>app/allocation.py</code>; threshold validated at startup and passed to Sessions through the engine.</td></tr>
+<tr><td>Configuration</td><td><code>ALLOCATION_DENSE_THRESHOLD</code>, default <code>0.70</code> (fraction, not a percentage); <code>0</code> forces dense mode, <code>1</code> switches only at 100%.</td></tr>
+<tr><td>Database head</td><td>Alembic <code>20261121_11</code>; no migration in this commit</td></tr>
+<tr><td>Inventory</td><td>293 rooms, 6 room types, 7 demo bookings</td></tr>
+</table>
+
+<h3>1.2 Objectives</h3>
+<ul>
+  <li>No functional regression: all 153 MySQL integration tests must pass on the new allocation code.</li>
+  <li>Prove the mode switch: under the same 83.3% pressure fixture, the default 70% threshold must select the least-slack room and a 100% threshold must select the low-load room.</li>
+  <li>Prove concurrency safety is unchanged: the same room must still yield exactly one booking under 2-way and 20-way contention, and a high-pressure room type with two free rooms must yield exactly two bookings.</li>
+  <li>Measure the cost of the new ranking on the read and write paths, including a controlled A/B against <code>67a2ee7</code>.</li>
+  <li>Add an asynchronous (asyncio/aiohttp) client layer and show that the correctness results and the throughput envelope do not depend on the client runtime.</li>
+  <li>Re-run all consistency and seed checks and publish the raw evidence with this report.</li>
+</ul>
+
+<h3>1.3 Environment</h3>
+<table>
+<tr><th style="width:24%">Item</th><th>Configuration</th></tr>
+<tr><td>Operating system</td><td>Windows 10.0.26300 x64</td></tr>
+<tr><td>Python</td><td>3.13.5 (project virtual environment <code>.venv</code>)</td></tr>
+<tr><td>Web stack</td><td>Flask 3.1.3, Flask-SQLAlchemy 3.1.1, SQLAlchemy 2.0.57</td></tr>
+<tr><td>Database</td><td>MySQL 8.0.29, InnoDB, utf8mb4, local <code>127.0.0.1:3306</code></td></tr>
+<tr><td>Application server</td><td>Werkzeug development server, <code>threaded=True</code>, ports 5001 (default 0.70) and 5002 (threshold 1.0); pool 20 + 40 overflow, enlarged only by the test launcher</td></tr>
+<tr><td>Test database</td><td><code>hero_test_20261116</code> for HTTP tests; <code>hero_test_20261113b</code> rebuilt empty for pytest</td></tr>
+<tr><td>Clients</td><td><code>requests</code> 2.34.2 + <code>ThreadPoolExecutor</code>; <code>aiohttp</code> 3.14.5 + <code>asyncio</code>; no Locust/JMeter</td></tr>
+<tr><td>Charts</td><td>matplotlib 3.11.2; English and Chinese labels via <code>--lang</code></td></tr>
+</table>
+
+<h3>1.4 Data and tooling</h3>
+<p>The test database was rebuilt from an empty schema with <code>flask db upgrade</code> and seeded in the documented order: <code>seed-demo</code>, <code>seed-rooms</code>, <code>seed-desk</code>. This yields 293 rooms, 6 room types and 7 demo bookings. Test accounts are created by <code>loadtest/lib/seed.py</code>: <code>vu001@load.test</code> … <code>vu040@load.test</code>, the idempotency account, and <code>manager@load.test</code>. Every virtual user logs in independently; every booking request uses the idempotency key generated by its confirmation page.</p>
+<p>Three dedicated fixtures isolate the new behaviour without touching the 293-room demo:</p>
+<ul>
+<li><b>lt-conflict</b> — one physical room (<code>LT901</code>) for same-room contention.</li>
+<li><b>lt-dense</b> / <b>lt-dense-b</b> — six rooms each, four occupied on the target night, two free rooms with different gaps. Used for the 70% vs 100% comparison.</li>
+<li><b>lt-dense-c</b> — the same six-room shape, used for 20 concurrent clients competing for two free rooms.</li>
+</ul>
+<p>The fixtures create confirmed bookings, room-nights and nightly price lines so the consistency queries treat them exactly like real reservations. They are removed after the suite; the demo database returns to 293 rooms / 6 types / 7 bookings.</p>
+
+<!-- ============================ 2 ============================ -->
+<h2 class="page-break">2　Test strategy</h2>
+
+<h3>2.1 Layer coverage</h3>
+<table>
+<tr><th style="width:6%">Layer</th><th style="width:44%">Scope</th><th>Artifact</th><th style="width:10%">Result</th></tr>
+<tr><td>L1</td><td>Pricing, search JSON, date and capacity validation</td><td><code>test_pricing.py</code>, <code>test_search_api.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L2</td><td>Allocation, row locks, deadlock retry, rollback</td><td><code>test_allocation.py</code> (real MySQL 1213 deadlock)</td><td class="pass">Pass</td></tr>
+<tr><td>L3</td><td>HTTP: guest, front desk, manager</td><td><code>test_frontdesk*.py</code>, <code>test_manager*.py</code>, <code>test_guest*.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L4</td><td>Cross-end flow and status feed</td><td><code>test_cross_end_flow.py</code>, <code>test_frontdesk_notifications.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L5</td><td>Regression and requirement close-out</td><td><code>test_regressions.py</code>, <code>test_requirement_closeout.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L6</td><td>HTTP concurrency and conflict</td><td><code>loadtest/run_conflict.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L7</td><td>HTTP stress and ramp</td><td><code>loadtest/run_stress.py</code>, <code>run_ramp.py</code></td><td class="pass">Pass</td></tr>
+<tr><td>L8</td><td><b>Peak-season allocation over HTTP</b> (new)</td><td><code>test_allocation_pressure.py</code>, <code>loadtest/run_async.py --suite dense</code></td><td class="pass">Pass</td></tr>
+<tr><td>L9</td><td><b>asyncio / aiohttp client</b> (new)</td><td><code>loadtest/lib/async_http.py</code>, <code>scenarios/async_suite.py</code></td><td class="pass">Pass</td></tr>
+</table>
+
+<h3>2.2 Peak-season allocation design</h3>
+<p>For every booking the application computes <b>projected pressure</b> for the requested room type and stay:</p>
+<pre>pressure = max over each night of  (committed rooms on that night + this incoming room) / sellable rooms</pre>
+<p>The denominator respects operating dates, effective maintenance (overlapping blocks deducted once) and same-day cleanliness; an overdue checked-in guest keeps consuming capacity. A replacement or date change excludes the original booking before adding the incoming room. The result is <b>not</b> the hotel-wide historical occupancy and is not averaged over the stay — the peak night decides.</p>
+<ul>
+<li><b>pressure &lt; threshold</b> (default 0.70): keep the previous order — lowest 30-day load, never allocated first, oldest allocation, room ID.</li>
+<li><b>pressure ≥ threshold</b>: prefer a bounded continuous gap, then the smallest slack (nights left before + after the stay), then fewer leftover pieces, then the previous load/rotation/ID order. Open gaps (no future end) sort after bounded gaps.</li>
+</ul>
+<p>The ordering is only a ranking. The row lock, the post-lock re-check, the <code>(room_id, stay_date)</code> unique constraint and the retry-on-<code>AllocationRetry</code> path are unchanged and remain the correctness mechanism.</p>
+
+<h3>2.3 Conflict design</h3>
+<p>The conflict suite does not call service functions. Each client performs the same five browser steps: GET the login page, submit the CSRF-protected login form, search, GET the confirmation page and extract its hidden fields (including <code>quote</code> and <code>idempotency_key</code>), then POST the booking. In the threaded suite all clients wait on a <code>threading.Barrier</code>; in the asyncio suite they wait on <code>asyncio.Barrier</code>. After every confirmation page is ready, the POSTs are released at the same instant.</p>
+<ul>
+<li><b>Two clients:</b> four rounds on different dates; exactly one success expected.</li>
+<li><b>Twenty clients:</b> three two-night rounds on <code>LT901</code>; exactly one success and nineteen explicit refusals expected.</li>
+<li><b>Idempotent replay:</b> one account, one key, ten independent sessions; all must resolve to the same booking and the database must contain one row.</li>
+<li><b>Idempotency conflict:</b> the same key with a different body must return <code>IDEMPOTENCY_MISMATCH</code> and create nothing.</li>
+<li><b>False sold-out probe:</b> a sold-out date must return zero availability while another free date still returns one room.</li>
+</ul>
+
+<h3>2.4 Stress scenarios</h3>
+<table>
+<tr><th style="width:12%">Scenario</th><th style="width:14%">Virtual users</th><th>Behaviour</th><th style="width:22%">Main metric</th></tr>
+<tr><td>S-browse</td><td>20 (ramp 1–40)</td><td>Anonymous: 70% JSON search <code>/api/search</code>, 30% HTML search; random stay 1–12 days ahead, 1–3 nights.</td><td>Read throughput, P95, 5xx.</td></tr>
+<tr><td>S-book</td><td>15 (ramp 1–30)</td><td>Logged-in guest: search → confirmation page → booking POST; fresh idempotency key per confirmation; think time 0.8–1.6 s.</td><td>Real booking success, write throughput, busy/sold-out rate.</td></tr>
+<tr><td>S-mixed</td><td><b>15</b> (probe at 20)</td><td>55% JSON search, 15% HTML search, 25% booking, 5% “My bookings”.</td><td>Stability and fairness of mixed traffic.</td></tr>
+</table>
+<p>The ramp runs the same scenario at increasing user counts (browse 1/5/10/20/40, book 1/5/10/20/30), 30 seconds per level, and records throughput and P95. Load bookings are cleared between levels so inventory is not consumed by the previous level. The test server is restarted before a measurement block: a long-lived Werkzeug process on this shared machine drifts downward, and restarting removes that drift from the comparison.</p>
+
+<h3>2.5 Invariants and consistency SQL</h3>
+<p>Checks run through a separate PyMySQL connection after each suite. Every check expects zero; any non-zero result is a failure. Full SQL is in <code>loadtest/lib/dbcheck.py</code>; the fifteen invariants are unchanged from the previous pass (I1 overbooking, I2 overlapping active stays, I3–I5 room-night completeness, I6 nightly sums, I7 maintenance, I8–I9 idempotency, I10 refunds, I11 negatives, I12 booking vs physical room type, I13 retired periods, I14 orphans, I15 duplicate room-type names).</p>
+<p>I12 covers the whole database and I15 guards the F1 seed fix. The new fixtures add reservations through the same tables as real traffic, so every invariant also covers the peak-season path.</p>
+
+<h3>2.6 Exit criteria</h3>
+<table>
+<tr><th style="width:6%">ID</th><th>Criterion</th><th>Decision rule</th></tr>
+<tr><td>E1</td><td>No overbooking or overlapping active stays</td><td>I1 and I2 are zero</td></tr>
+<tr><td>E2</td><td>All consistency and seed invariants pass</td><td>I1–I15 zero; 9/9 seed checks</td></tr>
+<tr><td>E3</td><td>Exactly one successful booking per contention round</td><td>7/7 threaded and 3/3 asyncio rounds</td></tr>
+<tr><td>E4</td><td>No false sold-out</td><td>Sold-out date 0; free date 1</td></tr>
+<tr><td>E5</td><td>No 5xx responses</td><td>Zero across all scenarios</td></tr>
+<tr><td>E6</td><td>P95 ≤ 1 s at design load</td><td>S-browse 20 VU, S-book 15 VU, <b>S-mixed 15 VU</b></td></tr>
+<tr><td>E7</td><td>Business-refusal rate &lt; 1% at design load</td><td>S-book 15 VU</td></tr>
+</table>
+
+<!-- ============================ 3 ============================ -->
+<h2 class="page-break">3　Automated regression results</h2>
+<p>A fresh empty database was upgraded to <code>20261112_01</code>, populated with legacy data, then upgraded to head to cover migration compatibility. Command and output:</p>
+<pre>TEST_DATABASE_URL="mysql+pymysql://hero_app:***@127.0.0.1:3306/hero_test_20261113b?charset=utf8mb4" \
+python -m pytest -q
+........................................................................ [ 47%]
+........................................................................ [ 94%]
+.........                                                                [100%]
+153 passed in 62.51s</pre>
+<p>The 133 test functions expand to 153 parameterised cases. All pass; there are no skips or xfails. The new <code>test_allocation_pressure.py</code> contributes 14 functions / 23 cases.</p>
+<table>
+<tr><th>Test module</th><th class="num">Functions</th><th>Focus</th></tr>
+<tr><td><code>test_frontdesk_rules.py</code></td><td class="num">27</td><td>Check-in/out, date and room-type changes, extension, cancellation, no-show, payment/refund idempotency, blacklist</td></tr>
+<tr><td><code>test_frontdesk.py</code></td><td class="num">19</td><td>Workbench, search, order drawer, maintenance, tasks, cross-tab validation</td></tr>
+<tr><td><b><code>test_allocation_pressure.py</code></b></td><td class="num"><b>14</b></td><td><b>Threshold boundary, nightly peak including the incoming room, replacement exclusion, five/seven-night gaps, two-week stays, maintenance and operating edges, open gaps, original-room and manual preference, staff walk-in, post-lock strategy change, concurrent allocation, invalid configuration</b></td></tr>
+<tr><td><code>test_allocation.py</code></td><td class="num">12</td><td>Load-balanced allocation, row locks, real 1213 retry, rollback, concurrent candidates</td></tr>
+<tr><td><code>test_manager.py</code> / <code>test_manager_lists.py</code></td><td class="num">14</td><td>Room types, rooms, prices, staff, blacklist, reports, CSV, audit</td></tr>
+<tr><td><code>test_requirement_closeout.py</code></td><td class="num">12</td><td>Cancellation snapshot, unchanged-night pricing, extension payment, late cancellation request</td></tr>
+<tr><td><code>test_pricing.py</code> / <code>test_search_api.py</code></td><td class="num">13</td><td>Nightly prices, rule priority, search JSON and page agreement</td></tr>
+<tr><td><code>test_cross_end_flow.py</code> / <code>test_frontdesk_notifications.py</code></td><td class="num">6</td><td>Guest request → desk decision → status feed</td></tr>
+<tr><td><code>test_guest_request_*.py</code> / <code>test_interactions_gaps.py</code></td><td class="num">11</td><td>Request errors, withdrawal, interaction gaps</td></tr>
+<tr><td><code>test_regressions.py</code> / <code>test_consistency_rules.py</code></td><td class="num">3</td><td>Dirty room after checkout, overdue occupancy, dirty same-day room</td></tr>
+<tr><td><code>test_floorplan.py</code></td><td class="num">2</td><td>Irregular floors, SVG escaping</td></tr>
+</table>
+<div class="callout"><b>Regression conclusion.</b> The new allocation preserved permissions, transaction rollback, locking, retry, pricing snapshots and every front-desk rule. The test suite now covers the mode boundary and the gap ranking directly, so the HTTP layers below start from a verified functional base.</div>
+
+<!-- ============================ 4 ============================ -->
+<h2 class="page-break">4　Concurrency and conflict results</h2>
+
+<h3>4.1 Same-room contention</h3>
+<p>Every round uses one physical room. Clients prepare their confirmation pages and then POST together.</p>
+<table>
+<tr><th class="center">Round</th><th class="num">Clients</th><th>Stay</th><th class="num">Success</th><th class="num">Sold out</th><th>POST latency min / median / max (ms)</th><th class="num">DB bookings</th><th class="num">DB nights</th></tr>
+<tr><td class="center">1</td><td class="num">2</td><td>12-02 → 12-03</td><td class="num">1</td><td class="num">1</td><td>219 / 285 / 285</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td class="center">2</td><td class="num">2</td><td>12-03 → 12-04</td><td class="num">1</td><td class="num">1</td><td>344 / 391 / 391</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td class="center">3</td><td class="num">2</td><td>12-04 → 12-05</td><td class="num">1</td><td class="num">1</td><td>64 / 125 / 125</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td class="center">4</td><td class="num">2</td><td>12-05 → 12-06</td><td class="num">1</td><td class="num">1</td><td>65 / 103 / 103</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td class="center">5</td><td class="num">20</td><td>12-06 → 12-08</td><td class="num">1</td><td class="num">19</td><td>836 / 1011 / 1055</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td class="center">6</td><td class="num">20</td><td>12-08 → 12-10</td><td class="num">1</td><td class="num">19</td><td>892 / 1016 / 1060</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td class="center">7</td><td class="num">20</td><td>12-10 → 12-12</td><td class="num">1</td><td class="num">19</td><td>764 / 985 / 1024</td><td class="num">1</td><td class="num">2</td></tr>
+</table>
+<p><b>Key result.</b> All 7/7 rounds wrote exactly one booking, and every booking had the expected number of room-nights (1 for a one-night stay, 2 for two nights). With 20 clients, all 19 losers received a clear “sold out / no single room” refusal. There were no 5xx responses and no partial writes. The median for the 20-client rounds is now 0.98–1.02 s, slightly better than the 1.05–1.46 s recorded on the previous build; the new ranking did not lengthen the worst-case same-room queue.</p>
+
+<figure>
+  <img src="assets/charts/chart_conflict_outcomes.png" alt="Conflict outcomes">
+  <figcaption>Figure 1　Success/rejection per round. The bar height equals the number of clients; the green segment is always exactly one booking.</figcaption>
+</figure>
+<figure>
+  <img src="assets/charts/chart_conflict_latency.png" alt="Contention latency">
+  <figcaption>Figure 2　POST latency for the same room: 2 clients finish in 0.06–0.39 s; 20 clients queue on the Room row lock with a median of 0.98–1.02 s.</figcaption>
+</figure>
+
+<h3>4.2 Idempotency</h3>
+<p>Ten parallel submissions used one account and one key from ten independent sessions: all ten returned 200, all resolved to booking <code>13688</code>, and the database contained exactly one row for that actor/key pair. Re-sending the same key with a changed note returned <code>IDEMPOTENCY_MISMATCH</code> (“This request key belongs to a different booking.”) and left the stored count at one.</p>
+
+<h3>4.3 False sold-out probe</h3>
+<p>After each contention round the suite asked for the sold-out stay and for an unrelated free stay. All seven probes returned <b>0</b> for the booked dates and <b>1</b> for the free dates (status 200 in both cases), so a full room does not contaminate other dates.</p>
+
+<h3>4.4 Database evidence</h3>
+<table>
+<tr><th style="width:44%">Counter (delta across the conflict suite)</th><th>Value</th></tr>
+<tr><td>Innodb_row_lock_waits</td><td class="num">29</td></tr>
+<tr><td>Innodb_row_lock_time</td><td class="num">3,544 ms</td></tr>
+<tr><td>Average wait per lock event</td><td class="num">≈ 122 ms</td></tr>
+<tr><td>Slow_queries</td><td class="num">0</td></tr>
+<tr><td>Questions</td><td class="num">4,799</td></tr>
+<tr><td>Com_select / Com_insert</td><td class="num">3,175 / 40</td></tr>
+</table>
+<p>The 29 row-lock waits are the queue forming during the 20-client rounds. There were no slow queries and no aborted connections. The ~1 s latency band is the direct cost of serialising the same Room row: the winner holds the X lock through its write and commit, and each later request acquires the lock, re-checks availability and returns sold out.</p>
+
+<!-- ============================ 5 ============================ -->
+<h2 class="page-break">5　Peak-season allocation results</h2>
+
+<h3>5.1 Pressure fixture</h3>
+<p>Each dense fixture has six rooms of one type. Four rooms are occupied on the first night of the target stay, so the projected pressure is <code>(4 + 1) / 6 = 83.3%</code>, above the default 70% threshold. The two free rooms have deliberately different gaps:</p>
+<table>
+<tr><th>Room</th><th>Occupied before the stay</th><th>Occupied after the stay</th><th class="num">Slack</th><th class="num">Load</th></tr>
+<tr><td>D905 / E905</td><td>6 nights (−6 → 0)</td><td>1 night (+4 → +5)</td><td class="num">1</td><td class="num">7</td></tr>
+<tr><td>D906 / E906</td><td>1 night (−2 → −1)</td><td>1 night (+7 → +8)</td><td class="num">5</td><td class="num">2</td></tr>
+</table>
+<p>The stays are three nights inside the 14-day guest booking window; the surrounding fixture bookings extend beyond it, which also exercises the rule that gap edges are not truncated at day 14.</p>
+
+<figure>
+  <img src="assets/charts/chart_dense_allocation.png" alt="Peak-season allocation">
+  <figcaption>Figure 3　Peak-season fixture. Left: the six rooms around the target stay; D905 has a six-night block before and only one spare night after, D906 leaves five spare nights. Right: the slack score that the dense strategy minimises.</figcaption>
+</figure>
+
+<h3>5.2 Dense vs balanced assignment</h3>
+<p>The same fixture shape was served twice: once by the default server (threshold 0.70) and once by a server started with <code>ALLOCATION_DENSE_THRESHOLD=1.0</code>. Both bookings used the real guest flow.</p>
+<table>
+<tr><th>Mode (threshold)</th><th>Projected pressure</th><th class="num">Assigned room</th><th>Why</th><th class="center">Result</th></tr>
+<tr><td>Dense (0.70)</td><td class="num">83.3%</td><td class="num">299 (D905)</td><td>Smallest slack: 1 unused night</td><td class="pass">Pass</td></tr>
+<tr><td>Balanced (1.0)</td><td class="num">83.3%</td><td class="num">306 (E906)</td><td>Lowest load: 2 nights vs 7</td><td class="pass">Pass</td></tr>
+</table>
+<div class="callout"><b>Switch proven.</b> Under identical pressure the two configurations chose different rooms for the reason the design predicts. The 70% switch is therefore wired through the real HTTP path, not only through the unit tests, and the 100% setting cleanly disables it.</div>
+
+<h3>5.3 Concurrent high pressure</h3>
+<p>A third fixture (<code>lt-dense-c</code>) has the same shape: two free rooms, 83% pressure. Twenty asyncio clients prepared the same three-night confirmation page and submitted together.</p>
+<table>
+<tr><th>Metric</th><th>Expected</th><th>Actual</th><th class="center">Result</th></tr>
+<tr><td>Successful bookings</td><td class="num">2</td><td class="num">2</td><td class="pass">Pass</td></tr>
+<tr><td>Distinct assigned rooms</td><td>F905 and F906</td><td>311, 312</td><td class="pass">Pass</td></tr>
+<tr><td>Room-nights written</td><td class="num">6</td><td class="num">6</td><td class="pass">Pass</td></tr>
+<tr><td>Overbooking / duplicate night</td><td class="num">0</td><td class="num">0</td><td class="pass">Pass</td></tr>
+</table>
+<p>The other eighteen clients received explicit refusals. This is the important interaction between the new ranking and the old locking: two winners must end up in different rooms even though both initially ranked the same least-slack room first. The loser of that race rolls back, re-ranks in a fresh Session and takes the remaining room; the third and later clients find no candidate and are refused.</p>
+
+<h3>5.4 Findings</h3>
+<ul>
+<li>The pressure formula uses the peak night, not the average; the fixture reaches 83.3% on the first night and lower afterwards, and the dense mode still triggers.</li>
+<li>The gap ranking prefers bounded gaps and the least slack; the fixture confirms both the choice (D905) and the non-choice (D906) through the browser flow.</li>
+<li>High-pressure concurrency remains safe: two free rooms produce exactly two bookings, six room-nights and no duplicate night.</li>
+<li>The new queries add work to the booking path; Section 8 quantifies the cost and the conditions under which it matters.</li>
+</ul>
+
+<!-- ============================ 6 ============================ -->
+<h2 class="page-break">6　Stress-test results</h2>
+
+<h3>6.1 Three scenarios</h3>
+<p>Each design-load row is the median of three runs (S-mixed 15 VU: two runs). Ranges are given where the machine drifted by more than 5%.</p>
+<table>
+<tr><th>Scenario</th><th class="num">VU</th><th class="num">Duration (s)</th><th class="num">Requests</th><th class="num">Req/s</th><th class="num">P50 (ms)</th><th class="num">P95 (ms)</th><th class="num">P99 (ms)</th><th class="num">Max (ms)</th><th>Outcome</th></tr>
+<tr><td>S-browse</td><td class="num">20</td><td class="num">45</td><td class="num">4,752</td><td class="num">105.2</td><td class="num">134</td><td class="num">200</td><td class="num">258</td><td class="num">347</td><td>All normal; runs 99.8–105.2 req/s</td></tr>
+<tr><td>S-book</td><td class="num">15</td><td class="num">60</td><td class="num">1,800</td><td class="num">29.3</td><td class="num">66</td><td class="num">269</td><td class="num">585</td><td class="num">992</td><td>599 bookings; 1 busy</td></tr>
+<tr><td>S-mixed</td><td class="num">15</td><td class="num">60</td><td class="num">2,120</td><td class="num">34.7</td><td class="num">51</td><td class="num">274</td><td class="num">669</td><td class="num">1,126</td><td>351 bookings; 1 sold out</td></tr>
+<tr><td>S-mixed probe</td><td class="num">20</td><td class="num">60</td><td class="num">1,654</td><td class="num">26.9</td><td class="num">304</td><td class="num">1,061</td><td class="num">1,535</td><td class="num">2,357</td><td>272 bookings; 2 sold out</td></tr>
+<tr><td>S-book peak</td><td class="num">30</td><td class="num">30</td><td class="num">782</td><td class="num">23.3</td><td class="num">577</td><td class="num">2,256</td><td class="num">—</td><td class="num">—</td><td>253 bookings; 7 busy / 1 unavailable</td></tr>
+</table>
+<p>All three design scenarios stay below 1 s P95. The 1,061 ms row is the deliberate 20-VU mixed probe and is discussed in Section 8: it is the saturation point of the new ranking, not the design load.</p>
+
+<figure>
+  <img src="assets/charts/chart_latency_percentiles.png" alt="Latency percentiles">
+  <figcaption>Figure 4　P50/P95/P99 at design load. All three design scenarios stay below 1 s P95; the mixed 20-VU probe is not shown here and appears in Figure 13.</figcaption>
+</figure>
+<figure>
+  <img src="assets/charts/chart_latency_ecdf.png" alt="Latency ECDF">
+  <figcaption>Figure 5　Response-time ECDF. S-browse has the widest tail but stays below 0.35 s; S-book and S-mixed are dominated by short requests with a small booking tail.</figcaption>
+</figure>
+
+<h3>6.2 Ramp and saturation</h3>
+<table>
+<tr><th class="num">VU</th><th class="num">S-browse throughput</th><th class="num">S-browse P95</th><th class="num">S-book throughput</th><th class="num">S-book P95</th></tr>
+<tr><td class="num">1</td><td class="num">10.5</td><td class="num">65 ms</td><td class="num">2.1</td><td class="num">186 ms</td></tr>
+<tr><td class="num">5</td><td class="num">56.2</td><td class="num">62 ms</td><td class="num">10.7</td><td class="num">120 ms</td></tr>
+<tr><td class="num">10</td><td class="num">94.2</td><td class="num">92 ms</td><td class="num">15.2</td><td class="num">751 ms</td></tr>
+<tr><td class="num">20</td><td class="num">102.9</td><td class="num">194 ms</td><td class="num">28.3</td><td class="num">1,167 ms</td></tr>
+<tr><td class="num">30</td><td class="num">—</td><td class="num">—</td><td class="num">23.3</td><td class="num">2,256 ms</td></tr>
+<tr><td class="num">40</td><td class="num">108.3</td><td class="num">483 ms</td><td class="num">—</td><td class="num">—</td></tr>
+</table>
+<p>Single-scenario runs and ramp levels were executed separately; the same VU count can vary by roughly ±30% on this shared machine (see Section 8.1 for the restart protocol). The ramp is used for trends and saturation, not as a capacity promise.</p>
+
+<figure>
+  <img src="assets/charts/chart_ramp_browse.png" alt="Browse ramp">
+  <figcaption>Figure 6　S-browse ramp: throughput rises from 10.5 to 108.3 req/s at 40 VU; growth flattens after 20 VU and P95 rises from 65 to 483 ms.</figcaption>
+</figure>
+<figure>
+  <img src="assets/charts/chart_ramp_book.png" alt="Book ramp">
+  <figcaption>Figure 7　S-book ramp: the write path peaks at 28.3 req/s at 20 VU and returns 23.3 req/s at 30 VU while P95 rises to 2.26 s — the queue has become the bottleneck.</figcaption>
+</figure>
+
+<h3>6.3 Outcomes and stability</h3>
+<figure>
+  <img src="assets/charts/chart_outcomes.png" alt="Outcomes">
+  <figcaption>Figure 8　The three design scenarios issued 8,672 requests. S-browse and S-mixed had no non-normal response; S-book had one busy response per 1,800 requests. No 5xx occurred.</figcaption>
+</figure>
+<figure>
+  <img src="assets/charts/chart_timeline.png" alt="Mixed timeline">
+  <figcaption>Figure 9　S-mixed 15 VU requests per second: steady 30–40 req/s with no collapse, cliff or connection-pool exhaustion.</figcaption>
+</figure>
+<figure>
+  <img src="assets/charts/chart_db_contention.png" alt="DB contention">
+  <figcaption>Figure 10　Database-side contention: zero row-lock waits on the read path; 10–29 waits in write scenarios; zero slow queries in every scenario.</figcaption>
+</figure>
+
+<h3>6.4 Saturation analysis</h3>
+<ul>
+<li><b>Read path:</b> near-linear growth to 102.9 req/s at 20 VU; at 40 VU throughput is 108.3 req/s and P95 rises from 194 to 483 ms. This is queueing on a single-process Python server, not a database limit.</li>
+<li><b>Write path:</b> 28.3 req/s at 20 VU is the maximum observed; at 30 VU throughput falls to 23.3 req/s while P95 reaches 2.26 s and seven requests return busy. The write path is saturated between 15 and 20 VU.</li>
+<li><b>Mixed path:</b> 34.7 req/s at 15 VU with 274 ms P95; at 20 VU the same code returns 26.9 req/s and 1.06 s P95. The mixed workload has a cliff between 15 and 20 VU, and the cliff is steeper than the old code’s (Section 8).</li>
+<li><b>Absolute-value caveat:</b> the application is a single-process <code>flask run</code> server and the load generator shares the machine with MySQL. These numbers compare this build against itself and locate saturation; they are not production-capacity claims.</li>
+</ul>
+
+<figure>
+  <img src="assets/charts/chart_scaling_compare.png" alt="Scaling compare">
+  <figcaption>Figure 11　Read vs write scalability: about 108 req/s for reads and about 28 req/s for writes on the single-process development server.</figcaption>
+</figure>
+
+<!-- ============================ 7 ============================ -->
+<h2 class="page-break">7　Asynchronous client tests</h2>
+
+<h3>7.1 Method</h3>
+<p>A second client runtime was added in <code>loadtest/lib/async_http.py</code> and <code>loadtest/scenarios/async_suite.py</code>. It performs the same five browser steps (login form, CSRF, search, confirmation page, booking POST) using <code>aiohttp</code> and one event loop. Contention uses <code>asyncio.Barrier</code> so every coroutine is released on the same loop iteration; each virtual user owns an independent <code>ClientSession</code> with its own cookie jar. The suite reuses the same fixtures, accounts and result recorder as the threaded tests, so the two runtimes are directly comparable.</p>
+<p>This layer answers two questions: do the correctness results survive a different concurrency model, and is the measured throughput a property of the server or of the Python thread client?</p>
+
+<h3>7.2 Correctness</h3>
+<table>
+<tr><th>Test</th><th>Clients</th><th>Expected</th><th>Actual</th><th class="center">Result</th></tr>
+<tr><td>Same-room contention, 3 rounds</td><td class="num">20</td><td>1 success + 19 refusals per round</td><td>3/3 rounds exactly one booking, 2 nights each</td><td class="pass">Pass</td></tr>
+<tr><td>Idempotent replay</td><td class="num">10</td><td>One booking for one key</td><td>10× 200, one booking ID, one stored row</td><td class="pass">Pass</td></tr>
+<tr><td>Dense assignment (0.70)</td><td class="num">1</td><td>Least-slack room</td><td>Room 299 (D905), slack 1</td><td class="pass">Pass</td></tr>
+<tr><td>Balanced assignment (1.0)</td><td class="num">1</td><td>Low-load room</td><td>Room 306 (E906), load 2</td><td class="pass">Pass</td></tr>
+<tr><td>High-pressure concurrency</td><td class="num">20</td><td>2 bookings, 2 rooms, 6 nights</td><td>2 bookings, rooms 311/312, 6 nights</td><td class="pass">Pass</td></tr>
+</table>
+
+<h3>7.3 Async vs threaded throughput</h3>
+<table>
+<tr><th>Scenario</th><th class="num">Threaded req/s</th><th class="num">asyncio req/s</th><th class="num">Threaded P95</th><th class="num">asyncio P95</th><th>Difference</th></tr>
+<tr><td>S-browse 20 VU</td><td class="num">105.2</td><td class="num">110.5</td><td class="num">200 ms</td><td class="num">170 ms</td><td>+5% throughput</td></tr>
+<tr><td>S-book 15 VU</td><td class="num">29.3</td><td class="num">31.2</td><td class="num">269 ms</td><td class="num">196 ms</td><td>+6% throughput</td></tr>
+<tr><td>S-mixed 15 VU</td><td class="num">34.7</td><td class="num">39.2</td><td class="num">274 ms</td><td class="num">117 ms</td><td>+13% throughput</td></tr>
+</table>
+<p>The async client is not faster in any absolute sense — it issues the same requests to the same server — but it removes the client-side thread-pool overhead, so it recovers the last few percent of server capacity. Both runtimes agree within 13%, which is the point: <b>the envelope belongs to the server, not to the test client</b>.</p>
+<figure>
+  <img src="assets/charts/chart_async_compare.png" alt="Async vs threaded">
+  <figcaption>Figure 12　Threaded vs asyncio clients at the same design load. Throughput and P95 agree within 13%, so the measured ceiling is server-side; the async runtime also passes every contention and allocation test.</figcaption>
+</figure>
+
+<!-- ============================ 8 ============================ -->
+<h2 class="page-break">8　Old vs new allocation A/B</h2>
+
+<h3>8.1 Method</h3>
+<p>The previous build <code>67a2ee7</code> was checked out into a separate Git worktree, the <b>same new test harness</b> was copied over it, and the old application was started on port 5003 against the same database and MySQL instance. The new build ran on port 5001. Each server was restarted before its measurement block and both used the same pool size (20 + 40). S-mixed was run at 20 VU for 60 s twice on the old code and three times on the new code; S-book at 15 VU and 20 VU was also compared. This isolates the application change from client, fixture and database differences.</p>
+
+<h3>8.2 Results</h3>
+<table>
+<tr><th>Workload</th><th>Build</th><th class="num">Runs</th><th class="num">Median req/s</th><th class="num">Median P95</th><th class="num">Row-lock waits</th><th class="num">Lock wait time</th></tr>
+<tr><td rowspan="2">S-mixed 20 VU</td><td>Old <code>67a2ee7</code></td><td class="num">2</td><td class="num">45.5</td><td class="num">300 ms</td><td class="num">5</td><td class="num">45 ms</td></tr>
+<tr><td>New <code>3d98ba5</code></td><td class="num">3</td><td class="num">27.5</td><td class="num">1,061 ms</td><td class="num">17</td><td class="num">2,237 ms</td></tr>
+<tr><td rowspan="2">S-book 20 VU</td><td>Old <code>67a2ee7</code></td><td class="num">1</td><td class="num">35.3</td><td class="num">532 ms</td><td class="num">42</td><td class="num">1,258 ms</td></tr>
+<tr><td>New <code>3d98ba5</code></td><td class="num">1</td><td class="num">38.0</td><td class="num">347 ms</td><td class="num">51</td><td class="num">1,701 ms</td></tr>
+<tr><td rowspan="2">S-book 15 VU</td><td>Old <code>67a2ee7</code></td><td class="num">1</td><td class="num">29.7</td><td class="num">260 ms</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td>New <code>3d98ba5</code></td><td class="num">3</td><td class="num">29.3</td><td class="num">269 ms</td><td class="num">—</td><td class="num">—</td></tr>
+</table>
+<p>The regression is specific to the <b>bursty mixed workload at 20 VU</b>: throughput loses 40% and P95 grows 3.5×. The booking-only workload is unchanged at 15 VU and slightly better at 20 VU, and the two builds are within noise on the read path.</p>
+<figure>
+  <img src="assets/charts/chart_ab_mixed.png" alt="Old vs new mixed">
+  <figcaption>Figure 13　S-mixed 20 VU, median of repeated runs: the new allocation lowers throughput from 45.5 to 27.5 req/s and raises P95 from 300 ms to 1,061 ms.</figcaption>
+</figure>
+
+<h3>8.3 Root cause and recommendation</h3>
+<p>The new <code>ranked_candidates()</code> is called twice per allocation: once to choose a target, and once after <code>SELECT … FOR UPDATE</code> to re-validate the ranking. The second call now includes <code>room_inventory</code>, <code>booking_pressure</code> and (in dense mode) <code>gap_scores</code> — two to three extra aggregate queries plus the Python capacity loop — <b>while the Room row lock is held</b>. Under steady 15-VU booking traffic the critical section is short enough; under mixed traffic, where several requests arrive in a burst and contend for the same popular room type, later requests wait behind the longer re-ranking. The database counters agree: the new mixed run performs far fewer requests but records three times as many lock waits and 50× the lock time.</p>
+<div class="callout warn"><b>Recommendation (not a correctness defect).</b> Compute pressure and gap scores once per request, then re-validate only availability and the chosen room after the lock, or cache inventory/pressure for the short transaction. Until that change is made, keep mixed traffic at the validated 15-VU design load and do not treat the 20-VU mixed result as a supported configuration. The 70% threshold itself is correct; the cost is the duplicate ranking, not the policy.</div>
+
+<!-- ============================ 9 ============================ -->
+<h2 class="page-break">9　Data-consistency checks</h2>
+<p>The full check was run after the conflict suite, after the dense fixtures, after the asyncio suite and again after removing every fixture. All runs produced the table below (all values zero); the final run is in <code>loadtest/results/dbcheck_final.txt</code>.</p>
+<table>
+<tr><th style="width:8%">ID</th><th>Check</th><th class="num">Expected</th><th class="num">Actual</th><th class="center" style="width:10%">Result</th></tr>
+<tr><td>I1</td><td>Two room-nights for the same room and date (overbooking)</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I2</td><td>Overlapping active bookings on the same room</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I3</td><td>Active booking with a room-night count different from its stay</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I4</td><td>Room-night outside the booking stay</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I5</td><td>Cancelled/no-show booking still holding room-nights</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I6</td><td>Nightly amounts not equal to the booking total</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I7</td><td>Load-test booking inside a maintenance block</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I8</td><td>Multiple bookings for one actor/key pair</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I9</td><td>Multiple payments/refunds for one actor/key pair</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I10</td><td>Refund greater than successful payment for a booking</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I11</td><td>Negative booking total or nightly amount</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I12</td><td>Booking room type different from the physical room (whole DB)</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I13</td><td>Room-night in a retired period</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I14</td><td>Orphan room-night</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+<tr><td>I15</td><td>Duplicate room-type display name</td><td class="num">0</td><td class="num">0</td><td class="pass center">PASS</td></tr>
+</table>
+<p>The nine seed checks also pass after the fixtures are removed: 293 rooms, 6 room types, 7 demo bookings, no mismatched room type or amount, no guest over capacity, and nightly sums equal to totals (<code>loadtest/results/seed_check_after_fix.txt</code>).</p>
+<div class="callout"><b>“No 5xx” and “no dirty data” are different claims.</b> This test checks both the response layer and the database layer, so a 200 response cannot be mistaken for correct data. The dense fixtures are inserted through the same booking/room-night/price-line tables as real traffic, so I1–I15 exercise the new allocation path as well.</div>
+
+<!-- ============================ 10 ============================ -->
+<h2 class="page-break">10　UI and end-to-end evidence</h2>
+<p>The screenshots below were taken from the same application UI and demo data. The 2026-11-24 commit changes allocation only; no template, route or stylesheet changed, so the pages are identical to the previous pass. They show that the harness exercises real pages rather than writing directly to the database.</p>
+<figure>
+  <img src="assets/screenshots/01_guest_search.png" alt="Guest search">
+  <figcaption>Figure 14　Guest search for 23–25 November 2026: room types, nightly prices, two-night total and live availability. Searching does not lock a room.</figcaption>
+</figure>
+<figure>
+  <img src="assets/screenshots/02_guest_confirm.png" alt="Confirmation page">
+  <figcaption>Figure 15　Confirmation page: locked dates, price snapshot, guests, expected arrival and note; hidden fields carry the quote signature and this request’s idempotency key.</figcaption>
+</figure>
+<figure>
+  <img src="assets/screenshots/03_guest_booking_detail.png" alt="Booking detail">
+  <figcaption>Figure 16　Booking detail after submission: confirmed status, assigned room, nightly prices summing to the total, and the change/extension/cancellation actions.</figcaption>
+</figure>
+<figure>
+  <img src="assets/screenshots/05_frontdesk_board.png" alt="Front desk board">
+  <figcaption>Figure 17　Front-desk workbench: 293 rooms, 12-floor plan, 4 arrivals / 2 in house / 1 due out. The maintenance banner states that a block never overwrites an existing booking and offers a same-type move.</figcaption>
+</figure>
+<figure>
+  <img src="assets/screenshots/06_frontdesk_orders.png" alt="Front desk orders">
+  <figcaption>Figure 18　Front-desk order list: arrivals, room, stay, status, paid/due and late-arrival marker; room 301 shows Classic Single after the F1 seed fix.</figcaption>
+</figure>
+<figure>
+  <img src="assets/screenshots/08_manager_reports.png" alt="Manager report">
+  <figcaption>Figure 19　Manager occupancy report: exactly six room-type rows, with no duplicated City Twin / Harbour King rows.</figcaption>
+</figure>
+
+<!-- ============================ 11 ============================ -->
+<h2 class="page-break">11　Defects and risks</h2>
+
+<h3>11.1 Fixed defect F1 (carried from the previous pass)</h3>
+<p><code>seed-demo</code> created demo room types, <code>seed-rooms</code> reused the first listed type per bed type, and <code>seed-desk</code> then created a parallel Harbour King / City Twin catalogue and booked rooms 301–306 without correcting the booking room type. Seven demo bookings and thirteen room-nights disagreed with their physical rooms, and the manager report showed duplicate room types. The fix reuses the physical room type, repairs legacy rows on re-run and removes duplicate types with no rooms, bookings or price rules. I12 (whole database) and I15 guard it, plus nine seed checks. The current run passes 9/9.</p>
+
+<h3>11.2 Risk R1: the single-process development server is the throughput ceiling</h3>
+<p>S-browse reaches about 108 req/s at 40 VU and S-book peaks at 28.3 req/s at 20 VU; P95 at 30-VU booking is 2.26 s. This is not a business-logic defect: it is the result of a single-process <code>flask run</code>, the GIL and a co-located load generator. A deployment should use waitress/gunicorn with multiple workers, size the connection pool to the worker count, and serve static assets from a front-end server.</p>
+
+<h3>11.3 Risk R2: 20-way same-room contention is the worst case, not the norm</h3>
+<p>When 20 requests hit the same room together, strict two-phase locking makes 19 of them queue, with a median of 0.98–1.02 s. For a 293-room hotel this is far above normal collision probability. The design prioritises “never overbook”; the latency is an acceptable trade-off. A flash-sale-style hot room would need candidate pre-filtering or lease-based holds, not a weaker lock.</p>
+
+<h3>11.4 Risk R3 (new): mixed traffic has a saturation cliff between 15 and 20 VU</h3>
+<p>S-mixed at 15 VU: 34.7 req/s, 274 ms P95. At 20 VU: 26.9 req/s, 1,061 ms P95. The old code at the same point was 45.5 req/s and 300 ms. The validated design load for mixed traffic is therefore 15 VU; the 20-VU point is a probe, not a supported configuration.</p>
+
+<h3>11.5 Risk R4 (new): pressure and gap queries run inside the room-lock critical section</h3>
+<p>Section 8 isolates the cause: the new ranking is executed twice, and the second execution adds two to three aggregate queries while the chosen Room row is locked. The effect is small for booking-only traffic (29.3 vs 29.7 req/s at 15 VU) but large for bursty mixed traffic at 20 VU (−40% throughput, 3.5× P95). The policy is correct; the duplicate ranking is the cost. Recommended order of work: compute the ranking once, move pressure/gap reads outside the lock, and re-check only availability and the chosen room after <code>FOR UPDATE</code>.</p>
+
+<h3>11.6 Observation R5: business refusals are rare and correctly classified</h3>
+<p>Across the recorded runs, refusals were almost entirely the expected “room already taken” outcomes of the contention fixtures. At design load, S-book returned one busy response per 1,800 requests (≈0.06%); S-mixed 15 VU returned one sold-out response per 2,120 requests. Every refusal carried a clear message; none was a 5xx and none left a partial write.</p>
+
+<!-- ============================ 12 ============================ -->
+<h2 class="page-break">12　Conclusion and exit-criteria review</h2>
+<table>
+<tr><th style="width:6%">ID</th><th>Criterion</th><th>Measured</th><th class="center" style="width:20%">Verdict</th></tr>
+<tr><td>E1</td><td>No overbooking or overlapping active stays</td><td>I1=0, I2=0</td><td class="pass center">PASS</td></tr>
+<tr><td>E2</td><td>All consistency and seed invariants pass</td><td>15/15 invariants; 9/9 seed checks</td><td class="pass center">PASS</td></tr>
+<tr><td>E3</td><td>Exactly one successful booking per contention round</td><td>7/7 threaded; 3/3 asyncio</td><td class="pass center">PASS</td></tr>
+<tr><td>E4</td><td>No false sold-out</td><td>7/7 probes: 0 vs 1</td><td class="pass center">PASS</td></tr>
+<tr><td>E5</td><td>No 5xx responses</td><td>0</td><td class="pass center">PASS</td></tr>
+<tr><td>E6</td><td>P95 ≤ 1 s at design load</td><td>browse 20 VU: 200 ms; book 15 VU: 269 ms; mixed 15 VU: 274 ms</td><td class="pass center">PASS</td></tr>
+<tr><td>E7</td><td>Business-refusal rate &lt; 1% at design load</td><td>S-book 15 VU: 0.06%</td><td class="pass center">PASS</td></tr>
+</table>
+<p class="note">E6 is met at the validated design load. The separate 20-VU mixed probe fails the same 1 s line (1,061 ms) and is reported as Risk R3, not as a silent criterion change.</p>
+
+<p>For the peak-season build the test programme supports four conclusions:</p>
+<ul>
+<li><b>No functional regression.</b> All 153 MySQL integration tests pass, including the 23 new cases for threshold boundaries, nightly peak pressure, replacement exclusion, maintenance/operating edges, open gaps, original-room preference, post-lock strategy change and concurrent allocation.</li>
+<li><b>The new policy is correct and observable.</b> At 83.3% pressure the default 70% server chose the least-slack room (299, one spare night); the same fixture under a 100% threshold chose the low-load room (306, five spare nights). Twenty concurrent clients produced exactly two bookings in the two free rooms and six room-nights.</li>
+<li><b>Concurrency and data integrity still hold.</b> 2-way and 20-way same-room contention each produced exactly one booking; 10 parallel same-key submissions produced one booking; 15/15 SQL invariants and 9/9 seed checks pass; no 5xx occurred.</li>
+<li><b>The performance envelope is known, and one regression is quantified.</b> On this single-process server reads reach ~108 req/s and writes ~28 req/s. The design load (browse 20 VU, book 15 VU, mixed 15 VU) stays under 1 s P95. At 20-VU mixed traffic the new allocation loses ~40% throughput against <code>67a2ee7</code> because the ranking runs twice and the second run holds the room lock; this should be optimised before production.</li>
+</ul>
+<div class="callout"><b>Overall verdict: PASS for correctness and for the validated design load; CONDITIONAL for production capacity.</b> Row-level pessimistic locking, the unique constraint and request idempotency still produce no overbooking, dirty data or server errors. The peak-season policy adds no correctness risk. Its duplicate ranking inside the lock is a measurable performance risk that the next iteration should remove; until then, mixed traffic should be capped at 15 virtual users (about 35 req/s on this hardware) and the deployment should move off the single-process development server.</div>
+
+<!-- ============================ 13 ============================ -->
+<h2 class="page-break">13　Reproduction steps and test-code inventory</h2>
+
+<h3>13.1 Repository layout</h3>
+<pre>hotel_booking_website/
+├── app/allocation.py            # dual-mode ranking: pressure, gaps, lock re-check
+├── tests/test_allocation_pressure.py  # 14 new functions / 23 cases
+├── loadtest/                    # independent black-box HTTP harness
+│   ├── config.py                # base URL, database, accounts, fixture settings
+│   ├── serve_app.py             # test server launcher (larger DB pool)
+│   ├── run_conflict.py          # same-room contention + idempotency + false sold-out
+│   ├── run_stress.py            # S-browse / S-book / S-mixed
+│   ├── run_ramp.py              # stepwise user ramp
+│   ├── run_async.py             # NEW: asyncio conflict, dense allocation, stress
+│   ├── run_seed_check.py        # 9 seed-data regression checks
+│   ├── run_dbcheck.py           # I1–I15 consistency checks
+│   ├── lib/http.py              # threaded per-VU client, CSRF, search, booking
+│   ├── lib/async_http.py        # NEW: aiohttp per-VU client
+│   ├── lib/seed.py              # accounts, conflict/dense fixtures, cleanup
+│   ├── lib/dbcheck.py           # 15 invariants + MySQL counters
+│   ├── scenarios/conflict.py    # barrier-synchronised contention
+│   ├── scenarios/stress.py      # three virtual-user loops
+│   ├── scenarios/async_suite.py # NEW: asyncio contention and allocation suites
+│   ├── tools/make_charts.py     # charts, --lang zh|en
+│   ├── tools/html_to_docx.py    # HTML → DOCX/PDF layout
+│   └── results/                 # raw CSV/JSON, checks, A/B baseline
+└── docs/test-report-2026-11-26/ # this report and its assets</pre>
+
+<h3>13.2 Commands</h3>
+<pre># 1) Database and demo data
+python -m flask --app app db upgrade
+python -m flask --app app seed-demo
+python -m flask --app app seed-rooms
+python -m flask --app app seed-desk
+python -m loadtest.run_seed_check
+
+# 2) Test server on port 5001 (default threshold 0.70)
+python -m loadtest.serve_app
+# For the balanced comparison: ALLOCATION_DENSE_THRESHOLD=1.0 LOAD_PORT=5002
+
+# 3) Regression (dedicated empty database)
+TEST_DATABASE_URL="mysql+pymysql://.../hero_test_20261113b?charset=utf8mb4" \
+python -m pytest -q
+
+# 4) Conflict, stress and ramps
+python -m loadtest.run_conflict --two-clients 4 --heavy-clients 20 --heavy-rounds 3
+python -m loadtest.run_stress --scenario browse --users 20 --duration 45
+python -m loadtest.run_stress --scenario book   --users 15 --duration 60
+python -m loadtest.run_stress --scenario mixed  --users 15 --duration 60
+python -m loadtest.run_ramp --scenario browse --users 1,5,10,20,40 --duration 30
+python -m loadtest.run_ramp --scenario book --users 1,5,10,20,30 --duration 30
+
+# 5) Asynchronous suite and the 70% vs 100% comparison
+python -m loadtest.run_async --suite all --browse-users 20 --book-users 15 \
+  --mixed-users 15 --duration 60
+python -m loadtest.run_async --suite dense --mode balanced --base-url http://127.0.0.1:5002
+
+# 6) Final checks and charts
+python -m loadtest.run_dbcheck
+python -m loadtest.run_seed_check
+python loadtest/tools/make_charts.py --lang en --results loadtest/results \
+  --output docs/test-report-2026-11-26/assets/charts</pre>
+
+<h3>13.3 Evidence files</h3>
+<table>
+<tr><th style="width:42%">File</th><th>Contents</th></tr>
+<tr><td><code>results/pytest_baseline.txt</code></td><td>153 passed, with the empty-database migration path</td></tr>
+<tr><td><code>results/conflict.json</code> / <code>.csv</code></td><td>Seven contention rounds, per-request latency, DB counters, I1–I15</td></tr>
+<tr><td><code>results/async_summary.json</code></td><td>Asyncio conflict, dense assignment, balanced assignment, dense concurrency and the three stress summaries</td></tr>
+<tr><td><code>results/async_dense_dense.json</code>, <code>async_dense_balanced.json</code></td><td>Single-assignment evidence for the 70% and 100% servers</td></tr>
+<tr><td><code>results/browse_20u*.json</code>, <code>book_15u*.json</code>, <code>mixed_15u*.json</code></td><td>Three repetitions per design-load point</td></tr>
+<tr><td><code>results/mixed_20u*.json</code></td><td>20-VU mixed saturation probe (three runs)</td></tr>
+<tr><td><code>results/ab_old/</code></td><td>Old-build S-mixed 20 VU (two runs), S-book 15/20 VU and S-browse 20 VU</td></tr>
+<tr><td><code>results/ramp_browse.json</code>, <code>ramp_book.json</code></td><td>Stepwise ramp levels with DB deltas</td></tr>
+<tr><td><code>results/dbcheck_final.txt</code>, <code>seed_check_after_fix.txt</code></td><td>Final 15/15 and 9/9 outputs after fixture removal</td></tr>
+</table>
+
+<div class="sig">Report generated 2026-11-26 from the raw JSON/CSV files in <code>loadtest/results/</code>. Charts: <code>loadtest/tools/make_charts.py</code>. Layout: <code>loadtest/tools/html_to_docx.py</code> → DOCX → PDF.</div>
+
+</body>
+</html>

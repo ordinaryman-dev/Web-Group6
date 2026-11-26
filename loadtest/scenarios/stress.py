@@ -49,23 +49,27 @@ def run_browse(users=20, duration=45, base_url=BASE_URL, output_dir="loadtest/re
 
     recorder = Recorder("browse", users=users, label=label or f"browse_{users}u")
     rng = random.Random(20261121 + users)
-    public = public_api_client(base_url)
 
     def worker(vu, deadline):
+        # 每个虚拟用户独立 Session，避免 40 个线程挤在 urllib3 默认 10 条连接上。
+        public = public_api_client(base_url)
         local_rng = random.Random(rng.random())
-        while time.time() < deadline:
-            check_in, check_out = _stay(local_rng)
-            started = time.perf_counter()
-            if local_rng.random() < 0.7:
-                response = public.search_api(iso(check_in), iso(check_out), guests=1)
-                _record(recorder, "api_search", vu, response, started=started)
-            else:
-                response = public.search_page(
-                    iso(check_in), iso(check_out), guests=1,
-                    bed_type=local_rng.choice(["all", "double", "king", "twin"]),
-                )
-                _record(recorder, "search_page", vu, response, started=started)
-            time.sleep(0.05)
+        try:
+            while time.time() < deadline:
+                check_in, check_out = _stay(local_rng)
+                started = time.perf_counter()
+                if local_rng.random() < 0.7:
+                    response = public.search_api(iso(check_in), iso(check_out), guests=1)
+                    _record(recorder, "api_search", vu, response, started=started)
+                else:
+                    response = public.search_page(
+                        iso(check_in), iso(check_out), guests=1,
+                        bed_type=local_rng.choice(["all", "double", "king", "twin"]),
+                    )
+                    _record(recorder, "search_page", vu, response, started=started)
+                time.sleep(0.05)
+        finally:
+            public.close()
 
     recorder.start()
     _run_workers(worker, users, duration, recorder)
@@ -138,6 +142,8 @@ def run_book(users=15, duration=60, base_url=BASE_URL, output_dir="loadtest/resu
 
     recorder.start()
     _run_workers(worker, users, duration, recorder)
+    for client in clients:
+        client.close()
     recorder.stop()
     csv_path, json_path = recorder.write(output_dir)
     return recorder.summary(), csv_path, json_path
@@ -155,32 +161,37 @@ def run_mixed(users=20, duration=60, base_url=BASE_URL, output_dir="loadtest/res
         local_rng = random.Random(rng.random())
         client = clients[vu - 1]
         public = public_api_client(base_url)
-        while time.time() < deadline:
-            roll = local_rng.random()
-            try:
-                if roll < 0.55:
-                    check_in, check_out = _stay(local_rng)
-                    started = time.perf_counter()
-                    response = public.search_api(iso(check_in), iso(check_out), guests=1)
-                    _record(recorder, "api_search", vu, response, started=started)
-                elif roll < 0.70:
-                    check_in, check_out = _stay(local_rng)
-                    started = time.perf_counter()
-                    response = public.search_page(iso(check_in), iso(check_out), guests=1)
-                    _record(recorder, "search_page", vu, response, started=started)
-                elif roll < 0.95:
-                    _do_booking(recorder, client, vu, local_rng)
-                else:
-                    started = time.perf_counter()
-                    response = client.bookings_page()
-                    _record(recorder, "bookings_page", vu, response, started=started)
-            except Exception as exc:  # noqa: BLE001
-                recorder.record("mixed", vu, 0, 0, "http_error",
-                                detail=f"{type(exc).__name__}: {exc}")
-            time.sleep(local_rng.uniform(0.2, 0.8))
+        try:
+            while time.time() < deadline:
+                roll = local_rng.random()
+                try:
+                    if roll < 0.55:
+                        check_in, check_out = _stay(local_rng)
+                        started = time.perf_counter()
+                        response = public.search_api(iso(check_in), iso(check_out), guests=1)
+                        _record(recorder, "api_search", vu, response, started=started)
+                    elif roll < 0.70:
+                        check_in, check_out = _stay(local_rng)
+                        started = time.perf_counter()
+                        response = public.search_page(iso(check_in), iso(check_out), guests=1)
+                        _record(recorder, "search_page", vu, response, started=started)
+                    elif roll < 0.95:
+                        _do_booking(recorder, client, vu, local_rng)
+                    else:
+                        started = time.perf_counter()
+                        response = client.bookings_page()
+                        _record(recorder, "bookings_page", vu, response, started=started)
+                except Exception as exc:  # noqa: BLE001
+                    recorder.record("mixed", vu, 0, 0, "http_error",
+                                    detail=f"{type(exc).__name__}: {exc}")
+                time.sleep(local_rng.uniform(0.2, 0.8))
+        finally:
+            public.close()
 
     recorder.start()
     _run_workers(worker, users, duration, recorder)
+    for client in clients:
+        client.close()
     recorder.stop()
     csv_path, json_path = recorder.write(output_dir)
     return recorder.summary(), csv_path, json_path

@@ -1,0 +1,212 @@
+{
+  "fixture": {
+    "room_type_id": 7,
+    "room_id": 294,
+    "room_number": "LT901"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "kind": "async_book_20_clients",
+      "check_in": "2026-12-06",
+      "check_out": "2026-12-08",
+      "prepared": 20,
+      "clients": 20,
+      "outcomes": {
+        "sold_out": 19,
+        "success": 1
+      },
+      "successes": 1,
+      "only_one_booking": true,
+      "distinct_booking_ids": [
+        12630
+      ],
+      "post_latency_ms": [
+        1122.63,
+        1124.26,
+        1158.25,
+        1159.51,
+        1188.3,
+        1192.04,
+        1194.39,
+        1212.12,
+        1225.48,
+        1229.61,
+        1236.11,
+        1240.16,
+        1240.32,
+        1244.06,
+        1248.86,
+        1252.25,
+        1252.79,
+        1264.72,
+        1265.56,
+        1270.18
+      ],
+      "db": {
+        "bookings_for_round": 1,
+        "nights_for_round": 2,
+        "expected_nights": 2
+      }
+    },
+    {
+      "round": 2,
+      "kind": "async_book_20_clients",
+      "check_in": "2026-12-08",
+      "check_out": "2026-12-10",
+      "prepared": 20,
+      "clients": 20,
+      "outcomes": {
+        "sold_out": 19,
+        "success": 1
+      },
+      "successes": 1,
+      "only_one_booking": true,
+      "distinct_booking_ids": [
+        12631
+      ],
+      "post_latency_ms": [
+        946.32,
+        1021.85,
+        1052.97,
+        1055.9,
+        1065.77,
+        1081.45,
+        1085.7,
+        1087.79,
+        1093.25,
+        1100.15,
+        1102.01,
+        1112.45,
+        1112.72,
+        1131.55,
+        1147.26,
+        1148.85,
+        1151.22,
+        1153.04,
+        1158.32,
+        1160.22
+      ],
+      "db": {
+        "bookings_for_round": 1,
+        "nights_for_round": 2,
+        "expected_nights": 2
+      }
+    },
+    {
+      "round": 3,
+      "kind": "async_book_20_clients",
+      "check_in": "2026-12-10",
+      "check_out": "2026-12-12",
+      "prepared": 20,
+      "clients": 20,
+      "outcomes": {
+        "sold_out": 19,
+        "success": 1
+      },
+      "successes": 1,
+      "only_one_booking": true,
+      "distinct_booking_ids": [
+        12632
+      ],
+      "post_latency_ms": [
+        1067.98,
+        1126.61,
+        1194.75,
+        1201.2,
+        1213.02,
+        1240.7,
+        1242.94,
+        1285.95,
+        1299.02,
+        1302.54,
+        1317.27,
+        1324.18,
+        1325.81,
+        1331.04,
+        1347.36,
+        1354.09,
+        1365.8,
+        1372.09,
+        1376.09,
+        1380.19
+      ],
+      "db": {
+        "bookings_for_round": 1,
+        "nights_for_round": 2,
+        "expected_nights": 2
+      }
+    }
+  ],
+  "summary": {
+    "scenario": "async_conflict",
+    "label": "async_conflict",
+    "users": 20,
+    "started_at": 1795656956.4154127,
+    "finished_at": 1795656961.5745807,
+    "duration_s": 5.16,
+    "requests": 120,
+    "rps": 23.26,
+    "outcomes": {
+      "ok": 60,
+      "sold_out": 57,
+      "success": 3
+    },
+    "success_rate": 0.525,
+    "latency": {
+      "count": 120,
+      "min_ms": 143.89,
+      "mean_ms": 788.25,
+      "p50_ms": 645.81,
+      "p90_ms": 1285.95,
+      "p95_ms": 1331.04,
+      "p99_ms": 1376.09,
+      "max_ms": 1380.19
+    },
+    "latency_success_only": {
+      "count": 63,
+      "min_ms": 143.89,
+      "mean_ms": 409.01,
+      "p50_ms": 285.82,
+      "p90_ms": 642.34,
+      "p95_ms": 645.81,
+      "p99_ms": 1122.63,
+      "max_ms": 1122.63
+    },
+    "by_action": {
+      "book": {
+        "requests": 60,
+        "outcomes": {
+          "sold_out": 57,
+          "success": 3
+        },
+        "count": 60,
+        "min_ms": 946.32,
+        "mean_ms": 1199.32,
+        "p50_ms": 1194.75,
+        "p90_ms": 1331.04,
+        "p95_ms": 1365.8,
+        "p99_ms": 1380.19,
+        "max_ms": 1380.19
+      },
+      "prepare": {
+        "requests": 60,
+        "outcomes": {
+          "ok": 60
+        },
+        "count": 60,
+        "min_ms": 143.89,
+        "mean_ms": 377.18,
+        "p50_ms": 284.68,
+        "p90_ms": 640.8,
+        "p95_ms": 642.34,
+        "p99_ms": 645.81,
+        "max_ms": 645.81
+      }
+    }
+  },
+  "checks": {
+    "exactly_one_per_round": true,
+    "no_overbooking": true
+  }
+}

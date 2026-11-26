@@ -120,6 +120,11 @@ class GuestClient:
             f"{self.base_url}/guest/bookings/{booking_id}", timeout=self.timeout
         )
 
+    def close(self):
+        """Release the keep-alive connections owned by this virtual user."""
+
+        self.session.close()
+
     # -- booking --------------------------------------------------------
     def prepare_booking(self, room_type_id, check_in, check_out, guests=1):
         """Open the confirmation page and return the hidden form payload."""
@@ -220,5 +225,9 @@ def public_api_client(base_url, timeout=30):
                 },
                 timeout=timeout,
             )
+
+        def close(self):
+            # 结束虚拟用户时关闭连接，否则 keep-alive 会话会在服务端累积线程。
+            session.close()
 
     return PublicClient()
