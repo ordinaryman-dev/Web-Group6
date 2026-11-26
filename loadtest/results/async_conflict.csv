@@ -1,0 +1,121 @@
+﻿ts,scenario,label,users,action,vu,status_code,latency_ms,outcome,detail
+1795656957.066,async_conflict,async_conflict,20,prepare,1,200,637.33,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,2,200,635.37,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,3,200,643.56,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,4,200,611.28,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,5,200,641.68,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,6,200,639.48,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,7,200,552.06,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,8,200,641.88,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,9,200,589.35,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,10,200,642.34,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,11,200,604.55,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,12,200,597.99,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,13,200,611.21,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,14,200,619.02,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,15,200,640.8,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,16,200,637.47,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,17,200,645.81,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,18,200,642.53,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,19,200,640.48,ok,
+1795656957.066,async_conflict,async_conflict,20,prepare,20,200,638.97,ok,
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1236.11,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1270.18,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1225.48,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1240.16,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1252.79,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1248.86,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1159.51,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1265.56,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1212.12,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1244.06,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1122.63,success,Booking BK-012630 is confirmed.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1252.25,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1194.39,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1240.32,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1264.72,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1158.25,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1192.04,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1188.3,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1124.26,sold_out,No single room covers the entire stay.
+1795656958.339,async_conflict,async_conflict,20,book,0,200,1229.61,sold_out,No single room covers the entire stay.
+1795656958.65,async_conflict,async_conflict,20,prepare,1,200,256.0,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,2,200,157.56,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,3,200,238.47,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,4,200,201.52,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,5,200,251.85,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,6,200,196.25,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,7,200,247.64,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,8,200,238.75,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,9,200,254.78,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,10,200,249.22,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,11,200,254.13,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,12,200,143.89,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,13,200,214.82,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,14,200,196.19,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,15,200,248.77,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,16,200,248.04,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,17,200,242.8,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,18,200,242.64,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,19,200,243.42,ok,
+1795656958.65,async_conflict,async_conflict,20,prepare,20,200,251.16,ok,
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1160.22,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1021.85,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1081.45,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1087.79,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,946.32,success,Booking BK-012631 is confirmed.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1153.04,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1100.15,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1102.01,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1085.7,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1093.25,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1158.32,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1147.26,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1148.85,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1131.55,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1052.97,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1065.77,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1151.22,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1112.45,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1055.9,sold_out,No single room covers the entire stay.
+1795656959.814,async_conflict,async_conflict,20,book,0,200,1112.72,sold_out,No single room covers the entire stay.
+1795656960.14,async_conflict,async_conflict,20,prepare,1,200,282.81,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,2,200,288.13,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,3,200,293.87,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,4,200,269.01,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,5,200,291.21,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,6,200,285.82,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,7,200,222.71,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,8,200,289.3,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,9,200,290.96,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,10,200,290.09,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,11,200,291.23,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,12,200,231.68,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,13,200,253.04,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,14,200,262.91,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,15,200,276.85,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,16,200,284.68,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,17,200,284.85,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,18,200,289.35,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,19,200,281.85,ok,
+1795656960.14,async_conflict,async_conflict,20,prepare,20,200,279.19,ok,
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1285.95,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1380.19,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1194.75,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1376.09,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1067.98,success,Booking BK-012632 is confirmed.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1126.61,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1354.09,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1302.54,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1213.02,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1242.94,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1331.04,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1299.02,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1324.18,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1372.09,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1201.2,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1365.8,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1347.36,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1240.7,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1317.27,sold_out,No single room covers the entire stay.
+1795656961.523,async_conflict,async_conflict,20,book,0,200,1325.81,sold_out,No single room covers the entire stay.

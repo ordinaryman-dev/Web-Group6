@@ -1,0 +1,2 @@
+﻿ts,scenario,label,users,action,vu,status_code,latency_ms,outcome,detail
+1795656940.767,async_dense,async_dense_balanced,1,book,1,200,165.96,success,Booking BK-012629 is confirmed.

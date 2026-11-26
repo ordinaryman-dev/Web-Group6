@@ -1,0 +1,1924 @@
+﻿ts,scenario,label,users,action,vu,status_code,latency_ms,outcome,detail
+1795657024.569,async_book,async_book_15u,15,api_search,15,200,67.56,ok,
+1795657024.585,async_book,async_book_15u,15,api_search,3,200,81.56,ok,
+1795657024.59,async_book,async_book_15u,15,api_search,1,200,87.91,ok,
+1795657024.591,async_book,async_book_15u,15,api_search,2,200,88.44,ok,
+1795657024.612,async_book,async_book_15u,15,api_search,4,200,108.11,ok,
+1795657024.613,async_book,async_book_15u,15,api_search,7,200,108.21,ok,
+1795657024.614,async_book,async_book_15u,15,api_search,5,200,109.98,ok,
+1795657024.625,async_book,async_book_15u,15,api_search,6,200,120.69,ok,
+1795657024.632,async_book,async_book_15u,15,api_search,8,200,127.72,ok,
+1795657024.649,async_book,async_book_15u,15,api_search,9,200,143.69,ok,
+1795657024.665,async_book,async_book_15u,15,api_search,10,200,159.81,ok,
+1795657024.682,async_book,async_book_15u,15,api_search,13,200,175.76,ok,
+1795657024.689,async_book,async_book_15u,15,api_search,11,200,184.02,ok,
+1795657024.69,async_book,async_book_15u,15,api_search,12,200,184.64,ok,
+1795657024.713,async_book,async_book_15u,15,api_search,14,200,207.07,ok,
+1795657024.774,async_book,async_book_15u,15,prepare,3,200,188.96,ok,
+1795657024.784,async_book,async_book_15u,15,prepare,1,200,193.75,ok,
+1795657024.806,async_book,async_book_15u,15,prepare,2,200,215.22,ok,
+1795657024.815,async_book,async_book_15u,15,prepare,15,200,245.67,ok,
+1795657024.857,async_book,async_book_15u,15,prepare,7,200,244.62,ok,
+1795657024.867,async_book,async_book_15u,15,prepare,6,200,241.92,ok,
+1795657024.872,async_book,async_book_15u,15,prepare,13,200,190.11,ok,
+1795657024.873,async_book,async_book_15u,15,prepare,4,200,260.7,ok,
+1795657024.897,async_book,async_book_15u,15,prepare,5,200,283.35,ok,
+1795657024.903,async_book,async_book_15u,15,prepare,10,200,238.27,ok,
+1795657024.909,async_book,async_book_15u,15,prepare,8,200,276.9,ok,
+1795657024.91,async_book,async_book_15u,15,prepare,9,200,261.62,ok,
+1795657024.921,async_book,async_book_15u,15,prepare,12,200,231.05,ok,
+1795657024.923,async_book,async_book_15u,15,prepare,11,200,233.26,ok,
+1795657024.958,async_book,async_book_15u,15,prepare,14,200,244.62,ok,
+1795657025.44,async_book,async_book_15u,15,book,1,200,655.63,success,Booking BK-012654 is confirmed.
+1795657025.46,async_book,async_book_15u,15,book,15,200,645.02,success,Booking BK-012652 is confirmed.
+1795657025.497,async_book,async_book_15u,15,book,2,200,690.71,success,Booking BK-012653 is confirmed.
+1795657025.53,async_book,async_book_15u,15,book,5,200,632.53,success,Booking BK-012655 is confirmed.
+1795657025.589,async_book,async_book_15u,15,book,4,200,715.83,success,Booking BK-012656 is confirmed.
+1795657025.656,async_book,async_book_15u,15,book,8,200,746.01,success,Booking BK-012657 is confirmed.
+1795657025.67,async_book,async_book_15u,15,book,7,200,812.24,success,Booking BK-012659 is confirmed.
+1795657025.693,async_book,async_book_15u,15,book,10,200,789.1,success,Booking BK-012658 is confirmed.
+1795657025.699,async_book,async_book_15u,15,book,14,200,740.92,success,Booking BK-012661 is confirmed.
+1795657025.706,async_book,async_book_15u,15,book,11,200,783.35,success,Booking BK-012663 is confirmed.
+1795657025.731,async_book,async_book_15u,15,book,9,200,820.71,success,Booking BK-012662 is confirmed.
+1795657025.734,async_book,async_book_15u,15,book,13,200,861.92,success,Booking BK-012664 is confirmed.
+1795657025.735,async_book,async_book_15u,15,book,12,200,813.39,success,Booking BK-012660 is confirmed.
+1795657025.811,async_book,async_book_15u,15,book,3,200,1037.31,success,Booking BK-012665 is confirmed.
+1795657025.834,async_book,async_book_15u,15,book,6,200,966.73,busy,The rooms are busy. Please try the same booking again.
+1795657026.55,async_book,async_book_15u,15,api_search,5,200,21.24,ok,
+1795657026.574,async_book,async_book_15u,15,api_search,12,200,22.99,ok,
+1795657026.575,async_book,async_book_15u,15,prepare,5,200,24.29,ok,
+1795657026.613,async_book,async_book_15u,15,prepare,12,200,38.78,ok,
+1795657026.64,async_book,async_book_15u,15,api_search,1,200,43.54,ok,
+1795657026.65,async_book,async_book_15u,15,api_search,10,200,45.94,ok,
+1795657026.683,async_book,async_book_15u,15,prepare,1,200,42.88,ok,
+1795657026.708,async_book,async_book_15u,15,prepare,10,200,58.54,ok,
+1795657026.718,async_book,async_book_15u,15,book,5,200,142.68,success,Booking BK-012666 is confirmed.
+1795657026.73,async_book,async_book_15u,15,api_search,3,200,48.13,ok,
+1795657026.778,async_book,async_book_15u,15,book,12,200,165.5,success,Booking BK-012667 is confirmed.
+1795657026.783,async_book,async_book_15u,15,prepare,3,200,53.17,ok,
+1795657026.789,async_book,async_book_15u,15,api_search,4,200,57.9,ok,
+1795657026.839,async_book,async_book_15u,15,prepare,4,200,50.27,ok,
+1795657026.849,async_book,async_book_15u,15,book,1,200,165.35,success,Booking BK-012668 is confirmed.
+1795657026.851,async_book,async_book_15u,15,book,10,200,142.89,success,Booking BK-012669 is confirmed.
+1795657026.882,async_book,async_book_15u,15,book,3,200,98.03,success,Booking BK-012670 is confirmed.
+1795657026.901,async_book,async_book_15u,15,book,4,200,62.17,success,Booking BK-012671 is confirmed.
+1795657026.916,async_book,async_book_15u,15,api_search,15,200,28.54,ok,
+1795657026.917,async_book,async_book_15u,15,api_search,13,200,28.81,ok,
+1795657026.941,async_book,async_book_15u,15,api_search,9,200,33.16,ok,
+1795657026.951,async_book,async_book_15u,15,prepare,15,200,35.67,ok,
+1795657026.956,async_book,async_book_15u,15,prepare,13,200,39.41,ok,
+1795657026.981,async_book,async_book_15u,15,prepare,9,200,39.88,ok,
+1795657027.055,async_book,async_book_15u,15,api_search,2,200,24.98,ok,
+1795657027.081,async_book,async_book_15u,15,book,13,200,124.29,success,Booking BK-012673 is confirmed.
+1795657027.091,async_book,async_book_15u,15,book,15,200,139.16,success,Booking BK-012672 is confirmed.
+1795657027.105,async_book,async_book_15u,15,book,9,200,124.19,success,Booking BK-012674 is confirmed.
+1795657027.118,async_book,async_book_15u,15,prepare,2,200,62.36,ok,
+1795657027.131,async_book,async_book_15u,15,api_search,8,200,42.87,ok,
+1795657027.132,async_book,async_book_15u,15,api_search,11,200,53.32,ok,
+1795657027.185,async_book,async_book_15u,15,prepare,8,200,54.01,ok,
+1795657027.2,async_book,async_book_15u,15,prepare,11,200,67.41,ok,
+1795657027.211,async_book,async_book_15u,15,api_search,14,200,53.74,ok,
+1795657027.272,async_book,async_book_15u,15,prepare,14,200,60.5,ok,
+1795657027.277,async_book,async_book_15u,15,book,2,200,159.29,success,Booking BK-012675 is confirmed.
+1795657027.299,async_book,async_book_15u,15,api_search,6,200,53.34,ok,
+1795657027.305,async_book,async_book_15u,15,api_search,7,200,50.37,ok,
+1795657027.354,async_book,async_book_15u,15,prepare,6,200,55.56,ok,
+1795657027.356,async_book,async_book_15u,15,prepare,7,200,51.1,ok,
+1795657027.367,async_book,async_book_15u,15,book,11,200,166.9,success,Booking BK-012676 is confirmed.
+1795657027.367,async_book,async_book_15u,15,book,8,200,181.84,success,Booking BK-012677 is confirmed.
+1795657027.414,async_book,async_book_15u,15,book,14,200,142.02,success,Booking BK-012678 is confirmed.
+1795657027.459,async_book,async_book_15u,15,book,7,200,103.42,success,Booking BK-012680 is confirmed.
+1795657027.46,async_book,async_book_15u,15,book,6,200,105.16,success,Booking BK-012679 is confirmed.
+1795657027.616,async_book,async_book_15u,15,api_search,12,200,22.95,ok,
+1795657027.633,async_book,async_book_15u,15,prepare,12,200,16.73,ok,
+1795657027.688,async_book,async_book_15u,15,book,12,200,55.07,success,Booking BK-012681 is confirmed.
+1795657027.842,async_book,async_book_15u,15,api_search,1,200,26.48,ok,
+1795657027.86,async_book,async_book_15u,15,prepare,1,200,17.85,ok,
+1795657027.924,async_book,async_book_15u,15,book,1,200,64.07,success,Booking BK-012682 is confirmed.
+1795657027.997,async_book,async_book_15u,15,api_search,3,200,32.82,ok,
+1795657028.009,async_book,async_book_15u,15,api_search,5,200,42.18,ok,
+1795657028.025,async_book,async_book_15u,15,api_search,10,200,35.41,ok,
+1795657028.035,async_book,async_book_15u,15,prepare,3,200,37.3,ok,
+1795657028.036,async_book,async_book_15u,15,api_search,13,200,39.18,ok,
+1795657028.049,async_book,async_book_15u,15,prepare,5,200,40.03,ok,
+1795657028.066,async_book,async_book_15u,15,prepare,10,200,41.18,ok,
+1795657028.095,async_book,async_book_15u,15,prepare,13,200,58.91,ok,
+1795657028.168,async_book,async_book_15u,15,book,3,200,133.46,success,Booking BK-012683 is confirmed.
+1795657028.19,async_book,async_book_15u,15,book,5,200,140.48,success,Booking BK-012684 is confirmed.
+1795657028.19,async_book,async_book_15u,15,book,10,200,124.42,success,Booking BK-012685 is confirmed.
+1795657028.205,async_book,async_book_15u,15,book,13,200,110.62,success,Booking BK-012686 is confirmed.
+1795657028.259,async_book,async_book_15u,15,api_search,15,200,22.1,ok,
+1795657028.283,async_book,async_book_15u,15,api_search,4,200,22.99,ok,
+1795657028.284,async_book,async_book_15u,15,prepare,15,200,24.4,ok,
+1795657028.31,async_book,async_book_15u,15,prepare,4,200,27.51,ok,
+1795657028.381,async_book,async_book_15u,15,api_search,11,200,54.19,ok,
+1795657028.383,async_book,async_book_15u,15,book,15,200,98.75,success,Booking BK-012687 is confirmed.
+1795657028.383,async_book,async_book_15u,15,api_search,8,200,47.66,ok,
+1795657028.413,async_book,async_book_15u,15,api_search,2,200,35.15,ok,
+1795657028.429,async_book,async_book_15u,15,prepare,8,200,45.97,ok,
+1795657028.43,async_book,async_book_15u,15,prepare,11,200,48.92,ok,
+1795657028.473,async_book,async_book_15u,15,prepare,2,200,60.11,ok,
+1795657028.536,async_book,async_book_15u,15,book,4,200,225.42,success,Booking BK-012688 is confirmed.
+1795657028.585,async_book,async_book_15u,15,api_search,12,200,52.5,ok,
+1795657028.588,async_book,async_book_15u,15,api_search,14,200,71.97,ok,
+1795657028.601,async_book,async_book_15u,15,api_search,9,200,66.01,ok,
+1795657028.61,async_book,async_book_15u,15,book,8,200,180.48,success,Booking BK-012690 is confirmed.
+1795657028.615,async_book,async_book_15u,15,book,11,200,184.65,success,Booking BK-012689 is confirmed.
+1795657028.65,async_book,async_book_15u,15,prepare,12,200,65.01,ok,
+1795657028.651,async_book,async_book_15u,15,book,2,200,178.08,success,Booking BK-012691 is confirmed.
+1795657028.657,async_book,async_book_15u,15,prepare,9,200,55.84,ok,
+1795657028.658,async_book,async_book_15u,15,prepare,14,200,70.12,ok,
+1795657028.715,async_book,async_book_15u,15,api_search,6,200,46.76,ok,
+1795657028.761,async_book,async_book_15u,15,prepare,6,200,45.99,ok,
+1795657028.772,async_book,async_book_15u,15,api_search,7,200,47.21,ok,
+1795657028.788,async_book,async_book_15u,15,book,12,200,138.39,success,Booking BK-012692 is confirmed.
+1795657028.81,async_book,async_book_15u,15,book,9,200,152.83,success,Booking BK-012693 is confirmed.
+1795657028.828,async_book,async_book_15u,15,prepare,7,200,56.18,ok,
+1795657028.894,async_book,async_book_15u,15,book,14,200,235.78,success,Booking BK-012695 is confirmed.
+1795657028.895,async_book,async_book_15u,15,book,6,200,133.9,success,Booking BK-012694 is confirmed.
+1795657028.925,async_book,async_book_15u,15,book,7,200,96.57,success,Booking BK-012696 is confirmed.
+1795657029.16,async_book,async_book_15u,15,api_search,5,200,27.98,ok,
+1795657029.177,async_book,async_book_15u,15,prepare,5,200,17.13,ok,
+1795657029.243,async_book,async_book_15u,15,book,5,200,65.76,success,Booking BK-012697 is confirmed.
+1795657029.308,async_book,async_book_15u,15,api_search,3,200,20.54,ok,
+1795657029.329,async_book,async_book_15u,15,prepare,3,200,20.46,ok,
+1795657029.358,async_book,async_book_15u,15,api_search,10,200,28.09,ok,
+1795657029.384,async_book,async_book_15u,15,prepare,10,200,26.08,ok,
+1795657029.418,async_book,async_book_15u,15,book,3,200,89.02,success,Booking BK-012698 is confirmed.
+1795657029.45,async_book,async_book_15u,15,book,10,200,66.43,success,Booking BK-012699 is confirmed.
+1795657029.546,async_book,async_book_15u,15,api_search,1,200,31.48,ok,
+1795657029.571,async_book,async_book_15u,15,api_search,13,200,23.99,ok,
+1795657029.571,async_book,async_book_15u,15,prepare,1,200,25.58,ok,
+1795657029.598,async_book,async_book_15u,15,prepare,13,200,27.28,ok,
+1795657029.642,async_book,async_book_15u,15,api_search,4,200,43.77,ok,
+1795657029.674,async_book,async_book_15u,15,book,1,200,103.07,success,Booking BK-012700 is confirmed.
+1795657029.676,async_book,async_book_15u,15,prepare,4,200,34.27,ok,
+1795657029.693,async_book,async_book_15u,15,book,13,200,94.75,success,Booking BK-012701 is confirmed.
+1795657029.71,async_book,async_book_15u,15,api_search,2,200,26.19,ok,
+1795657029.73,async_book,async_book_15u,15,prepare,2,200,20.46,ok,
+1795657029.763,async_book,async_book_15u,15,book,4,200,86.2,success,Booking BK-012702 is confirmed.
+1795657029.805,async_book,async_book_15u,15,api_search,6,200,41.71,ok,
+1795657029.805,async_book,async_book_15u,15,api_search,11,200,31.01,ok,
+1795657029.806,async_book,async_book_15u,15,api_search,14,200,31.24,ok,
+1795657029.829,async_book,async_book_15u,15,book,2,200,98.08,success,Booking BK-012703 is confirmed.
+1795657029.846,async_book,async_book_15u,15,prepare,11,200,40.47,ok,
+1795657029.848,async_book,async_book_15u,15,prepare,14,200,41.47,ok,
+1795657029.849,async_book,async_book_15u,15,prepare,6,200,44.36,ok,
+1795657029.914,async_book,async_book_15u,15,api_search,7,200,43.68,ok,
+1795657029.952,async_book,async_book_15u,15,book,14,200,104.22,success,Booking BK-012704 is confirmed.
+1795657029.952,async_book,async_book_15u,15,prepare,7,200,37.84,ok,
+1795657029.974,async_book,async_book_15u,15,book,6,200,124.73,success,Booking BK-012705 is confirmed.
+1795657029.992,async_book,async_book_15u,15,api_search,15,200,45.36,ok,
+1795657030.0,async_book,async_book_15u,15,api_search,8,200,54.13,ok,
+1795657030.039,async_book,async_book_15u,15,prepare,15,200,46.98,ok,
+1795657030.048,async_book,async_book_15u,15,prepare,8,200,47.39,ok,
+1795657030.085,async_book,async_book_15u,15,book,7,200,132.53,success,Booking BK-012706 is confirmed.
+1795657030.092,async_book,async_book_15u,15,book,11,200,246.0,success,Booking BK-012707 is confirmed.
+1795657030.099,async_book,async_book_15u,15,api_search,12,200,52.84,ok,
+1795657030.151,async_book,async_book_15u,15,prepare,12,200,51.64,ok,
+1795657030.187,async_book,async_book_15u,15,book,15,200,148.05,success,Booking BK-012708 is confirmed.
+1795657030.188,async_book,async_book_15u,15,book,8,200,139.97,success,Booking BK-012709 is confirmed.
+1795657030.251,async_book,async_book_15u,15,api_search,9,200,28.39,ok,
+1795657030.252,async_book,async_book_15u,15,book,12,200,100.67,success,Booking BK-012710 is confirmed.
+1795657030.274,async_book,async_book_15u,15,prepare,9,200,22.97,ok,
+1795657030.336,async_book,async_book_15u,15,book,9,200,61.86,success,Booking BK-012711 is confirmed.
+1795657030.414,async_book,async_book_15u,15,api_search,5,200,19.46,ok,
+1795657030.44,async_book,async_book_15u,15,prepare,5,200,25.77,ok,
+1795657030.495,async_book,async_book_15u,15,book,5,200,54.27,success,Booking BK-012712 is confirmed.
+1795657030.51,async_book,async_book_15u,15,api_search,1,200,16.12,ok,
+1795657030.526,async_book,async_book_15u,15,prepare,1,200,16.57,ok,
+1795657030.585,async_book,async_book_15u,15,book,1,200,58.26,success,Booking BK-012713 is confirmed.
+1795657030.812,async_book,async_book_15u,15,api_search,3,200,21.8,ok,
+1795657030.814,async_book,async_book_15u,15,api_search,14,200,25.12,ok,
+1795657030.834,async_book,async_book_15u,15,prepare,3,200,21.63,ok,
+1795657030.847,async_book,async_book_15u,15,prepare,14,200,32.61,ok,
+1795657030.864,async_book,async_book_15u,15,api_search,6,200,40.95,ok,
+1795657030.881,async_book,async_book_15u,15,api_search,10,200,41.94,ok,
+1795657030.921,async_book,async_book_15u,15,prepare,6,200,57.58,ok,
+1795657030.935,async_book,async_book_15u,15,prepare,10,200,53.49,ok,
+1795657030.975,async_book,async_book_15u,15,book,3,200,141.01,success,Booking BK-012714 is confirmed.
+1795657031.002,async_book,async_book_15u,15,api_search,13,200,53.19,ok,
+1795657031.004,async_book,async_book_15u,15,book,14,200,156.54,success,Booking BK-012715 is confirmed.
+1795657031.039,async_book,async_book_15u,15,prepare,13,200,36.94,ok,
+1795657031.051,async_book,async_book_15u,15,api_search,8,200,31.66,ok,
+1795657031.054,async_book,async_book_15u,15,book,6,200,132.08,success,Booking BK-012716 is confirmed.
+1795657031.087,async_book,async_book_15u,15,book,10,200,152.63,success,Booking BK-012717 is confirmed.
+1795657031.103,async_book,async_book_15u,15,prepare,8,200,52.55,ok,
+1795657031.148,async_book,async_book_15u,15,book,13,200,108.77,success,Booking BK-012718 is confirmed.
+1795657031.165,async_book,async_book_15u,15,api_search,2,200,24.86,ok,
+1795657031.174,async_book,async_book_15u,15,book,8,200,69.93,success,Booking BK-012719 is confirmed.
+1795657031.187,async_book,async_book_15u,15,prepare,2,200,22.39,ok,
+1795657031.242,async_book,async_book_15u,15,book,2,200,54.1,success,Booking BK-012720 is confirmed.
+1795657031.255,async_book,async_book_15u,15,api_search,7,200,15.98,ok,
+1795657031.272,async_book,async_book_15u,15,prepare,7,200,17.2,ok,
+1795657031.319,async_book,async_book_15u,15,book,7,200,46.55,success,Booking BK-012721 is confirmed.
+1795657031.342,async_book,async_book_15u,15,api_search,4,200,28.02,ok,
+1795657031.368,async_book,async_book_15u,15,prepare,4,200,25.61,ok,
+1795657031.369,async_book,async_book_15u,15,api_search,15,200,39.71,ok,
+1795657031.397,async_book,async_book_15u,15,prepare,15,200,28.74,ok,
+1795657031.452,async_book,async_book_15u,15,book,4,200,84.17,success,Booking BK-012722 is confirmed.
+1795657031.455,async_book,async_book_15u,15,api_search,5,200,34.92,ok,
+1795657031.484,async_book,async_book_15u,15,prepare,5,200,28.43,ok,
+1795657031.485,async_book,async_book_15u,15,book,15,200,87.55,success,Booking BK-012723 is confirmed.
+1795657031.533,async_book,async_book_15u,15,book,5,200,49.17,success,Booking BK-012724 is confirmed.
+1795657031.634,async_book,async_book_15u,15,api_search,9,200,23.52,ok,
+1795657031.663,async_book,async_book_15u,15,api_search,12,200,28.29,ok,
+1795657031.663,async_book,async_book_15u,15,prepare,9,200,29.36,ok,
+1795657031.687,async_book,async_book_15u,15,api_search,11,200,41.59,ok,
+1795657031.713,async_book,async_book_15u,15,prepare,12,200,49.99,ok,
+1795657031.74,async_book,async_book_15u,15,prepare,11,200,52.91,ok,
+1795657031.794,async_book,async_book_15u,15,book,9,200,130.03,success,Booking BK-012725 is confirmed.
+1795657031.824,async_book,async_book_15u,15,book,12,200,110.88,success,Booking BK-012726 is confirmed.
+1795657031.83,async_book,async_book_15u,15,book,11,200,89.89,success,Booking BK-012727 is confirmed.
+1795657031.919,async_book,async_book_15u,15,api_search,1,200,22.42,ok,
+1795657031.937,async_book,async_book_15u,15,prepare,1,200,18.33,ok,
+1795657031.968,async_book,async_book_15u,15,api_search,10,200,30.53,ok,
+1795657031.994,async_book,async_book_15u,15,prepare,10,200,25.65,ok,
+1795657032.014,async_book,async_book_15u,15,book,1,200,76.65,success,Booking BK-012728 is confirmed.
+1795657032.056,async_book,async_book_15u,15,api_search,3,200,35.67,ok,
+1795657032.057,async_book,async_book_15u,15,api_search,14,200,43.49,ok,
+1795657032.102,async_book,async_book_15u,15,prepare,3,200,46.14,ok,
+1795657032.114,async_book,async_book_15u,15,prepare,14,200,56.3,ok,
+1795657032.115,async_book,async_book_15u,15,book,10,200,120.63,success,Booking BK-012729 is confirmed.
+1795657032.123,async_book,async_book_15u,15,api_search,6,200,55.16,ok,
+1795657032.147,async_book,async_book_15u,15,api_search,2,200,54.59,ok,
+1795657032.171,async_book,async_book_15u,15,prepare,6,200,47.99,ok,
+1795657032.205,async_book,async_book_15u,15,prepare,2,200,58.08,ok,
+1795657032.258,async_book,async_book_15u,15,book,3,200,155.28,success,Booking BK-012730 is confirmed.
+1795657032.283,async_book,async_book_15u,15,book,14,200,168.95,success,Booking BK-012731 is confirmed.
+1795657032.291,async_book,async_book_15u,15,book,6,200,119.76,success,Booking BK-012732 is confirmed.
+1795657032.305,async_book,async_book_15u,15,book,2,200,99.47,success,Booking BK-012733 is confirmed.
+1795657032.601,async_book,async_book_15u,15,api_search,13,200,36.69,ok,
+1795657032.627,async_book,async_book_15u,15,prepare,13,200,25.26,ok,
+1795657032.699,async_book,async_book_15u,15,book,13,200,72.2,success,Booking BK-012734 is confirmed.
+1795657032.706,async_book,async_book_15u,15,api_search,4,200,30.37,ok,
+1795657032.716,async_book,async_book_15u,15,api_search,15,200,26.73,ok,
+1795657032.747,async_book,async_book_15u,15,prepare,4,200,40.52,ok,
+1795657032.766,async_book,async_book_15u,15,prepare,15,200,50.16,ok,
+1795657032.778,async_book,async_book_15u,15,api_search,9,200,61.9,ok,
+1795657032.824,async_book,async_book_15u,15,api_search,8,200,84.54,ok,
+1795657032.855,async_book,async_book_15u,15,prepare,9,200,77.04,ok,
+1795657032.883,async_book,async_book_15u,15,prepare,8,200,59.43,ok,
+1795657032.946,async_book,async_book_15u,15,api_search,12,200,70.65,ok,
+1795657032.947,async_book,async_book_15u,15,api_search,7,200,72.14,ok,
+1795657032.974,async_book,async_book_15u,15,book,4,200,226.94,success,Booking BK-012735 is confirmed.
+1795657033.006,async_book,async_book_15u,15,prepare,12,200,59.79,ok,
+1795657033.011,async_book,async_book_15u,15,book,15,200,245.12,success,Booking BK-012736 is confirmed.
+1795657033.02,async_book,async_book_15u,15,prepare,7,200,73.1,ok,
+1795657033.036,async_book,async_book_15u,15,book,9,200,180.22,success,Booking BK-012737 is confirmed.
+1795657033.078,async_book,async_book_15u,15,book,8,200,194.05,success,Booking BK-012738 is confirmed.
+1795657033.102,async_book,async_book_15u,15,api_search,5,200,33.84,ok,
+1795657033.133,async_book,async_book_15u,15,book,12,200,127.28,success,Booking BK-012739 is confirmed.
+1795657033.135,async_book,async_book_15u,15,book,7,200,114.38,success,Booking BK-012740 is confirmed.
+1795657033.141,async_book,async_book_15u,15,prepare,5,200,38.68,ok,
+1795657033.204,async_book,async_book_15u,15,api_search,14,200,36.7,ok,
+1795657033.212,async_book,async_book_15u,15,api_search,1,200,44.17,ok,
+1795657033.24,async_book,async_book_15u,15,api_search,6,200,47.05,ok,
+1795657033.248,async_book,async_book_15u,15,book,5,200,106.46,success,Booking BK-012741 is confirmed.
+1795657033.248,async_book,async_book_15u,15,prepare,14,200,43.82,ok,
+1795657033.258,async_book,async_book_15u,15,prepare,1,200,45.54,ok,
+1795657033.275,async_book,async_book_15u,15,prepare,6,200,35.46,ok,
+1795657033.334,async_book,async_book_15u,15,api_search,11,200,43.34,ok,
+1795657033.373,async_book,async_book_15u,15,prepare,11,200,39.42,ok,
+1795657033.392,async_book,async_book_15u,15,book,14,200,144.31,success,Booking BK-012742 is confirmed.
+1795657033.409,async_book,async_book_15u,15,book,6,200,134.16,success,Booking BK-012744 is confirmed.
+1795657033.41,async_book,async_book_15u,15,book,1,200,152.4,success,Booking BK-012743 is confirmed.
+1795657033.474,async_book,async_book_15u,15,book,11,200,100.63,success,Booking BK-012745 is confirmed.
+1795657033.562,async_book,async_book_15u,15,api_search,2,200,22.71,ok,
+1795657033.583,async_book,async_book_15u,15,prepare,2,200,21.36,ok,
+1795657033.648,async_book,async_book_15u,15,book,2,200,64.47,success,Booking BK-012746 is confirmed.
+1795657033.664,async_book,async_book_15u,15,api_search,10,200,16.6,ok,
+1795657033.683,async_book,async_book_15u,15,prepare,10,200,18.54,ok,
+1795657033.741,async_book,async_book_15u,15,book,10,200,58.31,success,Booking BK-012747 is confirmed.
+1795657033.771,async_book,async_book_15u,15,api_search,13,200,21.42,ok,
+1795657033.791,async_book,async_book_15u,15,prepare,13,200,20.82,ok,
+1795657033.826,async_book,async_book_15u,15,api_search,3,200,27.55,ok,
+1795657033.846,async_book,async_book_15u,15,book,13,200,54.76,success,Booking BK-012748 is confirmed.
+1795657033.85,async_book,async_book_15u,15,prepare,3,200,24.29,ok,
+1795657033.903,async_book,async_book_15u,15,book,3,200,52.71,success,Booking BK-012749 is confirmed.
+1795657034.002,async_book,async_book_15u,15,api_search,15,200,21.85,ok,
+1795657034.03,async_book,async_book_15u,15,api_search,9,200,26.7,ok,
+1795657034.03,async_book,async_book_15u,15,prepare,15,200,28.06,ok,
+1795657034.059,async_book,async_book_15u,15,prepare,9,200,29.65,ok,
+1795657034.118,async_book,async_book_15u,15,api_search,4,200,28.76,ok,
+1795657034.141,async_book,async_book_15u,15,book,15,200,110.06,success,Booking BK-012750 is confirmed.
+1795657034.15,async_book,async_book_15u,15,prepare,4,200,32.22,ok,
+1795657034.158,async_book,async_book_15u,15,book,9,200,98.69,success,Booking BK-012751 is confirmed.
+1795657034.21,async_book,async_book_15u,15,book,4,200,59.31,success,Booking BK-012752 is confirmed.
+1795657034.295,async_book,async_book_15u,15,api_search,7,200,28.93,ok,
+1795657034.315,async_book,async_book_15u,15,api_search,8,200,24.25,ok,
+1795657034.319,async_book,async_book_15u,15,prepare,7,200,24.64,ok,
+1795657034.344,async_book,async_book_15u,15,prepare,8,200,28.74,ok,
+1795657034.406,async_book,async_book_15u,15,api_search,5,200,23.98,ok,
+1795657034.424,async_book,async_book_15u,15,book,7,200,104.82,success,Booking BK-012753 is confirmed.
+1795657034.433,async_book,async_book_15u,15,book,8,200,88.9,success,Booking BK-012754 is confirmed.
+1795657034.442,async_book,async_book_15u,15,prepare,5,200,36.45,ok,
+1795657034.501,async_book,async_book_15u,15,book,5,200,58.13,success,Booking BK-012755 is confirmed.
+1795657034.523,async_book,async_book_15u,15,api_search,12,200,17.05,ok,
+1795657034.541,async_book,async_book_15u,15,prepare,12,200,18.01,ok,
+1795657034.592,async_book,async_book_15u,15,book,12,200,50.51,success,Booking BK-012756 is confirmed.
+1795657034.685,async_book,async_book_15u,15,api_search,10,200,26.93,ok,
+1795657034.704,async_book,async_book_15u,15,prepare,10,200,19.1,ok,
+1795657034.751,async_book,async_book_15u,15,api_search,13,200,21.7,ok,
+1795657034.775,async_book,async_book_15u,15,prepare,13,200,24.45,ok,
+1795657034.78,async_book,async_book_15u,15,book,10,200,75.6,success,Booking BK-012757 is confirmed.
+1795657034.858,async_book,async_book_15u,15,api_search,14,200,31.04,ok,
+1795657034.864,async_book,async_book_15u,15,api_search,11,200,37.11,ok,
+1795657034.865,async_book,async_book_15u,15,book,13,200,90.05,success,Booking BK-012758 is confirmed.
+1795657034.899,async_book,async_book_15u,15,prepare,14,200,40.82,ok,
+1795657034.9,async_book,async_book_15u,15,api_search,6,200,41.03,ok,
+1795657034.901,async_book,async_book_15u,15,prepare,11,200,37.16,ok,
+1795657034.944,async_book,async_book_15u,15,prepare,6,200,43.37,ok,
+1795657034.979,async_book,async_book_15u,15,api_search,1,200,49.76,ok,
+1795657035.026,async_book,async_book_15u,15,prepare,1,200,46.33,ok,
+1795657035.042,async_book,async_book_15u,15,book,11,200,141.33,success,Booking BK-012760 is confirmed.
+1795657035.045,async_book,async_book_15u,15,book,14,200,145.19,success,Booking BK-012759 is confirmed.
+1795657035.067,async_book,async_book_15u,15,book,6,200,123.25,success,Booking BK-012761 is confirmed.
+1795657035.105,async_book,async_book_15u,15,book,1,200,79.1,success,Booking BK-012762 is confirmed.
+1795657035.17,async_book,async_book_15u,15,api_search,2,200,30.06,ok,
+1795657035.194,async_book,async_book_15u,15,prepare,2,200,23.93,ok,
+1795657035.256,async_book,async_book_15u,15,book,2,200,61.9,success,Booking BK-012763 is confirmed.
+1795657035.266,async_book,async_book_15u,15,api_search,7,200,14.89,ok,
+1795657035.288,async_book,async_book_15u,15,prepare,7,200,21.68,ok,
+1795657035.341,async_book,async_book_15u,15,book,7,200,52.75,success,Booking BK-012764 is confirmed.
+1795657035.418,async_book,async_book_15u,15,api_search,3,200,27.45,ok,
+1795657035.448,async_book,async_book_15u,15,api_search,8,200,28.89,ok,
+1795657035.449,async_book,async_book_15u,15,prepare,3,200,30.39,ok,
+1795657035.475,async_book,async_book_15u,15,prepare,8,200,26.88,ok,
+1795657035.525,async_book,async_book_15u,15,book,3,200,76.21,success,Booking BK-012765 is confirmed.
+1795657035.541,async_book,async_book_15u,15,book,8,200,66.6,success,Booking BK-012766 is confirmed.
+1795657035.699,async_book,async_book_15u,15,api_search,12,200,34.29,ok,
+1795657035.725,async_book,async_book_15u,15,api_search,9,200,29.16,ok,
+1795657035.726,async_book,async_book_15u,15,api_search,4,200,30.98,ok,
+1795657035.746,async_book,async_book_15u,15,prepare,12,200,46.52,ok,
+1795657035.769,async_book,async_book_15u,15,api_search,15,200,46.97,ok,
+1795657035.77,async_book,async_book_15u,15,prepare,4,200,44.73,ok,
+1795657035.771,async_book,async_book_15u,15,prepare,9,200,46.36,ok,
+1795657035.819,async_book,async_book_15u,15,prepare,15,200,50.15,ok,
+1795657035.892,async_book,async_book_15u,15,book,12,200,146.15,success,Booking BK-012767 is confirmed.
+1795657035.933,async_book,async_book_15u,15,book,4,200,162.57,success,Booking BK-012768 is confirmed.
+1795657035.938,async_book,async_book_15u,15,api_search,10,200,47.46,ok,
+1795657035.94,async_book,async_book_15u,15,book,9,200,168.73,success,Booking BK-012769 is confirmed.
+1795657035.964,async_book,async_book_15u,15,book,15,200,144.76,success,Booking BK-012770 is confirmed.
+1795657035.964,async_book,async_book_15u,15,prepare,10,200,26.36,ok,
+1795657036.021,async_book,async_book_15u,15,book,10,200,56.89,success,Booking BK-012771 is confirmed.
+1795657036.07,async_book,async_book_15u,15,api_search,13,200,23.74,ok,
+1795657036.095,async_book,async_book_15u,15,prepare,13,200,25.14,ok,
+1795657036.096,async_book,async_book_15u,15,api_search,5,200,25.2,ok,
+1795657036.127,async_book,async_book_15u,15,prepare,5,200,30.88,ok,
+1795657036.181,async_book,async_book_15u,15,api_search,2,200,29.04,ok,
+1795657036.197,async_book,async_book_15u,15,book,13,200,101.78,success,Booking BK-012772 is confirmed.
+1795657036.222,async_book,async_book_15u,15,api_search,6,200,39.91,ok,
+1795657036.231,async_book,async_book_15u,15,prepare,2,200,50.27,ok,
+1795657036.257,async_book,async_book_15u,15,api_search,14,200,47.87,ok,
+1795657036.279,async_book,async_book_15u,15,prepare,6,200,57.71,ok,
+1795657036.29,async_book,async_book_15u,15,api_search,7,200,40.32,ok,
+1795657036.313,async_book,async_book_15u,15,prepare,14,200,56.33,ok,
+1795657036.361,async_book,async_book_15u,15,book,5,200,234.23,success,Booking BK-012773 is confirmed.
+1795657036.373,async_book,async_book_15u,15,prepare,7,200,83.08,ok,
+1795657036.378,async_book,async_book_15u,15,api_search,11,200,79.14,ok,
+1795657036.489,async_book,async_book_15u,15,book,2,200,256.97,success,Booking BK-012774 is confirmed.
+1795657036.503,async_book,async_book_15u,15,prepare,11,200,124.94,ok,
+1795657036.541,async_book,async_book_15u,15,book,14,200,228.04,success,Booking BK-012775 is confirmed.
+1795657036.567,async_book,async_book_15u,15,book,6,200,287.68,success,Booking BK-012776 is confirmed.
+1795657036.591,async_book,async_book_15u,15,api_search,1,200,51.7,ok,
+1795657036.6,async_book,async_book_15u,15,book,7,200,226.56,success,Booking BK-012777 is confirmed.
+1795657036.627,async_book,async_book_15u,15,api_search,8,200,36.49,ok,
+1795657036.628,async_book,async_book_15u,15,prepare,1,200,36.57,ok,
+1795657036.63,async_book,async_book_15u,15,book,11,200,126.48,success,Booking BK-012778 is confirmed.
+1795657036.655,async_book,async_book_15u,15,prepare,8,200,27.42,ok,
+1795657036.706,async_book,async_book_15u,15,book,1,200,77.93,success,Booking BK-012779 is confirmed.
+1795657036.782,async_book,async_book_15u,15,book,8,200,127.54,success,Booking BK-012780 is confirmed.
+1795657036.983,async_book,async_book_15u,15,api_search,10,200,33.41,ok,
+1795657037.004,async_book,async_book_15u,15,prepare,10,200,20.6,ok,
+1795657037.043,async_book,async_book_15u,15,api_search,3,200,28.81,ok,
+1795657037.071,async_book,async_book_15u,15,prepare,3,200,28.07,ok,
+1795657037.084,async_book,async_book_15u,15,book,10,200,80.59,success,Booking BK-012781 is confirmed.
+1795657037.096,async_book,async_book_15u,15,api_search,4,200,40.89,ok,
+1795657037.13,async_book,async_book_15u,15,api_search,9,200,46.5,ok,
+1795657037.158,async_book,async_book_15u,15,prepare,4,200,61.86,ok,
+1795657037.165,async_book,async_book_15u,15,api_search,15,200,53.31,ok,
+1795657037.184,async_book,async_book_15u,15,prepare,9,200,54.35,ok,
+1795657037.21,async_book,async_book_15u,15,book,3,200,138.55,success,Booking BK-012782 is confirmed.
+1795657037.212,async_book,async_book_15u,15,prepare,15,200,46.62,ok,
+1795657037.289,async_book,async_book_15u,15,book,4,200,131.08,success,Booking BK-012783 is confirmed.
+1795657037.308,async_book,async_book_15u,15,book,9,200,123.61,success,Booking BK-012784 is confirmed.
+1795657037.309,async_book,async_book_15u,15,book,15,200,96.38,success,Booking BK-012785 is confirmed.
+1795657037.457,async_book,async_book_15u,15,api_search,12,200,18.68,ok,
+1795657037.478,async_book,async_book_15u,15,prepare,12,200,20.89,ok,
+1795657037.501,async_book,async_book_15u,15,api_search,2,200,30.04,ok,
+1795657037.538,async_book,async_book_15u,15,prepare,2,200,37.47,ok,
+1795657037.574,async_book,async_book_15u,15,book,12,200,96.4,success,Booking BK-012786 is confirmed.
+1795657037.611,async_book,async_book_15u,15,book,2,200,72.38,success,Booking BK-012787 is confirmed.
+1795657037.661,async_book,async_book_15u,15,api_search,13,200,25.02,ok,
+1795657037.68,async_book,async_book_15u,15,prepare,13,200,19.77,ok,
+1795657037.724,async_book,async_book_15u,15,api_search,5,200,21.44,ok,
+1795657037.752,async_book,async_book_15u,15,api_search,1,200,27.35,ok,
+1795657037.753,async_book,async_book_15u,15,prepare,5,200,29.11,ok,
+1795657037.766,async_book,async_book_15u,15,book,13,200,85.09,success,Booking BK-012788 is confirmed.
+1795657037.791,async_book,async_book_15u,15,prepare,1,200,38.81,ok,
+1795657037.86,async_book,async_book_15u,15,book,5,200,107.08,success,Booking BK-012789 is confirmed.
+1795657037.866,async_book,async_book_15u,15,api_search,6,200,39.06,ok,
+1795657037.883,async_book,async_book_15u,15,book,1,200,92.53,success,Booking BK-012790 is confirmed.
+1795657037.894,async_book,async_book_15u,15,prepare,6,200,28.19,ok,
+1795657037.903,async_book,async_book_15u,15,api_search,8,200,26.33,ok,
+1795657037.932,async_book,async_book_15u,15,prepare,8,200,29.53,ok,
+1795657037.976,async_book,async_book_15u,15,book,6,200,81.46,success,Booking BK-012791 is confirmed.
+1795657037.999,async_book,async_book_15u,15,book,8,200,66.62,success,Booking BK-012792 is confirmed.
+1795657038.086,async_book,async_book_15u,15,api_search,7,200,15.11,ok,
+1795657038.105,async_book,async_book_15u,15,prepare,7,200,19.06,ok,
+1795657038.132,async_book,async_book_15u,15,api_search,14,200,29.93,ok,
+1795657038.17,async_book,async_book_15u,15,api_search,11,200,50.89,ok,
+1795657038.173,async_book,async_book_15u,15,prepare,14,200,40.32,ok,
+1795657038.205,async_book,async_book_15u,15,prepare,11,200,35.27,ok,
+1795657038.242,async_book,async_book_15u,15,book,7,200,137.03,success,Booking BK-012793 is confirmed.
+1795657038.265,async_book,async_book_15u,15,api_search,15,200,48.84,ok,
+1795657038.299,async_book,async_book_15u,15,api_search,9,200,49.29,ok,
+1795657038.311,async_book,async_book_15u,15,book,14,200,138.29,success,Booking BK-012794 is confirmed.
+1795657038.317,async_book,async_book_15u,15,prepare,15,200,52.24,ok,
+1795657038.339,async_book,async_book_15u,15,prepare,9,200,40.51,ok,
+1795657038.435,async_book,async_book_15u,15,book,11,200,229.22,success,Booking BK-012795 is confirmed.
+1795657038.435,async_book,async_book_15u,15,book,15,200,118.52,success,Booking BK-012796 is confirmed.
+1795657038.491,async_book,async_book_15u,15,api_search,10,200,24.09,ok,
+1795657038.52,async_book,async_book_15u,15,book,9,200,180.52,success,Booking BK-012797 is confirmed.
+1795657038.523,async_book,async_book_15u,15,api_search,3,200,39.07,ok,
+1795657038.539,async_book,async_book_15u,15,prepare,10,200,47.82,ok,
+1795657038.547,async_book,async_book_15u,15,api_search,4,200,47.22,ok,
+1795657038.563,async_book,async_book_15u,15,prepare,3,200,40.29,ok,
+1795657038.583,async_book,async_book_15u,15,prepare,4,200,36.31,ok,
+1795657038.648,async_book,async_book_15u,15,book,10,200,108.67,success,Booking BK-012798 is confirmed.
+1795657038.669,async_book,async_book_15u,15,book,3,200,106.35,success,Booking BK-012799 is confirmed.
+1795657038.68,async_book,async_book_15u,15,book,4,200,96.61,success,Booking BK-012800 is confirmed.
+1795657038.779,async_book,async_book_15u,15,api_search,13,200,31.81,ok,
+1795657038.799,async_book,async_book_15u,15,prepare,13,200,20.04,ok,
+1795657038.848,async_book,async_book_15u,15,book,13,200,48.4,success,Booking BK-012801 is confirmed.
+1795657038.917,async_book,async_book_15u,15,api_search,6,200,36.76,ok,
+1795657038.941,async_book,async_book_15u,15,prepare,6,200,23.4,ok,
+1795657038.991,async_book,async_book_15u,15,book,6,200,49.8,success,Booking BK-012802 is confirmed.
+1795657039.12,async_book,async_book_15u,15,api_search,8,200,21.34,ok,
+1795657039.143,async_book,async_book_15u,15,prepare,8,200,22.93,ok,
+1795657039.186,async_book,async_book_15u,15,api_search,2,200,44.23,ok,
+1795657039.187,async_book,async_book_15u,15,api_search,5,200,45.87,ok,
+1795657039.188,async_book,async_book_15u,15,api_search,12,200,45.49,ok,
+1795657039.242,async_book,async_book_15u,15,prepare,5,200,55.24,ok,
+1795657039.243,async_book,async_book_15u,15,prepare,12,200,55.63,ok,
+1795657039.245,async_book,async_book_15u,15,prepare,2,200,58.74,ok,
+1795657039.316,async_book,async_book_15u,15,book,8,200,172.32,success,Booking BK-012803 is confirmed.
+1795657039.372,async_book,async_book_15u,15,book,12,200,128.73,success,Booking BK-012804 is confirmed.
+1795657039.378,async_book,async_book_15u,15,book,5,200,136.44,success,Booking BK-012805 is confirmed.
+1795657039.382,async_book,async_book_15u,15,book,2,200,137.69,success,Booking BK-012806 is confirmed.
+1795657039.457,async_book,async_book_15u,15,api_search,1,200,34.59,ok,
+1795657039.466,async_book,async_book_15u,15,api_search,11,200,28.29,ok,
+1795657039.488,async_book,async_book_15u,15,prepare,1,200,30.53,ok,
+1795657039.495,async_book,async_book_15u,15,prepare,11,200,28.3,ok,
+1795657039.568,async_book,async_book_15u,15,api_search,7,200,41.33,ok,
+1795657039.595,async_book,async_book_15u,15,book,11,200,99.95,success,Booking BK-012807 is confirmed.
+1795657039.596,async_book,async_book_15u,15,book,1,200,107.58,success,Booking BK-012808 is confirmed.
+1795657039.602,async_book,async_book_15u,15,prepare,7,200,33.89,ok,
+1795657039.626,async_book,async_book_15u,15,api_search,14,200,24.47,ok,
+1795657039.653,async_book,async_book_15u,15,prepare,14,200,27.08,ok,
+1795657039.692,async_book,async_book_15u,15,book,7,200,89.26,success,Booking BK-012809 is confirmed.
+1795657039.724,async_book,async_book_15u,15,book,14,200,71.15,success,Booking BK-012810 is confirmed.
+1795657039.833,async_book,async_book_15u,15,api_search,4,200,25.85,ok,
+1795657039.851,async_book,async_book_15u,15,prepare,4,200,18.31,ok,
+1795657039.918,async_book,async_book_15u,15,book,4,200,67.01,success,Booking BK-012811 is confirmed.
+1795657039.985,async_book,async_book_15u,15,api_search,10,200,29.24,ok,
+1795657039.998,async_book,async_book_15u,15,api_search,15,200,27.07,ok,
+1795657040.008,async_book,async_book_15u,15,prepare,10,200,23.58,ok,
+1795657040.029,async_book,async_book_15u,15,prepare,15,200,30.55,ok,
+1795657040.112,async_book,async_book_15u,15,api_search,9,200,34.6,ok,
+1795657040.129,async_book,async_book_15u,15,book,10,200,120.86,success,Booking BK-012812 is confirmed.
+1795657040.141,async_book,async_book_15u,15,book,15,200,111.46,success,Booking BK-012813 is confirmed.
+1795657040.151,async_book,async_book_15u,15,prepare,9,200,38.79,ok,
+1795657040.174,async_book,async_book_15u,15,api_search,6,200,29.36,ok,
+1795657040.2,async_book,async_book_15u,15,prepare,6,200,26.35,ok,
+1795657040.234,async_book,async_book_15u,15,book,9,200,83.2,success,Booking BK-012814 is confirmed.
+1795657040.28,async_book,async_book_15u,15,book,6,200,79.92,success,Booking BK-012815 is confirmed.
+1795657040.283,async_book,async_book_15u,15,api_search,3,200,30.99,ok,
+1795657040.285,async_book,async_book_15u,15,api_search,13,200,34.6,ok,
+1795657040.306,async_book,async_book_15u,15,prepare,3,200,22.9,ok,
+1795657040.312,async_book,async_book_15u,15,prepare,13,200,26.86,ok,
+1795657040.347,async_book,async_book_15u,15,api_search,5,200,34.31,ok,
+1795657040.391,async_book,async_book_15u,15,api_search,2,200,45.9,ok,
+1795657040.416,async_book,async_book_15u,15,prepare,5,200,69.11,ok,
+1795657040.441,async_book,async_book_15u,15,book,13,200,128.33,success,Booking BK-012817 is confirmed.
+1795657040.442,async_book,async_book_15u,15,book,3,200,136.12,success,Booking BK-012816 is confirmed.
+1795657040.45,async_book,async_book_15u,15,prepare,2,200,58.66,ok,
+1795657040.511,async_book,async_book_15u,15,book,5,200,94.1,success,Booking BK-012818 is confirmed.
+1795657040.517,async_book,async_book_15u,15,book,2,200,66.92,success,Booking BK-012819 is confirmed.
+1795657040.693,async_book,async_book_15u,15,api_search,12,200,40.03,ok,
+1795657040.694,async_book,async_book_15u,15,api_search,14,200,34.52,ok,
+1795657040.722,async_book,async_book_15u,15,prepare,12,200,28.74,ok,
+1795657040.723,async_book,async_book_15u,15,prepare,14,200,28.92,ok,
+1795657040.814,async_book,async_book_15u,15,book,14,200,91.33,success,Booking BK-012821 is confirmed.
+1795657040.815,async_book,async_book_15u,15,book,12,200,93.0,success,Booking BK-012820 is confirmed.
+1795657040.871,async_book,async_book_15u,15,api_search,11,200,26.82,ok,
+1795657040.876,async_book,async_book_15u,15,api_search,8,200,32.56,ok,
+1795657040.895,async_book,async_book_15u,15,prepare,11,200,23.81,ok,
+1795657040.902,async_book,async_book_15u,15,prepare,8,200,26.2,ok,
+1795657040.987,async_book,async_book_15u,15,book,8,200,84.77,success,Booking BK-012823 is confirmed.
+1795657040.988,async_book,async_book_15u,15,book,11,200,92.53,success,Booking BK-012822 is confirmed.
+1795657041.003,async_book,async_book_15u,15,api_search,1,200,41.59,ok,
+1795657041.023,async_book,async_book_15u,15,prepare,1,200,19.89,ok,
+1795657041.078,async_book,async_book_15u,15,book,1,200,54.63,success,Booking BK-012824 is confirmed.
+1795657041.204,async_book,async_book_15u,15,api_search,4,200,30.7,ok,
+1795657041.225,async_book,async_book_15u,15,api_search,7,200,27.9,ok,
+1795657041.231,async_book,async_book_15u,15,prepare,4,200,27.47,ok,
+1795657041.254,async_book,async_book_15u,15,prepare,7,200,29.13,ok,
+1795657041.302,async_book,async_book_15u,15,api_search,15,200,36.93,ok,
+1795657041.348,async_book,async_book_15u,15,book,4,200,116.3,success,Booking BK-012825 is confirmed.
+1795657041.35,async_book,async_book_15u,15,prepare,15,200,48.01,ok,
+1795657041.36,async_book,async_book_15u,15,book,7,200,105.92,success,Booking BK-012826 is confirmed.
+1795657041.364,async_book,async_book_15u,15,api_search,13,200,54.83,ok,
+1795657041.399,async_book,async_book_15u,15,prepare,13,200,35.11,ok,
+1795657041.448,async_book,async_book_15u,15,book,15,200,97.13,success,Booking BK-012827 is confirmed.
+1795657041.48,async_book,async_book_15u,15,book,13,200,80.92,success,Booking BK-012828 is confirmed.
+1795657041.752,async_book,async_book_15u,15,api_search,10,200,28.21,ok,
+1795657041.773,async_book,async_book_15u,15,prepare,10,200,20.92,ok,
+1795657041.834,async_book,async_book_15u,15,api_search,9,200,33.04,ok,
+1795657041.855,async_book,async_book_15u,15,api_search,2,200,44.44,ok,
+1795657041.866,async_book,async_book_15u,15,book,10,200,92.63,success,Booking BK-012829 is confirmed.
+1795657041.893,async_book,async_book_15u,15,api_search,11,200,59.82,ok,
+1795657041.898,async_book,async_book_15u,15,prepare,9,200,63.84,ok,
+1795657041.904,async_book,async_book_15u,15,prepare,2,200,49.0,ok,
+1795657041.913,async_book,async_book_15u,15,api_search,6,200,57.76,ok,
+1795657041.96,async_book,async_book_15u,15,prepare,11,200,66.69,ok,
+1795657041.969,async_book,async_book_15u,15,prepare,6,200,55.57,ok,
+1795657042.012,async_book,async_book_15u,15,api_search,8,200,70.29,ok,
+1795657042.034,async_book,async_book_15u,15,api_search,5,200,77.78,ok,
+1795657042.05,async_book,async_book_15u,15,api_search,3,200,58.55,ok,
+1795657042.087,async_book,async_book_15u,15,prepare,8,200,74.87,ok,
+1795657042.091,async_book,async_book_15u,15,book,9,200,193.18,success,Booking BK-012830 is confirmed.
+1795657042.11,async_book,async_book_15u,15,prepare,5,200,75.93,ok,
+1795657042.133,async_book,async_book_15u,15,prepare,3,200,82.71,ok,
+1795657042.135,async_book,async_book_15u,15,book,2,200,231.5,success,Booking BK-012831 is confirmed.
+1795657042.16,async_book,async_book_15u,15,api_search,1,200,63.16,ok,
+1795657042.241,async_book,async_book_15u,15,book,6,200,272.46,success,Booking BK-012832 is confirmed.
+1795657042.264,async_book,async_book_15u,15,book,11,200,304.16,success,Booking BK-012833 is confirmed.
+1795657042.29,async_book,async_book_15u,15,api_search,12,200,93.46,ok,
+1795657042.295,async_book,async_book_15u,15,prepare,1,200,134.25,ok,
+1795657042.296,async_book,async_book_15u,15,book,5,200,185.58,success,Booking BK-012834 is confirmed.
+1795657042.299,async_book,async_book_15u,15,book,8,200,211.95,success,Booking BK-012835 is confirmed.
+1795657042.344,async_book,async_book_15u,15,prepare,12,200,54.0,ok,
+1795657042.365,async_book,async_book_15u,15,api_search,15,200,40.26,ok,
+1795657042.4,async_book,async_book_15u,15,book,3,200,267.52,success,Booking BK-012836 is confirmed.
+1795657042.426,async_book,async_book_15u,15,api_search,4,200,65.83,ok,
+1795657042.433,async_book,async_book_15u,15,prepare,15,200,68.15,ok,
+1795657042.444,async_book,async_book_15u,15,api_search,14,200,45.63,ok,
+1795657042.476,async_book,async_book_15u,15,book,1,200,181.3,success,Booking BK-012837 is confirmed.
+1795657042.477,async_book,async_book_15u,15,prepare,4,200,50.45,ok,
+1795657042.502,async_book,async_book_15u,15,prepare,14,200,57.37,ok,
+1795657042.516,async_book,async_book_15u,15,book,12,200,171.78,success,Booking BK-012838 is confirmed.
+1795657042.538,async_book,async_book_15u,15,api_search,13,200,54.42,ok,
+1795657042.599,async_book,async_book_15u,15,prepare,13,200,61.15,ok,
+1795657042.606,async_book,async_book_15u,15,book,15,200,172.39,success,Booking BK-012839 is confirmed.
+1795657042.667,async_book,async_book_15u,15,book,14,200,165.3,success,Booking BK-012841 is confirmed.
+1795657042.668,async_book,async_book_15u,15,book,4,200,191.45,success,Booking BK-012840 is confirmed.
+1795657042.688,async_book,async_book_15u,15,api_search,7,200,26.1,ok,
+1795657042.699,async_book,async_book_15u,15,book,13,200,99.22,success,Booking BK-012842 is confirmed.
+1795657042.716,async_book,async_book_15u,15,prepare,7,200,28.16,ok,
+1795657042.717,async_book,async_book_15u,15,api_search,10,200,28.21,ok,
+1795657042.751,async_book,async_book_15u,15,prepare,10,200,33.6,ok,
+1795657042.807,async_book,async_book_15u,15,book,7,200,90.08,success,Booking BK-012843 is confirmed.
+1795657042.825,async_book,async_book_15u,15,book,10,200,73.82,success,Booking BK-012844 is confirmed.
+1795657043.093,async_book,async_book_15u,15,api_search,2,200,29.84,ok,
+1795657043.116,async_book,async_book_15u,15,prepare,2,200,22.35,ok,
+1795657043.199,async_book,async_book_15u,15,book,2,200,82.77,success,Booking BK-012845 is confirmed.
+1795657043.216,async_book,async_book_15u,15,api_search,6,200,17.11,ok,
+1795657043.235,async_book,async_book_15u,15,prepare,6,200,18.71,ok,
+1795657043.26,async_book,async_book_15u,15,api_search,11,200,24.97,ok,
+1795657043.302,async_book,async_book_15u,15,prepare,11,200,41.74,ok,
+1795657043.31,async_book,async_book_15u,15,api_search,9,200,41.24,ok,
+1795657043.319,async_book,async_book_15u,15,api_search,5,200,31.89,ok,
+1795657043.337,async_book,async_book_15u,15,book,6,200,102.43,success,Booking BK-012846 is confirmed.
+1795657043.354,async_book,async_book_15u,15,prepare,9,200,44.26,ok,
+1795657043.372,async_book,async_book_15u,15,prepare,5,200,52.42,ok,
+1795657043.442,async_book,async_book_15u,15,book,11,200,140.52,success,Booking BK-012847 is confirmed.
+1795657043.449,async_book,async_book_15u,15,api_search,8,200,49.48,ok,
+1795657043.463,async_book,async_book_15u,15,book,9,200,108.28,success,Booking BK-012848 is confirmed.
+1795657043.488,async_book,async_book_15u,15,api_search,3,200,37.86,ok,
+1795657043.491,async_book,async_book_15u,15,book,5,200,118.9,success,Booking BK-012849 is confirmed.
+1795657043.494,async_book,async_book_15u,15,prepare,8,200,44.52,ok,
+1795657043.514,async_book,async_book_15u,15,prepare,3,200,26.52,ok,
+1795657043.578,async_book,async_book_15u,15,book,8,200,84.03,success,Booking BK-012850 is confirmed.
+1795657043.597,async_book,async_book_15u,15,book,3,200,82.23,success,Booking BK-012851 is confirmed.
+1795657043.612,async_book,async_book_15u,15,api_search,1,200,15.59,ok,
+1795657043.629,async_book,async_book_15u,15,prepare,1,200,16.28,ok,
+1795657043.682,async_book,async_book_15u,15,api_search,7,200,27.55,ok,
+1795657043.699,async_book,async_book_15u,15,api_search,13,200,43.58,ok,
+1795657043.709,async_book,async_book_15u,15,api_search,15,200,37.6,ok,
+1795657043.724,async_book,async_book_15u,15,prepare,7,200,41.76,ok,
+1795657043.729,async_book,async_book_15u,15,book,1,200,100.35,success,Booking BK-012852 is confirmed.
+1795657043.742,async_book,async_book_15u,15,prepare,13,200,42.92,ok,
+1795657043.755,async_book,async_book_15u,15,prepare,15,200,45.44,ok,
+1795657043.831,async_book,async_book_15u,15,book,13,200,88.81,success,Booking BK-012853 is confirmed.
+1795657043.841,async_book,async_book_15u,15,book,7,200,116.91,success,Booking BK-012854 is confirmed.
+1795657043.855,async_book,async_book_15u,15,book,15,200,100.38,success,Booking BK-012855 is confirmed.
+1795657043.879,async_book,async_book_15u,15,api_search,14,200,17.05,ok,
+1795657043.898,async_book,async_book_15u,15,prepare,14,200,18.71,ok,
+1795657043.919,async_book,async_book_15u,15,api_search,12,200,24.15,ok,
+1795657043.96,async_book,async_book_15u,15,prepare,12,200,40.72,ok,
+1795657043.999,async_book,async_book_15u,15,book,14,200,100.9,success,Booking BK-012856 is confirmed.
+1795657044.014,async_book,async_book_15u,15,api_search,4,200,45.63,ok,
+1795657044.037,async_book,async_book_15u,15,prepare,4,200,21.99,ok,
+1795657044.056,async_book,async_book_15u,15,book,12,200,95.82,success,Booking BK-012857 is confirmed.
+1795657044.082,async_book,async_book_15u,15,api_search,2,200,29.1,ok,
+1795657044.106,async_book,async_book_15u,15,prepare,2,200,23.85,ok,
+1795657044.128,async_book,async_book_15u,15,book,4,200,91.61,success,Booking BK-012858 is confirmed.
+1795657044.187,async_book,async_book_15u,15,book,2,200,80.76,success,Booking BK-012859 is confirmed.
+1795657044.451,async_book,async_book_15u,15,api_search,10,200,29.1,ok,
+1795657044.47,async_book,async_book_15u,15,prepare,10,200,19.05,ok,
+1795657044.546,async_book,async_book_15u,15,book,10,200,75.18,success,Booking BK-012860 is confirmed.
+1795657044.551,async_book,async_book_15u,15,api_search,9,200,24.62,ok,
+1795657044.575,async_book,async_book_15u,15,prepare,9,200,23.94,ok,
+1795657044.593,async_book,async_book_15u,15,api_search,6,200,31.79,ok,
+1795657044.632,async_book,async_book_15u,15,prepare,6,200,38.79,ok,
+1795657044.676,async_book,async_book_15u,15,api_search,5,200,33.74,ok,
+1795657044.694,async_book,async_book_15u,15,book,9,200,118.79,success,Booking BK-012861 is confirmed.
+1795657044.706,async_book,async_book_15u,15,prepare,5,200,30.07,ok,
+1795657044.716,async_book,async_book_15u,15,book,6,200,84.3,success,Booking BK-012862 is confirmed.
+1795657044.764,async_book,async_book_15u,15,api_search,7,200,22.65,ok,
+1795657044.791,async_book,async_book_15u,15,book,5,200,85.02,success,Booking BK-012863 is confirmed.
+1795657044.795,async_book,async_book_15u,15,prepare,7,200,30.82,ok,
+1795657044.849,async_book,async_book_15u,15,api_search,3,200,31.36,ok,
+1795657044.852,async_book,async_book_15u,15,api_search,1,200,34.13,ok,
+1795657044.885,async_book,async_book_15u,15,prepare,3,200,35.97,ok,
+1795657044.894,async_book,async_book_15u,15,prepare,1,200,42.35,ok,
+1795657044.896,async_book,async_book_15u,15,book,7,200,100.79,success,Booking BK-012864 is confirmed.
+1795657044.97,async_book,async_book_15u,15,book,3,200,85.24,success,Booking BK-012865 is confirmed.
+1795657044.977,async_book,async_book_15u,15,book,1,200,82.26,success,Booking BK-012866 is confirmed.
+1795657045.005,async_book,async_book_15u,15,api_search,11,200,18.28,ok,
+1795657045.024,async_book,async_book_15u,15,prepare,11,200,19.4,ok,
+1795657045.073,async_book,async_book_15u,15,book,11,200,48.87,success,Booking BK-012867 is confirmed.
+1795657045.14,async_book,async_book_15u,15,api_search,15,200,37.89,ok,
+1795657045.141,async_book,async_book_15u,15,api_search,8,200,31.43,ok,
+1795657045.171,async_book,async_book_15u,15,prepare,15,200,30.88,ok,
+1795657045.179,async_book,async_book_15u,15,prepare,8,200,37.46,ok,
+1795657045.201,async_book,async_book_15u,15,api_search,13,200,41.3,ok,
+1795657045.202,async_book,async_book_15u,15,api_search,12,200,41.66,ok,
+1795657045.257,async_book,async_book_15u,15,prepare,13,200,55.92,ok,
+1795657045.273,async_book,async_book_15u,15,prepare,12,200,69.99,ok,
+1795657045.319,async_book,async_book_15u,15,api_search,14,200,47.66,ok,
+1795657045.322,async_book,async_book_15u,15,book,15,200,150.62,success,Booking BK-012868 is confirmed.
+1795657045.36,async_book,async_book_15u,15,book,8,200,181.4,success,Booking BK-012869 is confirmed.
+1795657045.377,async_book,async_book_15u,15,api_search,2,200,69.26,ok,
+1795657045.388,async_book,async_book_15u,15,prepare,14,200,68.61,ok,
+1795657045.432,async_book,async_book_15u,15,prepare,2,200,55.31,ok,
+1795657045.435,async_book,async_book_15u,15,book,13,200,177.79,success,Booking BK-012870 is confirmed.
+1795657045.462,async_book,async_book_15u,15,book,12,200,189.77,success,Booking BK-012871 is confirmed.
+1795657045.496,async_book,async_book_15u,15,book,14,200,107.94,success,Booking BK-012872 is confirmed.
+1795657045.529,async_book,async_book_15u,15,book,2,200,96.09,success,Booking BK-012873 is confirmed.
+1795657045.561,async_book,async_book_15u,15,api_search,4,200,23.64,ok,
+1795657045.581,async_book,async_book_15u,15,prepare,4,200,19.54,ok,
+1795657045.635,async_book,async_book_15u,15,api_search,5,200,16.99,ok,
+1795657045.659,async_book,async_book_15u,15,book,4,200,77.72,success,Booking BK-012874 is confirmed.
+1795657045.667,async_book,async_book_15u,15,prepare,5,200,31.51,ok,
+1795657045.747,async_book,async_book_15u,15,book,5,200,79.93,success,Booking BK-012875 is confirmed.
+1795657045.751,async_book,async_book_15u,15,api_search,9,200,32.16,ok,
+1795657045.775,async_book,async_book_15u,15,prepare,9,200,24.81,ok,
+1795657045.847,async_book,async_book_15u,15,book,9,200,71.69,success,Booking BK-012876 is confirmed.
+1795657045.851,async_book,async_book_15u,15,api_search,6,200,21.8,ok,
+1795657045.868,async_book,async_book_15u,15,prepare,6,200,16.72,ok,
+1795657045.921,async_book,async_book_15u,15,book,6,200,53.29,success,Booking BK-012877 is confirmed.
+1795657045.974,async_book,async_book_15u,15,api_search,10,200,27.56,ok,
+1795657045.995,async_book,async_book_15u,15,prepare,10,200,21.89,ok,
+1795657046.017,async_book,async_book_15u,15,api_search,11,200,21.09,ok,
+1795657046.046,async_book,async_book_15u,15,prepare,11,200,29.2,ok,
+1795657046.081,async_book,async_book_15u,15,book,10,200,85.67,success,Booking BK-012878 is confirmed.
+1795657046.118,async_book,async_book_15u,15,book,11,200,71.37,success,Booking BK-012879 is confirmed.
+1795657046.343,async_book,async_book_15u,15,api_search,14,200,27.51,ok,
+1795657046.362,async_book,async_book_15u,15,prepare,14,200,19.49,ok,
+1795657046.384,async_book,async_book_15u,15,api_search,15,200,27.63,ok,
+1795657046.427,async_book,async_book_15u,15,api_search,1,200,45.36,ok,
+1795657046.441,async_book,async_book_15u,15,prepare,15,200,56.95,ok,
+1795657046.447,async_book,async_book_15u,15,api_search,12,200,48.95,ok,
+1795657046.449,async_book,async_book_15u,15,api_search,7,200,42.91,ok,
+1795657046.479,async_book,async_book_15u,15,prepare,1,200,52.34,ok,
+1795657046.513,async_book,async_book_15u,15,prepare,12,200,66.14,ok,
+1795657046.516,async_book,async_book_15u,15,api_search,3,200,68.71,ok,
+1795657046.521,async_book,async_book_15u,15,book,14,200,158.9,success,Booking BK-012880 is confirmed.
+1795657046.53,async_book,async_book_15u,15,prepare,7,200,81.35,ok,
+1795657046.577,async_book,async_book_15u,15,prepare,3,200,60.35,ok,
+1795657046.62,async_book,async_book_15u,15,book,15,200,177.77,success,Booking BK-012881 is confirmed.
+1795657046.664,async_book,async_book_15u,15,book,1,200,184.51,success,Booking BK-012882 is confirmed.
+1795657046.679,async_book,async_book_15u,15,book,12,200,165.35,success,Booking BK-012883 is confirmed.
+1795657046.728,async_book,async_book_15u,15,book,3,200,151.17,success,Booking BK-012884 is confirmed.
+1795657046.735,async_book,async_book_15u,15,api_search,9,200,43.03,ok,
+1795657046.766,async_book,async_book_15u,15,prepare,9,200,30.12,ok,
+1795657046.767,async_book,async_book_15u,15,book,7,200,237.12,success,Booking BK-012885 is confirmed.
+1795657046.832,async_book,async_book_15u,15,book,9,200,66.09,success,Booking BK-012886 is confirmed.
+1795657046.893,async_book,async_book_15u,15,api_search,4,200,19.16,ok,
+1795657046.912,async_book,async_book_15u,15,prepare,4,200,19.48,ok,
+1795657046.947,async_book,async_book_15u,15,api_search,2,200,32.38,ok,
+1795657046.969,async_book,async_book_15u,15,api_search,8,200,37.67,ok,
+1795657046.988,async_book,async_book_15u,15,prepare,2,200,40.31,ok,
+1795657047.002,async_book,async_book_15u,15,prepare,8,200,32.72,ok,
+1795657047.023,async_book,async_book_15u,15,book,4,200,110.46,success,Booking BK-012887 is confirmed.
+1795657047.065,async_book,async_book_15u,15,api_search,13,200,51.22,ok,
+1795657047.067,async_book,async_book_15u,15,api_search,6,200,52.47,ok,
+1795657047.106,async_book,async_book_15u,15,api_search,5,200,58.67,ok,
+1795657047.132,async_book,async_book_15u,15,prepare,13,200,66.29,ok,
+1795657047.144,async_book,async_book_15u,15,prepare,6,200,76.49,ok,
+1795657047.167,async_book,async_book_15u,15,prepare,5,200,61.57,ok,
+1795657047.173,async_book,async_book_15u,15,book,8,200,171.18,success,Booking BK-012889 is confirmed.
+1795657047.174,async_book,async_book_15u,15,book,2,200,186.0,success,Booking BK-012888 is confirmed.
+1795657047.283,async_book,async_book_15u,15,book,13,200,151.22,success,Booking BK-012890 is confirmed.
+1795657047.299,async_book,async_book_15u,15,book,6,200,155.34,success,Booking BK-012891 is confirmed.
+1795657047.317,async_book,async_book_15u,15,book,5,200,149.48,success,Booking BK-012892 is confirmed.
+1795657047.397,async_book,async_book_15u,15,api_search,14,200,22.18,ok,
+1795657047.417,async_book,async_book_15u,15,api_search,11,200,26.13,ok,
+1795657047.428,async_book,async_book_15u,15,prepare,14,200,30.81,ok,
+1795657047.445,async_book,async_book_15u,15,prepare,11,200,28.02,ok,
+1795657047.503,async_book,async_book_15u,15,book,14,200,75.25,success,Booking BK-012893 is confirmed.
+1795657047.526,async_book,async_book_15u,15,book,11,200,80.4,success,Booking BK-012894 is confirmed.
+1795657047.536,async_book,async_book_15u,15,api_search,12,200,28.48,ok,
+1795657047.563,async_book,async_book_15u,15,api_search,10,200,37.34,ok,
+1795657047.576,async_book,async_book_15u,15,prepare,12,200,40.31,ok,
+1795657047.595,async_book,async_book_15u,15,prepare,10,200,32.04,ok,
+1795657047.663,async_book,async_book_15u,15,book,12,200,86.92,success,Booking BK-012895 is confirmed.
+1795657047.686,async_book,async_book_15u,15,book,10,200,90.72,success,Booking BK-012896 is confirmed.
+1795657047.701,async_book,async_book_15u,15,api_search,3,200,34.09,ok,
+1795657047.71,async_book,async_book_15u,15,api_search,9,200,23.71,ok,
+1795657047.732,async_book,async_book_15u,15,prepare,3,200,30.53,ok,
+1795657047.738,async_book,async_book_15u,15,prepare,9,200,27.43,ok,
+1795657047.833,async_book,async_book_15u,15,book,3,200,101.16,success,Booking BK-012897 is confirmed.
+1795657047.84,async_book,async_book_15u,15,book,9,200,101.76,success,Booking BK-012898 is confirmed.
+1795657047.983,async_book,async_book_15u,15,api_search,7,200,17.22,ok,
+1795657048.002,async_book,async_book_15u,15,prepare,7,200,18.89,ok,
+1795657048.05,async_book,async_book_15u,15,api_search,8,200,24.38,ok,
+1795657048.078,async_book,async_book_15u,15,book,7,200,76.0,success,Booking BK-012899 is confirmed.
+1795657048.082,async_book,async_book_15u,15,prepare,8,200,31.98,ok,
+1795657048.137,async_book,async_book_15u,15,api_search,15,200,29.5,ok,
+1795657048.143,async_book,async_book_15u,15,api_search,4,200,33.75,ok,
+1795657048.171,async_book,async_book_15u,15,prepare,15,200,33.99,ok,
+1795657048.173,async_book,async_book_15u,15,book,8,200,90.5,success,Booking BK-012900 is confirmed.
+1795657048.181,async_book,async_book_15u,15,prepare,4,200,37.96,ok,
+1795657048.268,async_book,async_book_15u,15,book,15,200,96.01,success,Booking BK-012901 is confirmed.
+1795657048.269,async_book,async_book_15u,15,api_search,1,200,26.36,ok,
+1795657048.277,async_book,async_book_15u,15,book,4,200,96.68,success,Booking BK-012902 is confirmed.
+1795657048.294,async_book,async_book_15u,15,prepare,1,200,24.72,ok,
+1795657048.295,async_book,async_book_15u,15,api_search,5,200,28.86,ok,
+1795657048.324,async_book,async_book_15u,15,prepare,5,200,29.1,ok,
+1795657048.367,async_book,async_book_15u,15,book,1,200,73.43,success,Booking BK-012903 is confirmed.
+1795657048.384,async_book,async_book_15u,15,book,5,200,60.35,success,Booking BK-012904 is confirmed.
+1795657048.45,async_book,async_book_15u,15,api_search,13,200,20.34,ok,
+1795657048.468,async_book,async_book_15u,15,prepare,13,200,17.51,ok,
+1795657048.492,async_book,async_book_15u,15,api_search,2,200,23.43,ok,
+1795657048.519,async_book,async_book_15u,15,prepare,2,200,27.21,ok,
+1795657048.557,async_book,async_book_15u,15,book,13,200,89.06,success,Booking BK-012905 is confirmed.
+1795657048.591,async_book,async_book_15u,15,book,2,200,72.09,success,Booking BK-012906 is confirmed.
+1795657048.644,async_book,async_book_15u,15,api_search,6,200,22.34,ok,
+1795657048.666,async_book,async_book_15u,15,prepare,6,200,21.78,ok,
+1795657048.727,async_book,async_book_15u,15,book,6,200,60.71,success,Booking BK-012907 is confirmed.
+1795657048.891,async_book,async_book_15u,15,api_search,14,200,18.78,ok,
+1795657048.91,async_book,async_book_15u,15,prepare,14,200,19.27,ok,
+1795657048.976,async_book,async_book_15u,15,book,14,200,65.74,success,Booking BK-012908 is confirmed.
+1795657049.002,async_book,async_book_15u,15,api_search,12,200,18.19,ok,
+1795657049.024,async_book,async_book_15u,15,prepare,12,200,21.45,ok,
+1795657049.112,async_book,async_book_15u,15,book,12,200,88.32,success,Booking BK-012909 is confirmed.
+1795657049.114,async_book,async_book_15u,15,api_search,9,200,39.72,ok,
+1795657049.117,async_book,async_book_15u,15,api_search,11,200,36.53,ok,
+1795657049.124,async_book,async_book_15u,15,api_search,7,200,35.56,ok,
+1795657049.148,async_book,async_book_15u,15,prepare,11,200,31.61,ok,
+1795657049.149,async_book,async_book_15u,15,prepare,9,200,35.52,ok,
+1795657049.157,async_book,async_book_15u,15,prepare,7,200,33.55,ok,
+1795657049.274,async_book,async_book_15u,15,api_search,10,200,46.17,ok,
+1795657049.275,async_book,async_book_15u,15,book,11,200,126.77,success,Booking BK-012910 is confirmed.
+1795657049.277,async_book,async_book_15u,15,book,9,200,127.18,success,Booking BK-012911 is confirmed.
+1795657049.289,async_book,async_book_15u,15,book,7,200,131.07,success,Booking BK-012912 is confirmed.
+1795657049.299,async_book,async_book_15u,15,prepare,10,200,25.16,ok,
+1795657049.362,async_book,async_book_15u,15,book,10,200,62.91,success,Booking BK-012913 is confirmed.
+1795657049.365,async_book,async_book_15u,15,api_search,3,200,20.52,ok,
+1795657049.381,async_book,async_book_15u,15,prepare,3,200,16.51,ok,
+1795657049.439,async_book,async_book_15u,15,book,3,200,57.96,success,Booking BK-012914 is confirmed.
+1795657049.596,async_book,async_book_15u,15,api_search,4,200,33.75,ok,
+1795657049.616,async_book,async_book_15u,15,prepare,4,200,20.21,ok,
+1795657049.675,async_book,async_book_15u,15,book,4,200,58.89,success,Booking BK-012915 is confirmed.
+1795657049.718,async_book,async_book_15u,15,api_search,8,200,24.19,ok,
+1795657049.735,async_book,async_book_15u,15,prepare,8,200,17.95,ok,
+1795657049.786,async_book,async_book_15u,15,book,8,200,50.34,success,Booking BK-012916 is confirmed.
+1795657049.8,async_book,async_book_15u,15,api_search,6,200,24.59,ok,
+1795657049.819,async_book,async_book_15u,15,api_search,5,200,33.56,ok,
+1795657049.825,async_book,async_book_15u,15,api_search,15,200,29.9,ok,
+1795657049.828,async_book,async_book_15u,15,prepare,6,200,28.0,ok,
+1795657049.861,async_book,async_book_15u,15,prepare,5,200,41.93,ok,
+1795657049.864,async_book,async_book_15u,15,api_search,13,200,45.38,ok,
+1795657049.869,async_book,async_book_15u,15,prepare,15,200,43.65,ok,
+1795657049.914,async_book,async_book_15u,15,prepare,13,200,49.2,ok,
+1795657049.974,async_book,async_book_15u,15,book,6,200,146.4,success,Booking BK-012917 is confirmed.
+1795657050.003,async_book,async_book_15u,15,book,5,200,142.03,success,Booking BK-012918 is confirmed.
+1795657050.006,async_book,async_book_15u,15,api_search,1,200,51.82,ok,
+1795657050.023,async_book,async_book_15u,15,book,15,200,153.75,success,Booking BK-012919 is confirmed.
+1795657050.041,async_book,async_book_15u,15,prepare,1,200,34.62,ok,
+1795657050.042,async_book,async_book_15u,15,book,13,200,128.08,success,Booking BK-012920 is confirmed.
+1795657050.104,async_book,async_book_15u,15,book,1,200,62.68,success,Booking BK-012921 is confirmed.
+1795657050.13,async_book,async_book_15u,15,api_search,2,200,18.85,ok,
+1795657050.152,async_book,async_book_15u,15,prepare,2,200,21.52,ok,
+1795657050.229,async_book,async_book_15u,15,book,2,200,77.45,success,Booking BK-012922 is confirmed.
+1795657050.229,async_book,async_book_15u,15,api_search,14,200,28.05,ok,
+1795657050.248,async_book,async_book_15u,15,prepare,14,200,18.78,ok,
+1795657050.316,async_book,async_book_15u,15,book,14,200,67.47,success,Booking BK-012923 is confirmed.
+1795657050.408,async_book,async_book_15u,15,api_search,12,200,32.0,ok,
+1795657050.417,async_book,async_book_15u,15,api_search,9,200,28.68,ok,
+1795657050.438,async_book,async_book_15u,15,prepare,12,200,30.7,ok,
+1795657050.455,async_book,async_book_15u,15,api_search,11,200,33.8,ok,
+1795657050.458,async_book,async_book_15u,15,prepare,9,200,40.64,ok,
+1795657050.5,async_book,async_book_15u,15,prepare,11,200,45.58,ok,
+1795657050.581,async_book,async_book_15u,15,book,9,200,122.7,success,Booking BK-012925 is confirmed.
+1795657050.588,async_book,async_book_15u,15,book,12,200,149.58,success,Booking BK-012924 is confirmed.
+1795657050.615,async_book,async_book_15u,15,book,11,200,114.34,success,Booking BK-012926 is confirmed.
+1795657050.843,async_book,async_book_15u,15,api_search,4,200,26.76,ok,
+1795657050.847,async_book,async_book_15u,15,api_search,5,200,31.07,ok,
+1795657050.855,async_book,async_book_15u,15,api_search,7,200,27.74,ok,
+1795657050.876,async_book,async_book_15u,15,prepare,4,200,32.82,ok,
+1795657050.888,async_book,async_book_15u,15,prepare,5,200,41.13,ok,
+1795657050.897,async_book,async_book_15u,15,prepare,7,200,42.12,ok,
+1795657050.942,async_book,async_book_15u,15,api_search,6,200,52.66,ok,
+1795657051.031,async_book,async_book_15u,15,api_search,10,200,91.42,ok,
+1795657051.04,async_book,async_book_15u,15,prepare,6,200,98.02,ok,
+1795657051.044,async_book,async_book_15u,15,book,4,200,167.53,success,Booking BK-012927 is confirmed.
+1795657051.081,async_book,async_book_15u,15,book,5,200,192.91,success,Booking BK-012928 is confirmed.
+1795657051.082,async_book,async_book_15u,15,api_search,3,200,55.49,ok,
+1795657051.089,async_book,async_book_15u,15,prepare,10,200,57.96,ok,
+1795657051.092,async_book,async_book_15u,15,book,7,200,194.88,success,Booking BK-012929 is confirmed.
+1795657051.13,async_book,async_book_15u,15,prepare,3,200,47.61,ok,
+1795657051.186,async_book,async_book_15u,15,book,6,200,145.81,success,Booking BK-012930 is confirmed.
+1795657051.209,async_book,async_book_15u,15,book,10,200,119.8,success,Booking BK-012931 is confirmed.
+1795657051.218,async_book,async_book_15u,15,api_search,1,200,33.15,ok,
+1795657051.229,async_book,async_book_15u,15,book,3,200,99.0,success,Booking BK-012932 is confirmed.
+1795657051.241,async_book,async_book_15u,15,prepare,1,200,22.75,ok,
+1795657051.301,async_book,async_book_15u,15,api_search,2,200,27.5,ok,
+1795657051.305,async_book,async_book_15u,15,api_search,8,200,28.9,ok,
+1795657051.331,async_book,async_book_15u,15,book,1,200,89.58,success,Booking BK-012933 is confirmed.
+1795657051.336,async_book,async_book_15u,15,prepare,8,200,31.2,ok,
+1795657051.337,async_book,async_book_15u,15,prepare,2,200,35.38,ok,
+1795657051.418,async_book,async_book_15u,15,book,8,200,82.05,success,Booking BK-012934 is confirmed.
+1795657051.425,async_book,async_book_15u,15,book,2,200,87.83,success,Booking BK-012935 is confirmed.
+1795657051.436,async_book,async_book_15u,15,api_search,15,200,17.83,ok,
+1795657051.452,async_book,async_book_15u,15,prepare,15,200,16.35,ok,
+1795657051.499,async_book,async_book_15u,15,api_search,13,200,45.83,ok,
+1795657051.506,async_book,async_book_15u,15,api_search,9,200,35.51,ok,
+1795657051.537,async_book,async_book_15u,15,book,15,200,85.05,success,Booking BK-012936 is confirmed.
+1795657051.538,async_book,async_book_15u,15,prepare,13,200,39.11,ok,
+1795657051.539,async_book,async_book_15u,15,prepare,9,200,32.83,ok,
+1795657051.606,async_book,async_book_15u,15,book,13,200,68.16,success,Booking BK-012937 is confirmed.
+1795657051.62,async_book,async_book_15u,15,book,9,200,80.59,success,Booking BK-012938 is confirmed.
+1795657051.706,async_book,async_book_15u,15,api_search,14,200,27.47,ok,
+1795657051.727,async_book,async_book_15u,15,prepare,14,200,20.36,ok,
+1795657051.79,async_book,async_book_15u,15,book,14,200,63.22,success,Booking BK-012939 is confirmed.
+1795657051.806,async_book,async_book_15u,15,api_search,12,200,16.13,ok,
+1795657051.822,async_book,async_book_15u,15,prepare,12,200,16.17,ok,
+1795657051.897,async_book,async_book_15u,15,book,12,200,74.17,success,Booking BK-012940 is confirmed.
+1795657052.008,async_book,async_book_15u,15,api_search,7,200,20.42,ok,
+1795657052.032,async_book,async_book_15u,15,prepare,7,200,24.06,ok,
+1795657052.047,async_book,async_book_15u,15,api_search,4,200,26.79,ok,
+1795657052.085,async_book,async_book_15u,15,prepare,4,200,37.47,ok,
+1795657052.127,async_book,async_book_15u,15,book,7,200,94.69,success,Booking BK-012941 is confirmed.
+1795657052.152,async_book,async_book_15u,15,api_search,11,200,25.46,ok,
+1795657052.164,async_book,async_book_15u,15,book,4,200,78.76,success,Booking BK-012942 is confirmed.
+1795657052.18,async_book,async_book_15u,15,prepare,11,200,27.49,ok,
+1795657052.239,async_book,async_book_15u,15,book,11,200,58.79,success,Booking BK-012943 is confirmed.
+1795657052.289,async_book,async_book_15u,15,api_search,8,200,16.24,ok,
+1795657052.306,async_book,async_book_15u,15,prepare,8,200,17.65,ok,
+1795657052.362,async_book,async_book_15u,15,book,8,200,55.49,success,Booking BK-012944 is confirmed.
+1795657052.499,async_book,async_book_15u,15,api_search,5,200,22.55,ok,
+1795657052.517,async_book,async_book_15u,15,prepare,5,200,17.55,ok,
+1795657052.545,async_book,async_book_15u,15,api_search,15,200,27.89,ok,
+1795657052.589,async_book,async_book_15u,15,prepare,15,200,43.43,ok,
+1795657052.59,async_book,async_book_15u,15,api_search,10,200,44.19,ok,
+1795657052.609,async_book,async_book_15u,15,api_search,2,200,48.34,ok,
+1795657052.652,async_book,async_book_15u,15,book,5,200,134.98,success,Booking BK-012945 is confirmed.
+1795657052.656,async_book,async_book_15u,15,prepare,10,200,65.93,ok,
+1795657052.665,async_book,async_book_15u,15,prepare,2,200,56.48,ok,
+1795657052.738,async_book,async_book_15u,15,api_search,3,200,48.32,ok,
+1795657052.739,async_book,async_book_15u,15,book,15,200,149.73,success,Booking BK-012946 is confirmed.
+1795657052.765,async_book,async_book_15u,15,book,10,200,108.94,success,Booking BK-012947 is confirmed.
+1795657052.778,async_book,async_book_15u,15,prepare,3,200,40.13,ok,
+1795657052.809,async_book,async_book_15u,15,book,2,200,143.75,success,Booking BK-012948 is confirmed.
+1795657052.81,async_book,async_book_15u,15,api_search,6,200,49.91,ok,
+1795657052.839,async_book,async_book_15u,15,api_search,12,200,39.44,ok,
+1795657052.869,async_book,async_book_15u,15,prepare,6,200,59.0,ok,
+1795657052.892,async_book,async_book_15u,15,api_search,1,200,68.72,ok,
+1795657052.893,async_book,async_book_15u,15,api_search,13,200,70.95,ok,
+1795657052.894,async_book,async_book_15u,15,api_search,9,200,47.33,ok,
+1795657052.899,async_book,async_book_15u,15,prepare,12,200,60.12,ok,
+1795657052.965,async_book,async_book_15u,15,prepare,1,200,72.42,ok,
+1795657052.974,async_book,async_book_15u,15,prepare,13,200,80.81,ok,
+1795657052.993,async_book,async_book_15u,15,book,3,200,214.99,success,Booking BK-012949 is confirmed.
+1795657052.998,async_book,async_book_15u,15,prepare,9,200,103.46,ok,
+1795657053.015,async_book,async_book_15u,15,api_search,14,200,72.58,ok,
+1795657053.061,async_book,async_book_15u,15,book,6,200,192.69,success,Booking BK-012950 is confirmed.
+1795657053.083,async_book,async_book_15u,15,prepare,14,200,68.85,ok,
+1795657053.141,async_book,async_book_15u,15,book,12,200,241.84,success,Booking BK-012951 is confirmed.
+1795657053.169,async_book,async_book_15u,15,book,1,200,204.31,success,Booking BK-012952 is confirmed.
+1795657053.172,async_book,async_book_15u,15,book,13,200,197.42,success,Booking BK-012953 is confirmed.
+1795657053.185,async_book,async_book_15u,15,book,9,200,186.92,success,Booking BK-012954 is confirmed.
+1795657053.198,async_book,async_book_15u,15,book,14,200,114.7,success,Booking BK-012955 is confirmed.
+1795657053.29,async_book,async_book_15u,15,api_search,11,200,34.31,ok,
+1795657053.313,async_book,async_book_15u,15,api_search,4,200,29.73,ok,
+1795657053.321,async_book,async_book_15u,15,prepare,11,200,30.88,ok,
+1795657053.343,async_book,async_book_15u,15,prepare,4,200,29.11,ok,
+1795657053.412,async_book,async_book_15u,15,book,4,200,69.25,success,Booking BK-012957 is confirmed.
+1795657053.412,async_book,async_book_15u,15,book,11,200,90.88,success,Booking BK-012956 is confirmed.
+1795657053.65,async_book,async_book_15u,15,api_search,15,200,24.54,ok,
+1795657053.667,async_book,async_book_15u,15,prepare,15,200,17.64,ok,
+1795657053.743,async_book,async_book_15u,15,book,15,200,76.01,success,Booking BK-012958 is confirmed.
+1795657053.747,async_book,async_book_15u,15,api_search,7,200,24.36,ok,
+1795657053.765,async_book,async_book_15u,15,prepare,7,200,17.82,ok,
+1795657053.832,async_book,async_book_15u,15,book,7,200,66.82,success,Booking BK-012959 is confirmed.
+1795657053.959,async_book,async_book_15u,15,api_search,10,200,15.02,ok,
+1795657053.982,async_book,async_book_15u,15,prepare,10,200,23.22,ok,
+1795657053.983,async_book,async_book_15u,15,api_search,8,200,21.75,ok,
+1795657054.012,async_book,async_book_15u,15,prepare,8,200,28.88,ok,
+1795657054.044,async_book,async_book_15u,15,api_search,5,200,49.92,ok,
+1795657054.085,async_book,async_book_15u,15,api_search,2,200,49.54,ok,
+1795657054.086,async_book,async_book_15u,15,api_search,14,200,44.06,ok,
+1795657054.115,async_book,async_book_15u,15,prepare,5,200,70.49,ok,
+1795657054.139,async_book,async_book_15u,15,book,10,200,156.38,success,Booking BK-012960 is confirmed.
+1795657054.145,async_book,async_book_15u,15,prepare,2,200,60.05,ok,
+1795657054.146,async_book,async_book_15u,15,prepare,14,200,60.12,ok,
+1795657054.191,async_book,async_book_15u,15,book,8,200,179.23,success,Booking BK-012961 is confirmed.
+1795657054.258,async_book,async_book_15u,15,book,5,200,142.89,success,Booking BK-012962 is confirmed.
+1795657054.272,async_book,async_book_15u,15,book,2,200,127.34,success,Booking BK-012963 is confirmed.
+1795657054.277,async_book,async_book_15u,15,book,14,200,130.45,success,Booking BK-012964 is confirmed.
+1795657054.354,async_book,async_book_15u,15,api_search,3,200,25.1,ok,
+1795657054.371,async_book,async_book_15u,15,prepare,3,200,17.45,ok,
+1795657054.45,async_book,async_book_15u,15,book,3,200,78.0,success,Booking BK-012965 is confirmed.
+1795657054.46,async_book,async_book_15u,15,api_search,6,200,35.94,ok,
+1795657054.464,async_book,async_book_15u,15,api_search,12,200,39.99,ok,
+1795657054.485,async_book,async_book_15u,15,prepare,6,200,24.42,ok,
+1795657054.492,async_book,async_book_15u,15,prepare,12,200,28.79,ok,
+1795657054.58,async_book,async_book_15u,15,book,12,200,87.79,success,Booking BK-012967 is confirmed.
+1795657054.581,async_book,async_book_15u,15,book,6,200,96.02,success,Booking BK-012966 is confirmed.
+1795657054.635,async_book,async_book_15u,15,api_search,1,200,22.4,ok,
+1795657054.652,async_book,async_book_15u,15,prepare,1,200,16.93,ok,
+1795657054.728,async_book,async_book_15u,15,api_search,13,200,27.01,ok,
+1795657054.729,async_book,async_book_15u,15,book,1,200,77.28,success,Booking BK-012968 is confirmed.
+1795657054.751,async_book,async_book_15u,15,prepare,13,200,23.07,ok,
+1795657054.763,async_book,async_book_15u,15,api_search,9,200,28.34,ok,
+1795657054.812,async_book,async_book_15u,15,api_search,15,200,47.74,ok,
+1795657054.813,async_book,async_book_15u,15,prepare,9,200,49.4,ok,
+1795657054.851,async_book,async_book_15u,15,prepare,15,200,39.17,ok,
+1795657054.883,async_book,async_book_15u,15,book,13,200,130.97,success,Booking BK-012969 is confirmed.
+1795657054.897,async_book,async_book_15u,15,api_search,7,200,46.8,ok,
+1795657054.949,async_book,async_book_15u,15,api_search,11,200,54.74,ok,
+1795657054.963,async_book,async_book_15u,15,api_search,4,200,58.87,ok,
+1795657054.971,async_book,async_book_15u,15,prepare,7,200,74.72,ok,
+1795657054.989,async_book,async_book_15u,15,book,9,200,175.43,success,Booking BK-012970 is confirmed.
+1795657054.999,async_book,async_book_15u,15,prepare,11,200,50.07,ok,
+1795657055.027,async_book,async_book_15u,15,prepare,4,200,63.22,ok,
+1795657055.042,async_book,async_book_15u,15,book,15,200,191.21,success,Booking BK-012971 is confirmed.
+1795657055.114,async_book,async_book_15u,15,book,7,200,142.14,success,Booking BK-012972 is confirmed.
+1795657055.122,async_book,async_book_15u,15,api_search,10,200,41.41,ok,
+1795657055.141,async_book,async_book_15u,15,book,11,200,141.77,success,Booking BK-012973 is confirmed.
+1795657055.155,async_book,async_book_15u,15,book,4,200,128.14,success,Booking BK-012974 is confirmed.
+1795657055.155,async_book,async_book_15u,15,prepare,10,200,33.06,ok,
+1795657055.222,async_book,async_book_15u,15,book,10,200,66.52,success,Booking BK-012975 is confirmed.
+1795657055.307,async_book,async_book_15u,15,api_search,2,200,43.53,ok,
+1795657055.311,async_book,async_book_15u,15,api_search,14,200,31.39,ok,
+1795657055.333,async_book,async_book_15u,15,prepare,2,200,26.53,ok,
+1795657055.334,async_book,async_book_15u,15,prepare,14,200,23.09,ok,
+1795657055.434,async_book,async_book_15u,15,book,2,200,100.41,success,Booking BK-012976 is confirmed.
+1795657055.434,async_book,async_book_15u,15,book,14,200,99.81,success,Booking BK-012977 is confirmed.
+1795657055.45,async_book,async_book_15u,15,api_search,3,200,29.27,ok,
+1795657055.462,async_book,async_book_15u,15,api_search,5,200,27.4,ok,
+1795657055.48,async_book,async_book_15u,15,prepare,3,200,29.97,ok,
+1795657055.49,async_book,async_book_15u,15,prepare,5,200,27.75,ok,
+1795657055.561,async_book,async_book_15u,15,book,3,200,80.7,success,Booking BK-012978 is confirmed.
+1795657055.634,async_book,async_book_15u,15,book,5,200,144.08,success,Booking BK-012979 is confirmed.
+1795657055.735,async_book,async_book_15u,15,api_search,8,200,27.95,ok,
+1795657055.756,async_book,async_book_15u,15,prepare,8,200,20.7,ok,
+1795657055.819,async_book,async_book_15u,15,book,8,200,63.09,success,Booking BK-012980 is confirmed.
+1795657055.978,async_book,async_book_15u,15,api_search,9,200,30.03,ok,
+1795657055.993,async_book,async_book_15u,15,api_search,12,200,20.56,ok,
+1795657056.005,async_book,async_book_15u,15,prepare,9,200,27.67,ok,
+1795657056.015,async_book,async_book_15u,15,prepare,12,200,22.32,ok,
+1795657056.056,async_book,async_book_15u,15,api_search,6,200,33.72,ok,
+1795657056.088,async_book,async_book_15u,15,prepare,6,200,32.18,ok,
+1795657056.113,async_book,async_book_15u,15,book,9,200,107.74,success,Booking BK-012981 is confirmed.
+1795657056.133,async_book,async_book_15u,15,book,12,200,117.69,success,Booking BK-012982 is confirmed.
+1795657056.156,async_book,async_book_15u,15,api_search,1,200,44.18,ok,
+1795657056.169,async_book,async_book_15u,15,api_search,7,200,30.16,ok,
+1795657056.192,async_book,async_book_15u,15,prepare,1,200,35.93,ok,
+1795657056.208,async_book,async_book_15u,15,prepare,7,200,39.28,ok,
+1795657056.21,async_book,async_book_15u,15,book,6,200,122.28,success,Booking BK-012983 is confirmed.
+1795657056.276,async_book,async_book_15u,15,api_search,11,200,32.58,ok,
+1795657056.285,async_book,async_book_15u,15,api_search,13,200,30.88,ok,
+1795657056.325,async_book,async_book_15u,15,api_search,10,200,48.37,ok,
+1795657056.326,async_book,async_book_15u,15,book,1,200,133.88,success,Booking BK-012985 is confirmed.
+1795657056.329,async_book,async_book_15u,15,prepare,11,200,52.96,ok,
+1795657056.332,async_book,async_book_15u,15,book,7,200,123.27,success,Booking BK-012984 is confirmed.
+1795657056.341,async_book,async_book_15u,15,prepare,13,200,55.52,ok,
+1795657056.372,async_book,async_book_15u,15,prepare,10,200,47.35,ok,
+1795657056.435,async_book,async_book_15u,15,book,11,200,106.15,success,Booking BK-012986 is confirmed.
+1795657056.447,async_book,async_book_15u,15,book,13,200,106.43,success,Booking BK-012987 is confirmed.
+1795657056.465,async_book,async_book_15u,15,book,10,200,91.95,success,Booking BK-012988 is confirmed.
+1795657056.497,async_book,async_book_15u,15,api_search,14,200,18.81,ok,
+1795657056.514,async_book,async_book_15u,15,prepare,14,200,16.73,ok,
+1795657056.546,async_book,async_book_15u,15,api_search,3,200,24.99,ok,
+1795657056.568,async_book,async_book_15u,15,prepare,3,200,22.58,ok,
+1795657056.601,async_book,async_book_15u,15,book,14,200,86.65,success,Booking BK-012989 is confirmed.
+1795657056.608,async_book,async_book_15u,15,api_search,4,200,39.5,ok,
+1795657056.64,async_book,async_book_15u,15,prepare,4,200,31.7,ok,
+1795657056.655,async_book,async_book_15u,15,api_search,15,200,29.37,ok,
+1795657056.675,async_book,async_book_15u,15,book,3,200,106.8,success,Booking BK-012990 is confirmed.
+1795657056.694,async_book,async_book_15u,15,prepare,15,200,38.29,ok,
+1795657056.742,async_book,async_book_15u,15,book,4,200,101.63,success,Booking BK-012991 is confirmed.
+1795657056.766,async_book,async_book_15u,15,book,15,200,72.26,success,Booking BK-012992 is confirmed.
+1795657056.784,async_book,async_book_15u,15,api_search,2,200,18.26,ok,
+1795657056.807,async_book,async_book_15u,15,api_search,5,200,22.5,ok,
+1795657056.814,async_book,async_book_15u,15,prepare,2,200,29.84,ok,
+1795657056.831,async_book,async_book_15u,15,prepare,5,200,23.07,ok,
+1795657056.909,async_book,async_book_15u,15,book,2,200,94.86,success,Booking BK-012993 is confirmed.
+1795657056.925,async_book,async_book_15u,15,api_search,8,200,39.97,ok,
+1795657056.943,async_book,async_book_15u,15,book,5,200,112.14,success,Booking BK-012994 is confirmed.
+1795657056.957,async_book,async_book_15u,15,prepare,8,200,31.92,ok,
+1795657057.022,async_book,async_book_15u,15,book,8,200,65.49,success,Booking BK-012995 is confirmed.
+1795657057.132,async_book,async_book_15u,15,api_search,6,200,25.48,ok,
+1795657057.149,async_book,async_book_15u,15,prepare,6,200,16.75,ok,
+1795657057.214,async_book,async_book_15u,15,book,6,200,65.48,success,Booking BK-012996 is confirmed.
+1795657057.287,async_book,async_book_15u,15,api_search,12,200,23.27,ok,
+1795657057.305,async_book,async_book_15u,15,prepare,12,200,18.35,ok,
+1795657057.327,async_book,async_book_15u,15,api_search,7,200,23.43,ok,
+1795657057.358,async_book,async_book_15u,15,prepare,7,200,30.29,ok,
+1795657057.418,async_book,async_book_15u,15,book,12,200,113.02,success,Booking BK-012997 is confirmed.
+1795657057.426,async_book,async_book_15u,15,api_search,13,200,43.67,ok,
+1795657057.445,async_book,async_book_15u,15,book,7,200,87.24,success,Booking BK-012998 is confirmed.
+1795657057.451,async_book,async_book_15u,15,prepare,13,200,25.53,ok,
+1795657057.47,async_book,async_book_15u,15,api_search,1,200,25.19,ok,
+1795657057.5,async_book,async_book_15u,15,prepare,1,200,29.84,ok,
+1795657057.544,async_book,async_book_15u,15,book,13,200,92.47,success,Booking BK-012999 is confirmed.
+1795657057.564,async_book,async_book_15u,15,book,1,200,64.01,success,Booking BK-013000 is confirmed.
+1795657057.628,async_book,async_book_15u,15,api_search,9,200,22.58,ok,
+1795657057.65,async_book,async_book_15u,15,prepare,9,200,21.9,ok,
+1795657057.675,async_book,async_book_15u,15,api_search,14,200,24.49,ok,
+1795657057.703,async_book,async_book_15u,15,prepare,14,200,28.51,ok,
+1795657057.742,async_book,async_book_15u,15,api_search,10,200,37.11,ok,
+1795657057.752,async_book,async_book_15u,15,book,9,200,102.11,success,Booking BK-013001 is confirmed.
+1795657057.78,async_book,async_book_15u,15,prepare,10,200,38.87,ok,
+1795657057.788,async_book,async_book_15u,15,api_search,11,200,36.79,ok,
+1795657057.807,async_book,async_book_15u,15,book,14,200,103.88,success,Booking BK-013002 is confirmed.
+1795657057.822,async_book,async_book_15u,15,prepare,11,200,33.61,ok,
+1795657057.884,async_book,async_book_15u,15,book,10,200,103.17,success,Booking BK-013003 is confirmed.
+1795657057.913,async_book,async_book_15u,15,api_search,15,200,30.19,ok,
+1795657057.925,async_book,async_book_15u,15,book,11,200,102.51,success,Booking BK-013004 is confirmed.
+1795657057.942,async_book,async_book_15u,15,prepare,15,200,29.11,ok,
+1795657058.014,async_book,async_book_15u,15,book,15,200,72.26,success,Booking BK-013005 is confirmed.
+1795657058.017,async_book,async_book_15u,15,api_search,8,200,30.94,ok,
+1795657058.031,async_book,async_book_15u,15,api_search,4,200,44.03,ok,
+1795657058.04,async_book,async_book_15u,15,api_search,5,200,33.44,ok,
+1795657058.061,async_book,async_book_15u,15,prepare,8,200,43.83,ok,
+1795657058.077,async_book,async_book_15u,15,prepare,4,200,45.87,ok,
+1795657058.09,async_book,async_book_15u,15,prepare,5,200,49.45,ok,
+1795657058.184,async_book,async_book_15u,15,book,8,200,123.17,success,Booking BK-013006 is confirmed.
+1795657058.202,async_book,async_book_15u,15,book,4,200,125.19,success,Booking BK-013007 is confirmed.
+1795657058.213,async_book,async_book_15u,15,book,5,200,123.13,success,Booking BK-013008 is confirmed.
+1795657058.213,async_book,async_book_15u,15,api_search,3,200,41.74,ok,
+1795657058.232,async_book,async_book_15u,15,prepare,3,200,19.1,ok,
+1795657058.293,async_book,async_book_15u,15,book,3,200,60.91,success,Booking BK-013009 is confirmed.
+1795657058.534,async_book,async_book_15u,15,api_search,2,200,34.98,ok,
+1795657058.539,async_book,async_book_15u,15,api_search,13,200,37.7,ok,
+1795657058.561,async_book,async_book_15u,15,prepare,2,200,27.21,ok,
+1795657058.568,async_book,async_book_15u,15,prepare,13,200,29.51,ok,
+1795657058.655,async_book,async_book_15u,15,book,2,200,93.5,success,Booking BK-013010 is confirmed.
+1795657058.656,async_book,async_book_15u,15,book,13,200,87.42,success,Booking BK-013011 is confirmed.
+1795657058.712,async_book,async_book_15u,15,api_search,6,200,24.28,ok,
+1795657058.713,async_book,async_book_15u,15,api_search,14,200,24.44,ok,
+1795657058.733,async_book,async_book_15u,15,prepare,14,200,20.78,ok,
+1795657058.738,async_book,async_book_15u,15,prepare,6,200,26.83,ok,
+1795657058.833,async_book,async_book_15u,15,book,6,200,94.44,success,Booking BK-013012 is confirmed.
+1795657058.834,async_book,async_book_15u,15,book,14,200,100.05,success,Booking BK-013013 is confirmed.
+1795657058.886,async_book,async_book_15u,15,api_search,1,200,23.61,ok,
+1795657058.905,async_book,async_book_15u,15,prepare,1,200,19.26,ok,
+1795657058.953,async_book,async_book_15u,15,api_search,15,200,25.41,ok,
+1795657058.981,async_book,async_book_15u,15,prepare,15,200,28.16,ok,
+1795657058.983,async_book,async_book_15u,15,book,1,200,78.05,success,Booking BK-013014 is confirmed.
+1795657059.004,async_book,async_book_15u,15,api_search,12,200,35.56,ok,
+1795657059.007,async_book,async_book_15u,15,api_search,7,200,26.29,ok,
+1795657059.05,async_book,async_book_15u,15,prepare,12,200,45.82,ok,
+1795657059.056,async_book,async_book_15u,15,prepare,7,200,48.66,ok,
+1795657059.064,async_book,async_book_15u,15,api_search,9,200,43.93,ok,
+1795657059.106,async_book,async_book_15u,15,prepare,9,200,42.5,ok,
+1795657059.134,async_book,async_book_15u,15,book,15,200,152.64,success,Booking BK-013015 is confirmed.
+1795657059.192,async_book,async_book_15u,15,book,7,200,136.33,success,Booking BK-013017 is confirmed.
+1795657059.194,async_book,async_book_15u,15,book,12,200,144.16,success,Booking BK-013016 is confirmed.
+1795657059.205,async_book,async_book_15u,15,api_search,8,200,48.68,ok,
+1795657059.213,async_book,async_book_15u,15,api_search,11,200,39.31,ok,
+1795657059.238,async_book,async_book_15u,15,api_search,10,200,47.81,ok,
+1795657059.24,async_book,async_book_15u,15,book,9,200,133.25,success,Booking BK-013018 is confirmed.
+1795657059.261,async_book,async_book_15u,15,prepare,8,200,56.11,ok,
+1795657059.262,async_book,async_book_15u,15,prepare,11,200,49.26,ok,
+1795657059.276,async_book,async_book_15u,15,prepare,10,200,38.26,ok,
+1795657059.347,async_book,async_book_15u,15,book,11,200,84.83,success,Booking BK-013019 is confirmed.
+1795657059.372,async_book,async_book_15u,15,book,10,200,95.06,success,Booking BK-013020 is confirmed.
+1795657059.372,async_book,async_book_15u,15,book,8,200,110.85,success,Booking BK-013021 is confirmed.
+1795657059.466,async_book,async_book_15u,15,api_search,5,200,19.38,ok,
+1795657059.485,async_book,async_book_15u,15,prepare,5,200,19.34,ok,
+1795657059.555,async_book,async_book_15u,15,api_search,3,200,26.96,ok,
+1795657059.564,async_book,async_book_15u,15,book,5,200,78.94,success,Booking BK-013022 is confirmed.
+1795657059.578,async_book,async_book_15u,15,prepare,3,200,22.52,ok,
+1795657059.646,async_book,async_book_15u,15,book,3,200,68.32,success,Booking BK-013023 is confirmed.
+1795657059.696,async_book,async_book_15u,15,api_search,13,200,19.14,ok,
+1795657059.7,async_book,async_book_15u,15,api_search,4,200,21.77,ok,
+1795657059.718,async_book,async_book_15u,15,prepare,13,200,21.7,ok,
+1795657059.727,async_book,async_book_15u,15,prepare,4,200,26.76,ok,
+1795657059.812,async_book,async_book_15u,15,book,13,200,94.3,success,Booking BK-013024 is confirmed.
+1795657059.818,async_book,async_book_15u,15,book,4,200,90.9,success,Booking BK-013025 is confirmed.
+1795657059.9,async_book,async_book_15u,15,api_search,6,200,20.84,ok,
+1795657059.918,async_book,async_book_15u,15,prepare,6,200,18.17,ok,
+1795657059.968,async_book,async_book_15u,15,api_search,1,200,29.53,ok,
+1795657059.998,async_book,async_book_15u,15,book,6,200,79.73,success,Booking BK-013026 is confirmed.
+1795657059.998,async_book,async_book_15u,15,prepare,1,200,30.19,ok,
+1795657060.041,async_book,async_book_15u,15,api_search,14,200,20.51,ok,
+1795657060.062,async_book,async_book_15u,15,prepare,14,200,21.59,ok,
+1795657060.072,async_book,async_book_15u,15,book,1,200,73.27,success,Booking BK-013027 is confirmed.
+1795657060.133,async_book,async_book_15u,15,book,14,200,70.59,success,Booking BK-013028 is confirmed.
+1795657060.183,async_book,async_book_15u,15,api_search,2,200,22.63,ok,
+1795657060.201,async_book,async_book_15u,15,api_search,10,200,24.22,ok,
+1795657060.206,async_book,async_book_15u,15,prepare,2,200,23.12,ok,
+1795657060.241,async_book,async_book_15u,15,api_search,15,200,39.08,ok,
+1795657060.248,async_book,async_book_15u,15,prepare,10,200,46.73,ok,
+1795657060.272,async_book,async_book_15u,15,api_search,9,200,45.82,ok,
+1795657060.301,async_book,async_book_15u,15,prepare,15,200,60.47,ok,
+1795657060.313,async_book,async_book_15u,15,prepare,9,200,41.26,ok,
+1795657060.364,async_book,async_book_15u,15,book,2,200,156.82,success,Booking BK-013029 is confirmed.
+1795657060.411,async_book,async_book_15u,15,book,10,200,162.81,success,Booking BK-013030 is confirmed.
+1795657060.412,async_book,async_book_15u,15,api_search,12,200,52.81,ok,
+1795657060.444,async_book,async_book_15u,15,prepare,12,200,32.56,ok,
+1795657060.447,async_book,async_book_15u,15,book,15,200,144.95,success,Booking BK-013031 is confirmed.
+1795657060.461,async_book,async_book_15u,15,book,9,200,147.06,success,Booking BK-013032 is confirmed.
+1795657060.514,async_book,async_book_15u,15,book,12,200,69.17,success,Booking BK-013033 is confirmed.
+1795657060.658,async_book,async_book_15u,15,api_search,11,200,20.63,ok,
+1795657060.676,async_book,async_book_15u,15,prepare,11,200,18.4,ok,
+1795657060.729,async_book,async_book_15u,15,api_search,13,200,41.1,ok,
+1795657060.737,async_book,async_book_15u,15,api_search,7,200,26.36,ok,
+1795657060.755,async_book,async_book_15u,15,prepare,13,200,26.39,ok,
+1795657060.768,async_book,async_book_15u,15,prepare,7,200,30.62,ok,
+1795657060.776,async_book,async_book_15u,15,book,11,200,99.76,success,Booking BK-013034 is confirmed.
+1795657060.847,async_book,async_book_15u,15,book,13,200,92.12,success,Booking BK-013035 is confirmed.
+1795657060.858,async_book,async_book_15u,15,book,7,200,90.12,success,Booking BK-013036 is confirmed.
+1795657060.87,async_book,async_book_15u,15,api_search,4,200,22.53,ok,
+1795657060.888,async_book,async_book_15u,15,prepare,4,200,17.91,ok,
+1795657060.954,async_book,async_book_15u,15,api_search,1,200,26.52,ok,
+1795657060.955,async_book,async_book_15u,15,book,4,200,67.17,success,Booking BK-013037 is confirmed.
+1795657060.981,async_book,async_book_15u,15,prepare,1,200,26.36,ok,
+1795657060.991,async_book,async_book_15u,15,api_search,8,200,24.98,ok,
+1795657061.024,async_book,async_book_15u,15,prepare,8,200,33.3,ok,
+1795657061.075,async_book,async_book_15u,15,api_search,5,200,35.34,ok,
+1795657061.076,async_book,async_book_15u,15,api_search,6,200,36.86,ok,
+1795657061.092,async_book,async_book_15u,15,book,1,200,111.11,success,Booking BK-013038 is confirmed.
+1795657061.113,async_book,async_book_15u,15,book,8,200,88.65,success,Booking BK-013039 is confirmed.
+1795657061.121,async_book,async_book_15u,15,prepare,6,200,45.12,ok,
+1795657061.123,async_book,async_book_15u,15,prepare,5,200,47.24,ok,
+1795657061.145,async_book,async_book_15u,15,api_search,3,200,33.27,ok,
+1795657061.187,async_book,async_book_15u,15,prepare,3,200,42.32,ok,
+1795657061.212,async_book,async_book_15u,15,book,5,200,88.73,success,Booking BK-013040 is confirmed.
+1795657061.235,async_book,async_book_15u,15,book,6,200,113.21,success,Booking BK-013041 is confirmed.
+1795657061.266,async_book,async_book_15u,15,book,3,200,78.59,success,Booking BK-013042 is confirmed.
+1795657061.334,async_book,async_book_15u,15,api_search,14,200,27.34,ok,
+1795657061.357,async_book,async_book_15u,15,prepare,14,200,22.99,ok,
+1795657061.419,async_book,async_book_15u,15,book,14,200,61.48,success,Booking BK-013043 is confirmed.
+1795657061.455,async_book,async_book_15u,15,api_search,9,200,20.22,ok,
+1795657061.471,async_book,async_book_15u,15,prepare,9,200,16.15,ok,
+1795657061.492,async_book,async_book_15u,15,api_search,10,200,20.83,ok,
+1795657061.517,async_book,async_book_15u,15,prepare,10,200,24.5,ok,
+1795657061.56,async_book,async_book_15u,15,book,9,200,88.54,success,Booking BK-013044 is confirmed.
+1795657061.583,async_book,async_book_15u,15,book,10,200,65.83,success,Booking BK-013045 is confirmed.
+1795657061.643,async_book,async_book_15u,15,api_search,15,200,19.12,ok,
+1795657061.662,async_book,async_book_15u,15,prepare,15,200,18.31,ok,
+1795657061.727,async_book,async_book_15u,15,book,15,200,65.41,success,Booking BK-013046 is confirmed.
+1795657061.727,async_book,async_book_15u,15,api_search,12,200,27.93,ok,
+1795657061.745,async_book,async_book_15u,15,prepare,12,200,17.37,ok,
+1795657061.805,async_book,async_book_15u,15,api_search,2,200,22.87,ok,
+1795657061.81,async_book,async_book_15u,15,book,12,200,65.57,success,Booking BK-013047 is confirmed.
+1795657061.825,async_book,async_book_15u,15,prepare,2,200,20.33,ok,
+1795657061.886,async_book,async_book_15u,15,book,2,200,60.78,success,Booking BK-013048 is confirmed.
+1795657061.932,async_book,async_book_15u,15,api_search,11,200,23.0,ok,
+1795657061.933,async_book,async_book_15u,15,api_search,4,200,22.64,ok,
+1795657061.962,async_book,async_book_15u,15,prepare,11,200,28.99,ok,
+1795657061.963,async_book,async_book_15u,15,prepare,4,200,29.32,ok,
+1795657062.048,async_book,async_book_15u,15,book,4,200,84.62,success,Booking BK-013049 is confirmed.
+1795657062.056,async_book,async_book_15u,15,book,11,200,94.5,success,Booking BK-013050 is confirmed.
+1795657062.065,async_book,async_book_15u,15,api_search,13,200,30.57,ok,
+1795657062.085,async_book,async_book_15u,15,prepare,13,200,20.63,ok,
+1795657062.093,async_book,async_book_15u,15,api_search,6,200,19.59,ok,
+1795657062.125,async_book,async_book_15u,15,prepare,6,200,31.72,ok,
+1795657062.166,async_book,async_book_15u,15,book,13,200,80.74,success,Booking BK-013051 is confirmed.
+1795657062.191,async_book,async_book_15u,15,book,6,200,65.91,success,Booking BK-013052 is confirmed.
+1795657062.207,async_book,async_book_15u,15,api_search,8,200,15.89,ok,
+1795657062.225,async_book,async_book_15u,15,prepare,8,200,17.86,ok,
+1795657062.284,async_book,async_book_15u,15,api_search,7,200,27.82,ok,
+1795657062.294,async_book,async_book_15u,15,api_search,1,200,39.14,ok,
+1795657062.31,async_book,async_book_15u,15,book,8,200,85.26,success,Booking BK-013053 is confirmed.
+1795657062.319,async_book,async_book_15u,15,prepare,7,200,35.54,ok,
+1795657062.33,async_book,async_book_15u,15,prepare,1,200,35.26,ok,
+1795657062.387,async_book,async_book_15u,15,api_search,3,200,25.81,ok,
+1795657062.414,async_book,async_book_15u,15,book,7,200,94.63,success,Booking BK-013054 is confirmed.
+1795657062.416,async_book,async_book_15u,15,prepare,3,200,28.22,ok,
+1795657062.429,async_book,async_book_15u,15,book,1,200,98.89,success,Booking BK-013055 is confirmed.
+1795657062.44,async_book,async_book_15u,15,api_search,9,200,25.35,ok,
+1795657062.468,async_book,async_book_15u,15,prepare,9,200,28.09,ok,
+1795657062.509,async_book,async_book_15u,15,book,3,200,93.76,success,Booking BK-013056 is confirmed.
+1795657062.547,async_book,async_book_15u,15,book,9,200,78.77,success,Booking BK-013057 is confirmed.
+1795657062.551,async_book,async_book_15u,15,api_search,5,200,22.52,ok,
+1795657062.567,async_book,async_book_15u,15,prepare,5,200,15.88,ok,
+1795657062.632,async_book,async_book_15u,15,book,5,200,65.1,success,Booking BK-013058 is confirmed.
+1795657062.659,async_book,async_book_15u,15,api_search,10,200,19.07,ok,
+1795657062.678,async_book,async_book_15u,15,prepare,10,200,18.55,ok,
+1795657062.738,async_book,async_book_15u,15,book,10,200,59.57,success,Booking BK-013059 is confirmed.
+1795657062.863,async_book,async_book_15u,15,api_search,14,200,29.24,ok,
+1795657062.882,async_book,async_book_15u,15,prepare,14,200,19.25,ok,
+1795657062.941,async_book,async_book_15u,15,book,14,200,58.17,success,Booking BK-013060 is confirmed.
+1795657063.059,async_book,async_book_15u,15,api_search,15,200,23.11,ok,
+1795657063.076,async_book,async_book_15u,15,prepare,15,200,17.51,ok,
+1795657063.147,async_book,async_book_15u,15,book,15,200,71.08,success,Booking BK-013061 is confirmed.
+1795657063.158,async_book,async_book_15u,15,api_search,4,200,22.71,ok,
+1795657063.175,async_book,async_book_15u,15,prepare,4,200,17.06,ok,
+1795657063.236,async_book,async_book_15u,15,book,4,200,60.53,success,Booking BK-013062 is confirmed.
+1795657063.237,async_book,async_book_15u,15,api_search,13,200,26.76,ok,
+1795657063.256,async_book,async_book_15u,15,prepare,13,200,18.85,ok,
+1795657063.288,async_book,async_book_15u,15,api_search,2,200,32.05,ok,
+1795657063.316,async_book,async_book_15u,15,prepare,2,200,27.91,ok,
+1795657063.365,async_book,async_book_15u,15,book,13,200,109.27,success,Booking BK-013063 is confirmed.
+1795657063.376,async_book,async_book_15u,15,api_search,12,200,41.63,ok,
+1795657063.407,async_book,async_book_15u,15,prepare,12,200,31.15,ok,
+1795657063.42,async_book,async_book_15u,15,book,2,200,102.53,success,Booking BK-013064 is confirmed.
+1795657063.422,async_book,async_book_15u,15,api_search,8,200,28.64,ok,
+1795657063.451,async_book,async_book_15u,15,prepare,8,200,28.86,ok,
+1795657063.482,async_book,async_book_15u,15,api_search,11,200,40.21,ok,
+1795657063.505,async_book,async_book_15u,15,book,12,200,97.59,success,Booking BK-013065 is confirmed.
+1795657063.532,async_book,async_book_15u,15,api_search,6,200,51.81,ok,
+1795657063.532,async_book,async_book_15u,15,api_search,7,200,52.0,ok,
+1795657063.538,async_book,async_book_15u,15,prepare,11,200,56.44,ok,
+1795657063.555,async_book,async_book_15u,15,book,8,200,104.25,success,Booking BK-013066 is confirmed.
+1795657063.577,async_book,async_book_15u,15,prepare,7,200,44.26,ok,
+1795657063.578,async_book,async_book_15u,15,prepare,6,200,45.93,ok,
+1795657063.655,async_book,async_book_15u,15,book,11,200,117.06,success,Booking BK-013067 is confirmed.
+1795657063.689,async_book,async_book_15u,15,book,6,200,110.9,success,Booking BK-013069 is confirmed.
+1795657063.689,async_book,async_book_15u,15,book,7,200,112.43,success,Booking BK-013068 is confirmed.
+1795657063.708,async_book,async_book_15u,15,api_search,1,200,27.05,ok,
+1795657063.712,async_book,async_book_15u,15,api_search,10,200,31.78,ok,
+1795657063.733,async_book,async_book_15u,15,prepare,1,200,24.35,ok,
+1795657063.734,async_book,async_book_15u,15,api_search,5,200,36.92,ok,
+1795657063.747,async_book,async_book_15u,15,prepare,10,200,34.56,ok,
+1795657063.772,async_book,async_book_15u,15,prepare,5,200,38.04,ok,
+1795657063.862,async_book,async_book_15u,15,book,10,200,115.33,success,Booking BK-013071 is confirmed.
+1795657063.863,async_book,async_book_15u,15,book,1,200,130.08,success,Booking BK-013070 is confirmed.
+1795657063.928,async_book,async_book_15u,15,book,5,200,156.08,success,Booking BK-013072 is confirmed.
+1795657063.932,async_book,async_book_15u,15,api_search,3,200,21.66,ok,
+1795657063.95,async_book,async_book_15u,15,prepare,3,200,17.36,ok,
+1795657064.004,async_book,async_book_15u,15,api_search,14,200,21.1,ok,
+1795657064.029,async_book,async_book_15u,15,book,3,200,79.66,success,Booking BK-013073 is confirmed.
+1795657064.035,async_book,async_book_15u,15,api_search,9,200,34.52,ok,
+1795657064.036,async_book,async_book_15u,15,prepare,14,200,31.04,ok,
+1795657064.064,async_book,async_book_15u,15,prepare,9,200,29.3,ok,
+1795657064.098,async_book,async_book_15u,15,api_search,15,200,33.15,ok,
+1795657064.132,async_book,async_book_15u,15,prepare,15,200,33.89,ok,
+1795657064.148,async_book,async_book_15u,15,book,14,200,112.18,success,Booking BK-013074 is confirmed.
+1795657064.174,async_book,async_book_15u,15,book,9,200,109.98,success,Booking BK-013075 is confirmed.
+1795657064.203,async_book,async_book_15u,15,book,15,200,71.12,success,Booking BK-013076 is confirmed.
+1795657064.408,async_book,async_book_15u,15,api_search,8,200,28.47,ok,
+1795657064.467,async_book,async_book_15u,15,api_search,13,200,63.52,ok,
+1795657064.475,async_book,async_book_15u,15,api_search,4,200,66.43,ok,
+1795657064.476,async_book,async_book_15u,15,prepare,8,200,68.17,ok,
+1795657064.502,async_book,async_book_15u,15,prepare,13,200,34.83,ok,
+1795657064.514,async_book,async_book_15u,15,prepare,4,200,39.52,ok,
+1795657064.602,async_book,async_book_15u,15,api_search,2,200,41.53,ok,
+1795657064.604,async_book,async_book_15u,15,book,8,200,127.81,success,Booking BK-013077 is confirmed.
+1795657064.635,async_book,async_book_15u,15,book,4,200,120.12,success,Booking BK-013079 is confirmed.
+1795657064.637,async_book,async_book_15u,15,book,13,200,134.39,success,Booking BK-013078 is confirmed.
+1795657064.649,async_book,async_book_15u,15,prepare,2,200,46.94,ok,
+1795657064.667,async_book,async_book_15u,15,api_search,12,200,49.53,ok,
+1795657064.698,async_book,async_book_15u,15,prepare,12,200,31.6,ok,
+1795657064.736,async_book,async_book_15u,15,book,2,200,86.48,success,Booking BK-013080 is confirmed.
+1795657064.776,async_book,async_book_15u,15,book,12,200,77.43,success,Booking BK-013081 is confirmed.
+1795657064.845,async_book,async_book_15u,15,api_search,7,200,33.39,ok,
+1795657064.846,async_book,async_book_15u,15,api_search,11,200,32.74,ok,
+1795657064.868,async_book,async_book_15u,15,prepare,7,200,23.18,ok,
+1795657064.876,async_book,async_book_15u,15,prepare,11,200,30.39,ok,
+1795657064.909,async_book,async_book_15u,15,api_search,5,200,40.73,ok,
+1795657064.91,async_book,async_book_15u,15,api_search,6,200,33.51,ok,
+1795657064.981,async_book,async_book_15u,15,prepare,5,200,71.99,ok,
+1795657064.993,async_book,async_book_15u,15,prepare,6,200,82.34,ok,
+1795657065.038,async_book,async_book_15u,15,book,7,200,170.05,success,Booking BK-013082 is confirmed.
+1795657065.055,async_book,async_book_15u,15,book,11,200,178.79,success,Booking BK-013083 is confirmed.
+1795657065.088,async_book,async_book_15u,15,book,5,200,106.68,success,Booking BK-013084 is confirmed.
+1795657065.097,async_book,async_book_15u,15,book,6,200,104.07,success,Booking BK-013085 is confirmed.
+1795657065.132,async_book,async_book_15u,15,api_search,15,200,21.63,ok,
+1795657065.149,async_book,async_book_15u,15,prepare,15,200,16.35,ok,
+1795657065.229,async_book,async_book_15u,15,api_search,14,200,37.91,ok,
+1795657065.23,async_book,async_book_15u,15,api_search,10,200,37.94,ok,
+1795657065.231,async_book,async_book_15u,15,book,15,200,82.69,success,Booking BK-013086 is confirmed.
+1795657065.233,async_book,async_book_15u,15,api_search,1,200,33.55,ok,
+1795657065.257,async_book,async_book_15u,15,api_search,9,200,32.3,ok,
+1795657065.27,async_book,async_book_15u,15,prepare,10,200,40.04,ok,
+1795657065.273,async_book,async_book_15u,15,prepare,14,200,43.65,ok,
+1795657065.284,async_book,async_book_15u,15,prepare,1,200,51.68,ok,
+1795657065.304,async_book,async_book_15u,15,prepare,9,200,47.63,ok,
+1795657065.308,async_book,async_book_15u,15,api_search,3,200,50.1,ok,
+1795657065.395,async_book,async_book_15u,15,prepare,3,200,87.7,ok,
+1795657065.437,async_book,async_book_15u,15,book,14,200,164.09,success,Booking BK-013087 is confirmed.
+1795657065.462,async_book,async_book_15u,15,book,10,200,191.34,success,Booking BK-013089 is confirmed.
+1795657065.462,async_book,async_book_15u,15,book,1,200,177.9,success,Booking BK-013088 is confirmed.
+1795657065.508,async_book,async_book_15u,15,book,3,200,112.0,success,Booking BK-013090 is confirmed.
+1795657065.515,async_book,async_book_15u,15,api_search,4,200,20.11,ok,
+1795657065.531,async_book,async_book_15u,15,prepare,4,200,15.95,ok,
+1795657065.623,async_book,async_book_15u,15,book,4,200,92.62,success,Booking BK-013091 is confirmed.
+1795657065.623,async_book,async_book_15u,15,api_search,8,200,31.0,ok,
+1795657065.649,async_book,async_book_15u,15,book,9,200,344.46,busy,The rooms are busy. Please try the same booking again.
+1795657065.65,async_book,async_book_15u,15,prepare,8,200,26.21,ok,
+1795657065.714,async_book,async_book_15u,15,book,8,200,63.89,success,Booking BK-013092 is confirmed.
+1795657065.897,async_book,async_book_15u,15,api_search,7,200,32.56,ok,
+1795657065.914,async_book,async_book_15u,15,prepare,7,200,17.05,ok,
+1795657065.938,async_book,async_book_15u,15,api_search,12,200,23.32,ok,
+1795657065.974,async_book,async_book_15u,15,prepare,12,200,35.59,ok,
+1795657066.015,async_book,async_book_15u,15,book,7,200,100.65,success,Booking BK-013093 is confirmed.
+1795657066.05,async_book,async_book_15u,15,book,12,200,75.49,success,Booking BK-013094 is confirmed.
+1795657066.128,async_book,async_book_15u,15,api_search,5,200,22.87,ok,
+1795657066.146,async_book,async_book_15u,15,prepare,5,200,17.46,ok,
+1795657066.215,async_book,async_book_15u,15,api_search,13,200,27.11,ok,
+1795657066.223,async_book,async_book_15u,15,book,5,200,76.89,success,Booking BK-013095 is confirmed.
+1795657066.223,async_book,async_book_15u,15,api_search,2,200,35.99,ok,
+1795657066.242,async_book,async_book_15u,15,prepare,13,200,27.15,ok,
+1795657066.252,async_book,async_book_15u,15,prepare,2,200,28.79,ok,
+1795657066.301,async_book,async_book_15u,15,api_search,14,200,40.46,ok,
+1795657066.312,async_book,async_book_15u,15,api_search,6,200,58.26,ok,
+1795657066.338,async_book,async_book_15u,15,api_search,1,200,44.74,ok,
+1795657066.349,async_book,async_book_15u,15,prepare,14,200,47.69,ok,
+1795657066.392,async_book,async_book_15u,15,prepare,6,200,79.52,ok,
+1795657066.394,async_book,async_book_15u,15,prepare,1,200,55.93,ok,
+1795657066.396,async_book,async_book_15u,15,api_search,11,200,53.82,ok,
+1795657066.427,async_book,async_book_15u,15,book,13,200,184.48,success,Booking BK-013096 is confirmed.
+1795657066.501,async_book,async_book_15u,15,book,2,200,248.29,success,Booking BK-013097 is confirmed.
+1795657066.509,async_book,async_book_15u,15,api_search,15,200,81.26,ok,
+1795657066.51,async_book,async_book_15u,15,prepare,11,200,114.23,ok,
+1795657066.555,async_book,async_book_15u,15,api_search,10,200,47.16,ok,
+1795657066.585,async_book,async_book_15u,15,prepare,15,200,76.24,ok,
+1795657066.586,async_book,async_book_15u,15,book,14,200,237.2,success,Booking BK-013098 is confirmed.
+1795657066.624,async_book,async_book_15u,15,prepare,10,200,68.99,ok,
+1795657066.692,async_book,async_book_15u,15,api_search,9,200,52.29,ok,
+1795657066.721,async_book,async_book_15u,15,book,11,200,211.01,success,Booking BK-013099 is confirmed.
+1795657066.743,async_book,async_book_15u,15,prepare,9,200,51.23,ok,
+1795657066.744,async_book,async_book_15u,15,book,6,200,351.98,success,Booking BK-013100 is confirmed.
+1795657066.768,async_book,async_book_15u,15,book,15,200,183.58,success,Booking BK-013101 is confirmed.
+1795657066.793,async_book,async_book_15u,15,book,10,200,169.19,success,Booking BK-013102 is confirmed.
+1795657066.85,async_book,async_book_15u,15,book,1,200,455.99,success,Booking BK-013103 is confirmed.
+1795657066.85,async_book,async_book_15u,15,book,9,200,106.86,success,Booking BK-013104 is confirmed.
+1795657066.984,async_book,async_book_15u,15,api_search,8,200,18.62,ok,
+1795657067.002,async_book,async_book_15u,15,prepare,8,200,17.43,ok,
+1795657067.024,async_book,async_book_15u,15,api_search,3,200,21.64,ok,
+1795657067.056,async_book,async_book_15u,15,prepare,3,200,32.14,ok,
+1795657067.101,async_book,async_book_15u,15,book,8,200,99.63,success,Booking BK-013105 is confirmed.
+1795657067.115,async_book,async_book_15u,15,api_search,4,200,20.07,ok,
+1795657067.141,async_book,async_book_15u,15,book,3,200,84.59,success,Booking BK-013106 is confirmed.
+1795657067.141,async_book,async_book_15u,15,prepare,4,200,25.53,ok,
+1795657067.198,async_book,async_book_15u,15,book,4,200,57.42,success,Booking BK-013107 is confirmed.
+1795657067.216,async_book,async_book_15u,15,api_search,7,200,17.19,ok,
+1795657067.232,async_book,async_book_15u,15,prepare,7,200,16.65,ok,
+1795657067.302,async_book,async_book_15u,15,book,7,200,69.26,success,Booking BK-013108 is confirmed.
+1795657067.643,async_book,async_book_15u,15,api_search,12,200,21.8,ok,
+1795657067.665,async_book,async_book_15u,15,prepare,12,200,21.44,ok,
+1795657067.672,async_book,async_book_15u,15,api_search,5,200,25.12,ok,
+1795657067.697,async_book,async_book_15u,15,prepare,5,200,25.32,ok,
+1795657067.758,async_book,async_book_15u,15,book,12,200,93.55,success,Booking BK-013109 is confirmed.
+1795657067.777,async_book,async_book_15u,15,book,5,200,79.99,success,Booking BK-013110 is confirmed.
+1795657067.952,async_book,async_book_15u,15,api_search,1,200,21.59,ok,
+1795657067.978,async_book,async_book_15u,15,api_search,9,200,25.0,ok,
+1795657067.979,async_book,async_book_15u,15,prepare,1,200,26.84,ok,
+1795657068.015,async_book,async_book_15u,15,prepare,9,200,36.88,ok,
+1795657068.045,async_book,async_book_15u,15,api_search,13,200,48.48,ok,
+1795657068.056,async_book,async_book_15u,15,api_search,6,200,58.54,ok,
+1795657068.063,async_book,async_book_15u,15,api_search,2,200,49.06,ok,
+1795657068.122,async_book,async_book_15u,15,api_search,11,200,77.53,ok,
+1795657068.123,async_book,async_book_15u,15,prepare,13,200,77.64,ok,
+1795657068.126,async_book,async_book_15u,15,prepare,6,200,70.31,ok,
+1795657068.13,async_book,async_book_15u,15,prepare,2,200,67.3,ok,
+1795657068.158,async_book,async_book_15u,15,api_search,8,200,53.34,ok,
+1795657068.166,async_book,async_book_15u,15,book,1,200,186.72,success,Booking BK-013111 is confirmed.
+1795657068.204,async_book,async_book_15u,15,prepare,11,200,81.89,ok,
+1795657068.225,async_book,async_book_15u,15,prepare,8,200,67.8,ok,
+1795657068.267,async_book,async_book_15u,15,book,9,200,252.39,success,Booking BK-013112 is confirmed.
+1795657068.273,async_book,async_book_15u,15,api_search,14,200,85.46,ok,
+1795657068.278,async_book,async_book_15u,15,api_search,10,200,98.63,ok,
+1795657068.37,async_book,async_book_15u,15,prepare,10,200,92.02,ok,
+1795657068.381,async_book,async_book_15u,15,prepare,14,200,107.79,ok,
+1795657068.385,async_book,async_book_15u,15,api_search,3,200,106.26,ok,
+1795657068.392,async_book,async_book_15u,15,api_search,15,200,98.26,ok,
+1795657068.395,async_book,async_book_15u,15,book,13,200,271.77,success,Booking BK-013114 is confirmed.
+1795657068.415,async_book,async_book_15u,15,book,6,200,288.98,success,Booking BK-013113 is confirmed.
+1795657068.481,async_book,async_book_15u,15,api_search,7,200,90.83,ok,
+1795657068.507,async_book,async_book_15u,15,book,11,200,303.47,success,Booking BK-013115 is confirmed.
+1795657068.518,async_book,async_book_15u,15,prepare,3,200,132.48,ok,
+1795657068.541,async_book,async_book_15u,15,prepare,15,200,148.92,ok,
+1795657068.566,async_book,async_book_15u,15,api_search,4,200,73.24,ok,
+1795657068.58,async_book,async_book_15u,15,prepare,7,200,99.03,ok,
+1795657068.655,async_book,async_book_15u,15,prepare,4,200,89.01,ok,
+1795657068.667,async_book,async_book_15u,15,api_search,12,200,69.98,ok,
+1795657068.675,async_book,async_book_15u,15,book,2,200,544.64,success,Booking BK-013116 is confirmed.
+1795657068.708,async_book,async_book_15u,15,book,10,200,337.95,success,Booking BK-013117 is confirmed.
+1795657068.775,async_book,async_book_15u,15,prepare,12,200,108.3,ok,
+1795657068.808,async_book,async_book_15u,15,book,3,200,290.48,success,Booking BK-013118 is confirmed.
+1795657068.821,async_book,async_book_15u,15,book,15,200,280.44,success,Booking BK-013119 is confirmed.
+1795657068.859,async_book,async_book_15u,15,book,7,200,278.78,success,Booking BK-013120 is confirmed.
+1795657068.871,async_book,async_book_15u,15,book,8,200,645.15,success,Booking BK-013121 is confirmed.
+1795657068.889,async_book,async_book_15u,15,book,14,200,507.78,success,Booking BK-013122 is confirmed.
+1795657068.89,async_book,async_book_15u,15,book,4,200,234.75,success,Booking BK-013123 is confirmed.
+1795657068.907,async_book,async_book_15u,15,book,12,200,131.4,success,Booking BK-013124 is confirmed.
+1795657068.993,async_book,async_book_15u,15,api_search,5,200,22.16,ok,
+1795657069.012,async_book,async_book_15u,15,prepare,5,200,19.54,ok,
+1795657069.072,async_book,async_book_15u,15,book,5,200,59.12,success,Booking BK-013125 is confirmed.
+1795657069.213,async_book,async_book_15u,15,api_search,9,200,19.19,ok,
+1795657069.229,async_book,async_book_15u,15,prepare,9,200,16.1,ok,
+1795657069.289,async_book,async_book_15u,15,book,9,200,59.35,success,Booking BK-013126 is confirmed.
+1795657069.379,async_book,async_book_15u,15,api_search,11,200,23.63,ok,
+1795657069.398,async_book,async_book_15u,15,prepare,11,200,18.51,ok,
+1795657069.467,async_book,async_book_15u,15,book,11,200,69.12,success,Booking BK-013127 is confirmed.
+1795657069.604,async_book,async_book_15u,15,api_search,1,200,22.85,ok,
+1795657069.63,async_book,async_book_15u,15,api_search,6,200,25.32,ok,
+1795657069.632,async_book,async_book_15u,15,prepare,1,200,27.53,ok,
+1795657069.669,async_book,async_book_15u,15,prepare,6,200,38.15,ok,
+1795657069.744,async_book,async_book_15u,15,book,1,200,111.91,success,Booking BK-013128 is confirmed.
+1795657069.752,async_book,async_book_15u,15,api_search,10,200,41.31,ok,
+1795657069.781,async_book,async_book_15u,15,api_search,2,200,38.88,ok,
+1795657069.798,async_book,async_book_15u,15,prepare,10,200,45.52,ok,
+1795657069.819,async_book,async_book_15u,15,book,6,200,149.87,success,Booking BK-013129 is confirmed.
+1795657069.838,async_book,async_book_15u,15,api_search,12,200,49.95,ok,
+1795657069.84,async_book,async_book_15u,15,prepare,2,200,59.06,ok,
+1795657069.873,async_book,async_book_15u,15,api_search,15,200,34.0,ok,
+1795657069.889,async_book,async_book_15u,15,prepare,12,200,50.78,ok,
+1795657069.921,async_book,async_book_15u,15,prepare,15,200,48.08,ok,
+1795657069.967,async_book,async_book_15u,15,api_search,13,200,81.39,ok,
+1795657070.01,async_book,async_book_15u,15,api_search,3,200,77.6,ok,
+1795657070.044,async_book,async_book_15u,15,book,10,200,246.3,success,Booking BK-013130 is confirmed.
+1795657070.051,async_book,async_book_15u,15,api_search,14,200,61.64,ok,
+1795657070.066,async_book,async_book_15u,15,book,2,200,225.67,success,Booking BK-013131 is confirmed.
+1795657070.066,async_book,async_book_15u,15,prepare,13,200,99.44,ok,
+1795657070.083,async_book,async_book_15u,15,prepare,3,200,73.69,ok,
+1795657070.101,async_book,async_book_15u,15,prepare,14,200,49.51,ok,
+1795657070.106,async_book,async_book_15u,15,book,12,200,217.05,success,Booking BK-013132 is confirmed.
+1795657070.13,async_book,async_book_15u,15,book,15,200,209.25,success,Booking BK-013133 is confirmed.
+1795657070.211,async_book,async_book_15u,15,book,13,200,144.19,success,Booking BK-013134 is confirmed.
+1795657070.217,async_book,async_book_15u,15,book,3,200,133.1,success,Booking BK-013135 is confirmed.
+1795657070.221,async_book,async_book_15u,15,book,14,200,120.7,success,Booking BK-013136 is confirmed.
+1795657070.231,async_book,async_book_15u,15,api_search,7,200,22.04,ok,
+1795657070.249,async_book,async_book_15u,15,api_search,4,200,17.33,ok,
+1795657070.254,async_book,async_book_15u,15,prepare,7,200,23.13,ok,
+1795657070.272,async_book,async_book_15u,15,prepare,4,200,23.41,ok,
+1795657070.328,async_book,async_book_15u,15,api_search,8,200,43.95,ok,
+1795657070.357,async_book,async_book_15u,15,book,7,200,103.38,success,Booking BK-013137 is confirmed.
+1795657070.362,async_book,async_book_15u,15,prepare,8,200,34.11,ok,
+1795657070.387,async_book,async_book_15u,15,book,4,200,114.88,success,Booking BK-013138 is confirmed.
+1795657070.474,async_book,async_book_15u,15,book,8,200,111.67,success,Booking BK-013139 is confirmed.
+1795657070.571,async_book,async_book_15u,15,api_search,5,200,31.13,ok,
+1795657070.595,async_book,async_book_15u,15,prepare,5,200,24.32,ok,
+1795657070.611,async_book,async_book_15u,15,api_search,9,200,24.37,ok,
+1795657070.634,async_book,async_book_15u,15,prepare,9,200,22.83,ok,
+1795657070.67,async_book,async_book_15u,15,book,5,200,75.22,success,Booking BK-013140 is confirmed.
+1795657070.691,async_book,async_book_15u,15,api_search,11,200,30.22,ok,
+1795657070.718,async_book,async_book_15u,15,book,9,200,83.63,success,Booking BK-013141 is confirmed.
+1795657070.718,async_book,async_book_15u,15,prepare,11,200,27.05,ok,
+1795657070.79,async_book,async_book_15u,15,book,11,200,72.27,success,Booking BK-013142 is confirmed.
+1795657070.834,async_book,async_book_15u,15,api_search,1,200,19.58,ok,
+1795657070.852,async_book,async_book_15u,15,prepare,1,200,18.03,ok,
+1795657070.895,async_book,async_book_15u,15,book,1,200,42.66,success,Booking BK-013143 is confirmed.
+1795657071.1,async_book,async_book_15u,15,api_search,6,200,30.66,ok,
+1795657071.117,async_book,async_book_15u,15,prepare,6,200,17.8,ok,
+1795657071.176,async_book,async_book_15u,15,api_search,10,200,25.04,ok,
+1795657071.199,async_book,async_book_15u,15,book,6,200,81.16,success,Booking BK-013144 is confirmed.
+1795657071.201,async_book,async_book_15u,15,api_search,7,200,28.52,ok,
+1795657071.209,async_book,async_book_15u,15,prepare,10,200,33.12,ok,
+1795657071.229,async_book,async_book_15u,15,api_search,13,200,27.22,ok,
+1795657071.229,async_book,async_book_15u,15,prepare,7,200,28.92,ok,
+1795657071.272,async_book,async_book_15u,15,api_search,2,200,43.79,ok,
+1795657071.278,async_book,async_book_15u,15,prepare,13,200,48.97,ok,
+1795657071.317,async_book,async_book_15u,15,prepare,2,200,45.55,ok,
+1795657071.37,async_book,async_book_15u,15,book,10,200,160.68,success,Booking BK-013145 is confirmed.
+1795657071.396,async_book,async_book_15u,15,book,7,200,166.0,success,Booking BK-013146 is confirmed.
+1795657071.408,async_book,async_book_15u,15,api_search,12,200,44.58,ok,
+1795657071.442,async_book,async_book_15u,15,book,13,200,163.72,success,Booking BK-013147 is confirmed.
+1795657071.445,async_book,async_book_15u,15,api_search,14,200,43.12,ok,
+1795657071.455,async_book,async_book_15u,15,api_search,4,200,58.84,ok,
+1795657071.457,async_book,async_book_15u,15,prepare,12,200,48.61,ok,
+1795657071.471,async_book,async_book_15u,15,book,2,200,153.5,success,Booking BK-013148 is confirmed.
+1795657071.495,async_book,async_book_15u,15,prepare,14,200,50.2,ok,
+1795657071.497,async_book,async_book_15u,15,prepare,4,200,42.41,ok,
+1795657071.574,async_book,async_book_15u,15,book,12,200,116.97,success,Booking BK-013149 is confirmed.
+1795657071.596,async_book,async_book_15u,15,api_search,5,200,32.14,ok,
+1795657071.596,async_book,async_book_15u,15,book,4,200,99.32,success,Booking BK-013150 is confirmed.
+1795657071.609,async_book,async_book_15u,15,book,14,200,113.26,success,Booking BK-013151 is confirmed.
+1795657071.618,async_book,async_book_15u,15,prepare,5,200,22.44,ok,
+1795657071.644,async_book,async_book_15u,15,api_search,3,200,25.79,ok,
+1795657071.685,async_book,async_book_15u,15,prepare,3,200,40.87,ok,
+1795657071.693,async_book,async_book_15u,15,api_search,8,200,37.99,ok,
+1795657071.696,async_book,async_book_15u,15,api_search,15,200,41.43,ok,
+1795657071.737,async_book,async_book_15u,15,prepare,8,200,44.37,ok,
+1795657071.75,async_book,async_book_15u,15,book,5,200,131.5,success,Booking BK-013152 is confirmed.
+1795657071.757,async_book,async_book_15u,15,prepare,15,200,61.01,ok,
+1795657071.825,async_book,async_book_15u,15,book,3,200,139.66,success,Booking BK-013153 is confirmed.
+1795657071.851,async_book,async_book_15u,15,book,8,200,113.14,success,Booking BK-013154 is confirmed.
+1795657071.851,async_book,async_book_15u,15,api_search,9,200,29.96,ok,
+1795657071.868,async_book,async_book_15u,15,book,15,200,111.78,success,Booking BK-013155 is confirmed.
+1795657071.874,async_book,async_book_15u,15,prepare,9,200,23.49,ok,
+1795657071.932,async_book,async_book_15u,15,book,9,200,57.25,success,Booking BK-013156 is confirmed.
+1795657071.99,async_book,async_book_15u,15,api_search,11,200,16.38,ok,
+1795657072.007,async_book,async_book_15u,15,prepare,11,200,16.67,ok,
+1795657072.075,async_book,async_book_15u,15,book,11,200,67.84,success,Booking BK-013157 is confirmed.
+1795657072.31,async_book,async_book_15u,15,api_search,10,200,30.34,ok,
+1795657072.331,async_book,async_book_15u,15,prepare,10,200,21.74,ok,
+1795657072.379,async_book,async_book_15u,15,api_search,2,200,25.2,ok,
+1795657072.405,async_book,async_book_15u,15,prepare,2,200,25.95,ok,
+1795657072.421,async_book,async_book_15u,15,book,10,200,89.64,success,Booking BK-013158 is confirmed.
+1795657072.479,async_book,async_book_15u,15,book,2,200,74.01,success,Booking BK-013159 is confirmed.
+1795657072.487,async_book,async_book_15u,15,api_search,1,200,26.95,ok,
+1795657072.506,async_book,async_book_15u,15,prepare,1,200,19.33,ok,
+1795657072.533,async_book,async_book_15u,15,api_search,13,200,29.61,ok,
+1795657072.541,async_book,async_book_15u,15,api_search,6,200,36.14,ok,
+1795657072.588,async_book,async_book_15u,15,api_search,4,200,58.56,ok,
+1795657072.589,async_book,async_book_15u,15,prepare,13,200,55.86,ok,
+1795657072.591,async_book,async_book_15u,15,prepare,6,200,50.77,ok,
+1795657072.623,async_book,async_book_15u,15,prepare,4,200,34.5,ok,
+1795657072.663,async_book,async_book_15u,15,book,1,200,156.98,success,Booking BK-013160 is confirmed.
+1795657072.685,async_book,async_book_15u,15,api_search,5,200,50.83,ok,
+1795657072.733,async_book,async_book_15u,15,api_search,7,200,49.11,ok,
+1795657072.736,async_book,async_book_15u,15,api_search,8,200,52.73,ok,
+1795657072.755,async_book,async_book_15u,15,prepare,5,200,70.45,ok,
+1795657072.76,async_book,async_book_15u,15,book,6,200,168.16,success,Booking BK-013162 is confirmed.
+1795657072.76,async_book,async_book_15u,15,api_search,14,200,75.02,ok,
+1795657072.78,async_book,async_book_15u,15,book,13,200,190.39,success,Booking BK-013161 is confirmed.
+1795657072.795,async_book,async_book_15u,15,prepare,8,200,59.42,ok,
+1795657072.799,async_book,async_book_15u,15,prepare,7,200,65.86,ok,
+1795657072.82,async_book,async_book_15u,15,prepare,14,200,59.87,ok,
+1795657072.919,async_book,async_book_15u,15,book,4,200,295.97,success,Booking BK-013163 is confirmed.
+1795657072.965,async_book,async_book_15u,15,book,7,200,165.5,success,Booking BK-013164 is confirmed.
+1795657072.981,async_book,async_book_15u,15,book,14,200,160.6,success,Booking BK-013165 is confirmed.
+1795657073.015,async_book,async_book_15u,15,book,5,200,259.88,success,Booking BK-013166 is confirmed.
+1795657073.031,async_book,async_book_15u,15,book,8,200,235.4,success,Booking BK-013167 is confirmed.
+1795657073.158,async_book,async_book_15u,15,api_search,12,200,40.81,ok,
+1795657073.166,async_book,async_book_15u,15,api_search,3,200,42.26,ok,
+1795657073.177,async_book,async_book_15u,15,api_search,11,200,27.55,ok,
+1795657073.189,async_book,async_book_15u,15,prepare,12,200,30.47,ok,
+1795657073.206,async_book,async_book_15u,15,prepare,3,200,40.15,ok,
+1795657073.214,async_book,async_book_15u,15,prepare,11,200,36.93,ok,
+1795657073.296,async_book,async_book_15u,15,book,12,200,107.72,success,Booking BK-013168 is confirmed.
+1795657073.297,async_book,async_book_15u,15,api_search,15,200,45.93,ok,
+1795657073.313,async_book,async_book_15u,15,book,3,200,106.76,success,Booking BK-013169 is confirmed.
+1795657073.331,async_book,async_book_15u,15,book,11,200,116.78,success,Booking BK-013170 is confirmed.
+1795657073.332,async_book,async_book_15u,15,prepare,15,200,34.16,ok,
+1795657073.365,async_book,async_book_15u,15,api_search,9,200,24.52,ok,
+1795657073.385,async_book,async_book_15u,15,book,15,200,53.21,success,Booking BK-013171 is confirmed.
+1795657073.391,async_book,async_book_15u,15,prepare,9,200,25.2,ok,
+1795657073.445,async_book,async_book_15u,15,book,9,200,54.62,success,Booking BK-013172 is confirmed.
+1795657073.807,async_book,async_book_15u,15,api_search,2,200,25.15,ok,
+1795657073.829,async_book,async_book_15u,15,api_search,1,200,21.94,ok,
+1795657073.83,async_book,async_book_15u,15,prepare,2,200,23.47,ok,
+1795657073.858,async_book,async_book_15u,15,prepare,1,200,29.08,ok,
+1795657073.931,async_book,async_book_15u,15,api_search,8,200,25.41,ok,
+1795657073.938,async_book,async_book_15u,15,book,2,200,108.11,success,Booking BK-013173 is confirmed.
+1795657073.963,async_book,async_book_15u,15,book,1,200,104.81,success,Booking BK-013174 is confirmed.
+1795657073.964,async_book,async_book_15u,15,prepare,8,200,32.26,ok,
+1795657073.995,async_book,async_book_15u,15,api_search,13,200,39.9,ok,
+1795657073.996,async_book,async_book_15u,15,api_search,5,200,40.97,ok,
+1795657074.015,async_book,async_book_15u,15,api_search,4,200,44.22,ok,
+1795657074.031,async_book,async_book_15u,15,api_search,10,200,43.82,ok,
+1795657074.058,async_book,async_book_15u,15,prepare,5,200,61.99,ok,
+1795657074.067,async_book,async_book_15u,15,prepare,13,200,72.67,ok,
+1795657074.077,async_book,async_book_15u,15,prepare,4,200,62.84,ok,
+1795657074.09,async_book,async_book_15u,15,prepare,10,200,58.99,ok,
+1795657074.115,async_book,async_book_15u,15,api_search,6,200,61.91,ok,
+1795657074.163,async_book,async_book_15u,15,book,8,200,199.19,success,Booking BK-013175 is confirmed.
+1795657074.195,async_book,async_book_15u,15,prepare,6,200,79.75,ok,
+1795657074.266,async_book,async_book_15u,15,book,5,200,206.97,success,Booking BK-013176 is confirmed.
+1795657074.268,async_book,async_book_15u,15,book,13,200,200.27,success,Booking BK-013177 is confirmed.
+1795657074.279,async_book,async_book_15u,15,book,4,200,201.72,success,Booking BK-013178 is confirmed.
+1795657074.296,async_book,async_book_15u,15,api_search,14,200,47.23,ok,
+1795657074.332,async_book,async_book_15u,15,prepare,14,200,35.83,ok,
+1795657074.346,async_book,async_book_15u,15,book,6,200,150.91,success,Booking BK-013179 is confirmed.
+1795657074.351,async_book,async_book_15u,15,api_search,3,200,40.56,ok,
+1795657074.381,async_book,async_book_15u,15,book,10,200,290.25,success,Booking BK-013180 is confirmed.
+1795657074.388,async_book,async_book_15u,15,prepare,3,200,36.8,ok,
+1795657074.411,async_book,async_book_15u,15,book,14,200,78.45,success,Booking BK-013181 is confirmed.
+1795657074.45,async_book,async_book_15u,15,book,3,200,61.93,success,Booking BK-013182 is confirmed.
+1795657074.586,async_book,async_book_15u,15,api_search,7,200,21.79,ok,
+1795657074.594,async_book,async_book_15u,15,api_search,9,200,27.48,ok,
+1795657074.618,async_book,async_book_15u,15,api_search,15,200,31.21,ok,
+1795657074.621,async_book,async_book_15u,15,prepare,7,200,34.83,ok,
+1795657074.629,async_book,async_book_15u,15,api_search,11,200,34.63,ok,
+1795657074.635,async_book,async_book_15u,15,prepare,9,200,40.55,ok,
+1795657074.67,async_book,async_book_15u,15,prepare,15,200,51.5,ok,
+1795657074.685,async_book,async_book_15u,15,prepare,11,200,55.97,ok,
+1795657074.809,async_book,async_book_15u,15,book,9,200,173.92,success,Booking BK-013184 is confirmed.
+1795657074.81,async_book,async_book_15u,15,book,7,200,188.64,success,Booking BK-013183 is confirmed.
+1795657074.818,async_book,async_book_15u,15,api_search,12,200,55.14,ok,
+1795657074.829,async_book,async_book_15u,15,book,11,200,143.96,success,Booking BK-013185 is confirmed.
+1795657074.858,async_book,async_book_15u,15,prepare,12,200,39.8,ok,
+1795657074.86,async_book,async_book_15u,15,api_search,2,200,32.13,ok,
+1795657074.9,async_book,async_book_15u,15,prepare,2,200,39.56,ok,
+1795657074.916,async_book,async_book_15u,15,book,15,200,246.3,success,Booking BK-013186 is confirmed.
+1795657074.96,async_book,async_book_15u,15,book,12,200,102.17,success,Booking BK-013187 is confirmed.
+1795657074.979,async_book,async_book_15u,15,book,2,200,78.97,success,Booking BK-013188 is confirmed.
+1795657075.132,async_book,async_book_15u,15,api_search,4,200,26.34,ok,
+1795657075.149,async_book,async_book_15u,15,prepare,4,200,16.46,ok,
+1795657075.218,async_book,async_book_15u,15,book,4,200,68.95,success,Booking BK-013189 is confirmed.
+1795657075.277,async_book,async_book_15u,15,api_search,1,200,25.95,ok,
+1795657075.296,async_book,async_book_15u,15,prepare,1,200,18.22,ok,
+1795657075.358,async_book,async_book_15u,15,book,1,200,62.06,success,Booking BK-013190 is confirmed.
+1795657075.457,async_book,async_book_15u,15,api_search,14,200,40.17,ok,
+1795657075.458,async_book,async_book_15u,15,api_search,5,200,39.14,ok,
+1795657075.486,async_book,async_book_15u,15,api_search,6,200,34.44,ok,
+1795657075.487,async_book,async_book_15u,15,prepare,14,200,30.32,ok,
+1795657075.493,async_book,async_book_15u,15,prepare,5,200,35.2,ok,
+1795657075.523,async_book,async_book_15u,15,api_search,3,200,34.76,ok,
+1795657075.545,async_book,async_book_15u,15,prepare,6,200,59.27,ok,
+1795657075.568,async_book,async_book_15u,15,api_search,13,200,53.32,ok,
+1795657075.593,async_book,async_book_15u,15,prepare,3,200,70.06,ok,
+1795657075.615,async_book,async_book_15u,15,prepare,13,200,46.97,ok,
+1795657075.679,async_book,async_book_15u,15,book,14,200,192.18,success,Booking BK-013191 is confirmed.
+1795657075.681,async_book,async_book_15u,15,book,5,200,187.47,success,Booking BK-013192 is confirmed.
+1795657075.733,async_book,async_book_15u,15,book,6,200,187.84,success,Booking BK-013193 is confirmed.
+1795657075.745,async_book,async_book_15u,15,api_search,8,200,41.24,ok,
+1795657075.748,async_book,async_book_15u,15,book,3,200,154.62,success,Booking BK-013194 is confirmed.
+1795657075.754,async_book,async_book_15u,15,api_search,10,200,36.72,ok,
+1795657075.772,async_book,async_book_15u,15,book,13,200,157.4,success,Booking BK-013195 is confirmed.
+1795657075.78,async_book,async_book_15u,15,prepare,8,200,35.69,ok,
+1795657075.781,async_book,async_book_15u,15,prepare,10,200,27.58,ok,
+1795657075.859,async_book,async_book_15u,15,api_search,2,200,33.18,ok,
+1795657075.873,async_book,async_book_15u,15,api_search,11,200,30.65,ok,
+1795657075.875,async_book,async_book_15u,15,book,8,200,94.18,success,Booking BK-013196 is confirmed.
+1795657075.891,async_book,async_book_15u,15,prepare,2,200,31.62,ok,
+1795657075.907,async_book,async_book_15u,15,prepare,11,200,33.07,ok,
+1795657075.978,async_book,async_book_15u,15,book,10,200,195.97,success,Booking BK-013197 is confirmed.
+1795657076.002,async_book,async_book_15u,15,api_search,9,200,25.06,ok,
+1795657076.003,async_book,async_book_15u,15,book,2,200,112.03,success,Booking BK-013198 is confirmed.
+1795657076.013,async_book,async_book_15u,15,book,11,200,106.5,success,Booking BK-013199 is confirmed.
+1795657076.025,async_book,async_book_15u,15,prepare,9,200,22.88,ok,
+1795657076.079,async_book,async_book_15u,15,book,9,200,54.1,success,Booking BK-013200 is confirmed.
+1795657076.092,async_book,async_book_15u,15,api_search,15,200,18.04,ok,
+1795657076.11,async_book,async_book_15u,15,api_search,7,200,20.16,ok,
+1795657076.113,async_book,async_book_15u,15,prepare,15,200,20.88,ok,
+1795657076.137,async_book,async_book_15u,15,prepare,7,200,26.33,ok,
+1795657076.199,async_book,async_book_15u,15,book,15,200,85.74,success,Booking BK-013201 is confirmed.
+1795657076.205,async_book,async_book_15u,15,api_search,12,200,31.08,ok,
+1795657076.218,async_book,async_book_15u,15,book,7,200,81.42,success,Booking BK-013202 is confirmed.
+1795657076.231,async_book,async_book_15u,15,prepare,12,200,25.9,ok,
+1795657076.242,async_book,async_book_15u,15,api_search,4,200,24.01,ok,
+1795657076.272,async_book,async_book_15u,15,prepare,4,200,29.37,ok,
+1795657076.32,async_book,async_book_15u,15,book,12,200,88.53,success,Booking BK-013203 is confirmed.
+1795657076.338,async_book,async_book_15u,15,book,4,200,65.97,success,Booking BK-013204 is confirmed.
+1795657076.426,async_book,async_book_15u,15,api_search,1,200,35.05,ok,
+1795657076.449,async_book,async_book_15u,15,prepare,1,200,23.62,ok,
+1795657076.509,async_book,async_book_15u,15,book,1,200,59.67,success,Booking BK-013205 is confirmed.
+1795657076.729,async_book,async_book_15u,15,api_search,8,200,30.71,ok,
+1795657076.754,async_book,async_book_15u,15,api_search,13,200,32.26,ok,
+1795657076.756,async_book,async_book_15u,15,prepare,8,200,27.0,ok,
+1795657076.766,async_book,async_book_15u,15,api_search,5,200,26.69,ok,
+1795657076.791,async_book,async_book_15u,15,prepare,13,200,37.17,ok,
+1795657076.808,async_book,async_book_15u,15,prepare,5,200,42.75,ok,
+1795657076.873,async_book,async_book_15u,15,book,8,200,117.19,success,Booking BK-013206 is confirmed.
+1795657076.909,async_book,async_book_15u,15,book,5,200,100.42,success,Booking BK-013207 is confirmed.
+1795657076.938,async_book,async_book_15u,15,book,13,200,146.37,success,Booking BK-013208 is confirmed.
+1795657077.054,async_book,async_book_15u,15,api_search,14,200,32.7,ok,
+1795657077.074,async_book,async_book_15u,15,prepare,14,200,20.09,ok,
+1795657077.144,async_book,async_book_15u,15,book,14,200,68.9,success,Booking BK-013209 is confirmed.
+1795657077.147,async_book,async_book_15u,15,api_search,2,200,25.57,ok,
+1795657077.163,async_book,async_book_15u,15,prepare,2,200,15.94,ok,
+1795657077.222,async_book,async_book_15u,15,api_search,3,200,22.87,ok,
+1795657077.232,async_book,async_book_15u,15,book,2,200,68.28,success,Booking BK-013210 is confirmed.
+1795657077.243,async_book,async_book_15u,15,prepare,3,200,20.84,ok,
+1795657077.287,async_book,async_book_15u,15,api_search,9,200,32.21,ok,
+1795657077.299,async_book,async_book_15u,15,api_search,4,200,43.8,ok,
+1795657077.312,async_book,async_book_15u,15,api_search,11,200,45.29,ok,
+1795657077.321,async_book,async_book_15u,15,api_search,12,200,45.75,ok,
+1795657077.334,async_book,async_book_15u,15,api_search,6,200,50.49,ok,
+1795657077.346,async_book,async_book_15u,15,prepare,9,200,59.65,ok,
+1795657077.354,async_book,async_book_15u,15,prepare,4,200,55.52,ok,
+1795657077.366,async_book,async_book_15u,15,book,3,200,123.08,success,Booking BK-013211 is confirmed.
+1795657077.381,async_book,async_book_15u,15,prepare,11,200,68.55,ok,
+1795657077.383,async_book,async_book_15u,15,prepare,12,200,62.06,ok,
+1795657077.396,async_book,async_book_15u,15,prepare,6,200,62.48,ok,
+1795657077.526,async_book,async_book_15u,15,api_search,7,200,38.62,ok,
+1795657077.55,async_book,async_book_15u,15,book,9,200,203.49,success,Booking BK-013213 is confirmed.
+1795657077.559,async_book,async_book_15u,15,book,4,200,204.67,success,Booking BK-013212 is confirmed.
+1795657077.575,async_book,async_book_15u,15,book,12,200,192.21,success,Booking BK-013215 is confirmed.
+1795657077.588,async_book,async_book_15u,15,book,11,200,207.15,success,Booking BK-013214 is confirmed.
+1795657077.592,async_book,async_book_15u,15,prepare,7,200,66.67,ok,
+1795657077.621,async_book,async_book_15u,15,api_search,10,200,46.06,ok,
+1795657077.665,async_book,async_book_15u,15,prepare,10,200,43.45,ok,
+1795657077.684,async_book,async_book_15u,15,book,6,200,287.4,success,Booking BK-013216 is confirmed.
+1795657077.733,async_book,async_book_15u,15,api_search,1,200,27.47,ok,
+1795657077.76,async_book,async_book_15u,15,book,10,200,94.95,success,Booking BK-013217 is confirmed.
+1795657077.765,async_book,async_book_15u,15,prepare,1,200,31.83,ok,
+1795657077.782,async_book,async_book_15u,15,book,7,200,189.84,success,Booking BK-013218 is confirmed.
+1795657077.822,async_book,async_book_15u,15,api_search,15,200,26.14,ok,
+1795657077.824,async_book,async_book_15u,15,book,1,200,58.74,success,Booking BK-013219 is confirmed.
+1795657077.844,async_book,async_book_15u,15,prepare,15,200,21.6,ok,
+1795657077.908,async_book,async_book_15u,15,book,15,200,63.69,success,Booking BK-013220 is confirmed.
+1795657077.971,async_book,async_book_15u,15,api_search,8,200,32.57,ok,
+1795657077.992,async_book,async_book_15u,15,prepare,8,200,20.81,ok,
+1795657078.05,async_book,async_book_15u,15,book,8,200,58.34,success,Booking BK-013221 is confirmed.
+1795657078.151,async_book,async_book_15u,15,api_search,5,200,25.05,ok,
+1795657078.174,async_book,async_book_15u,15,prepare,5,200,22.93,ok,
+1795657078.197,async_book,async_book_15u,15,api_search,2,200,21.26,ok,
+1795657078.224,async_book,async_book_15u,15,prepare,2,200,27.4,ok,
+1795657078.266,async_book,async_book_15u,15,book,5,200,91.71,success,Booking BK-013222 is confirmed.
+1795657078.287,async_book,async_book_15u,15,api_search,13,200,20.46,ok,
+1795657078.312,async_book,async_book_15u,15,book,2,200,87.41,success,Booking BK-013223 is confirmed.
+1795657078.312,async_book,async_book_15u,15,prepare,13,200,25.26,ok,
+1795657078.373,async_book,async_book_15u,15,book,13,200,60.56,success,Booking BK-013224 is confirmed.
+1795657078.561,async_book,async_book_15u,15,api_search,4,200,32.46,ok,
+1795657078.581,async_book,async_book_15u,15,prepare,4,200,19.59,ok,
+1795657078.628,async_book,async_book_15u,15,book,4,200,47.64,success,Booking BK-013225 is confirmed.
+1795657078.729,async_book,async_book_15u,15,api_search,12,200,31.21,ok,
+1795657078.731,async_book,async_book_15u,15,api_search,14,200,29.58,ok,
+1795657078.75,async_book,async_book_15u,15,prepare,12,200,21.12,ok,
+1795657078.755,async_book,async_book_15u,15,prepare,14,200,23.48,ok,
+1795657078.841,async_book,async_book_15u,15,book,12,200,90.14,success,Booking BK-013226 is confirmed.
+1795657078.841,async_book,async_book_15u,15,book,14,200,86.48,success,Booking BK-013227 is confirmed.
+1795657078.909,async_book,async_book_15u,15,api_search,3,200,24.8,ok,
+1795657078.932,async_book,async_book_15u,15,api_search,1,200,22.77,ok,
+1795657078.934,async_book,async_book_15u,15,prepare,3,200,25.08,ok,
+1795657078.958,async_book,async_book_15u,15,api_search,11,200,25.84,ok,
+1795657078.973,async_book,async_book_15u,15,prepare,1,200,41.17,ok,
+1795657079.005,async_book,async_book_15u,15,prepare,11,200,46.63,ok,
+1795657079.023,async_book,async_book_15u,15,api_search,7,200,49.43,ok,
+1795657079.077,async_book,async_book_15u,15,prepare,7,200,53.39,ok,
+1795657079.094,async_book,async_book_15u,15,book,3,200,160.41,success,Booking BK-013228 is confirmed.
+1795657079.115,async_book,async_book_15u,15,book,1,200,141.52,success,Booking BK-013229 is confirmed.
+1795657079.14,async_book,async_book_15u,15,book,11,200,134.73,success,Booking BK-013230 is confirmed.
+1795657079.168,async_book,async_book_15u,15,api_search,6,200,35.97,ok,
+1795657079.176,async_book,async_book_15u,15,api_search,9,200,35.82,ok,
+1795657079.182,async_book,async_book_15u,15,api_search,2,200,41.82,ok,
+1795657079.221,async_book,async_book_15u,15,prepare,6,200,53.0,ok,
+1795657079.224,async_book,async_book_15u,15,prepare,2,200,42.32,ok,
+1795657079.225,async_book,async_book_15u,15,prepare,9,200,48.89,ok,
+1795657079.227,async_book,async_book_15u,15,book,7,200,149.76,success,Booking BK-013231 is confirmed.
+1795657079.307,async_book,async_book_15u,15,api_search,13,200,53.02,ok,
+1795657079.308,async_book,async_book_15u,15,api_search,8,200,75.62,ok,
+1795657079.363,async_book,async_book_15u,15,prepare,13,200,56.12,ok,
+1795657079.373,async_book,async_book_15u,15,prepare,8,200,64.98,ok,
+1795657079.383,async_book,async_book_15u,15,api_search,10,200,50.61,ok,
+1795657079.39,async_book,async_book_15u,15,book,9,200,164.43,success,Booking BK-013233 is confirmed.
+1795657079.397,async_book,async_book_15u,15,book,6,200,175.29,success,Booking BK-013232 is confirmed.
+1795657079.429,async_book,async_book_15u,15,prepare,10,200,46.84,ok,
+1795657079.494,async_book,async_book_15u,15,api_search,15,200,37.5,ok,
+1795657079.526,async_book,async_book_15u,15,book,8,200,152.58,success,Booking BK-013234 is confirmed.
+1795657079.543,async_book,async_book_15u,15,book,13,200,179.38,success,Booking BK-013235 is confirmed.
+1795657079.554,async_book,async_book_15u,15,api_search,5,200,48.69,ok,
+1795657079.555,async_book,async_book_15u,15,prepare,15,200,61.37,ok,
+1795657079.556,async_book,async_book_15u,15,book,2,200,332.04,success,Booking BK-013236 is confirmed.
+1795657079.605,async_book,async_book_15u,15,prepare,5,200,50.58,ok,
+1795657079.64,async_book,async_book_15u,15,api_search,4,200,38.9,ok,
+1795657079.68,async_book,async_book_15u,15,book,10,200,250.58,success,Booking BK-013237 is confirmed.
+1795657079.69,async_book,async_book_15u,15,prepare,4,200,49.99,ok,
+1795657079.697,async_book,async_book_15u,15,book,15,200,141.42,success,Booking BK-013238 is confirmed.
+1795657079.722,async_book,async_book_15u,15,book,5,200,117.67,success,Booking BK-013239 is confirmed.
+1795657079.764,async_book,async_book_15u,15,book,4,200,74.25,success,Booking BK-013240 is confirmed.
+1795657079.942,async_book,async_book_15u,15,api_search,14,200,26.92,ok,
+1795657079.96,async_book,async_book_15u,15,prepare,14,200,17.46,ok,
+1795657080.018,async_book,async_book_15u,15,api_search,12,200,19.84,ok,
+1795657080.036,async_book,async_book_15u,15,book,14,200,75.73,success,Booking BK-013241 is confirmed.
+1795657080.044,async_book,async_book_15u,15,prepare,12,200,26.09,ok,
+1795657080.108,async_book,async_book_15u,15,book,12,200,63.82,success,Booking BK-013242 is confirmed.
+1795657080.225,async_book,async_book_15u,15,api_search,1,200,34.77,ok,
+1795657080.244,async_book,async_book_15u,15,prepare,1,200,18.45,ok,
+1795657080.304,async_book,async_book_15u,15,book,1,200,59.99,success,Booking BK-013243 is confirmed.
+1795657080.428,async_book,async_book_15u,15,api_search,2,200,24.74,ok,
+1795657080.448,async_book,async_book_15u,15,api_search,3,200,20.99,ok,
+1795657080.449,async_book,async_book_15u,15,prepare,2,200,20.68,ok,
+1795657080.481,async_book,async_book_15u,15,prepare,3,200,32.53,ok,
+1795657080.496,async_book,async_book_15u,15,api_search,6,200,46.76,ok,
+1795657080.521,async_book,async_book_15u,15,api_search,9,200,45.19,ok,
+1795657080.575,async_book,async_book_15u,15,api_search,10,200,64.97,ok,
+1795657080.578,async_book,async_book_15u,15,prepare,6,200,81.93,ok,
+1795657080.581,async_book,async_book_15u,15,api_search,13,200,59.7,ok,
+1795657080.582,async_book,async_book_15u,15,prepare,9,200,61.38,ok,
+1795657080.622,async_book,async_book_15u,15,api_search,15,200,48.07,ok,
+1795657080.651,async_book,async_book_15u,15,prepare,13,200,69.37,ok,
+1795657080.66,async_book,async_book_15u,15,prepare,10,200,84.62,ok,
+1795657080.668,async_book,async_book_15u,15,book,2,200,218.98,success,Booking BK-013244 is confirmed.
+1795657080.719,async_book,async_book_15u,15,api_search,7,200,103.25,ok,
+1795657080.726,async_book,async_book_15u,15,prepare,15,200,104.14,ok,
+1795657080.733,async_book,async_book_15u,15,api_search,11,200,86.54,ok,
+1795657080.75,async_book,async_book_15u,15,api_search,8,200,101.99,ok,
+1795657080.774,async_book,async_book_15u,15,book,3,200,292.92,success,Booking BK-013245 is confirmed.
+1795657080.816,async_book,async_book_15u,15,prepare,7,200,96.93,ok,
+1795657080.875,async_book,async_book_15u,15,prepare,8,200,125.6,ok,
+1795657080.895,async_book,async_book_15u,15,prepare,11,200,161.99,ok,
+1795657080.91,async_book,async_book_15u,15,book,9,200,327.31,success,Booking BK-013246 is confirmed.
+1795657080.929,async_book,async_book_15u,15,api_search,5,200,123.86,ok,
+1795657080.933,async_book,async_book_15u,15,book,6,200,354.45,success,Booking BK-013247 is confirmed.
+1795657081.024,async_book,async_book_15u,15,api_search,4,200,98.82,ok,
+1795657081.027,async_book,async_book_15u,15,prepare,5,200,97.14,ok,
+1795657081.065,async_book,async_book_15u,15,book,13,200,413.72,success,Booking BK-013249 is confirmed.
+1795657081.072,async_book,async_book_15u,15,book,10,200,412.28,success,Booking BK-013248 is confirmed.
+1795657081.093,async_book,async_book_15u,15,book,15,200,367.05,success,Booking BK-013250 is confirmed.
+1795657081.105,async_book,async_book_15u,15,prepare,4,200,81.04,ok,
+1795657081.154,async_book,async_book_15u,15,book,7,200,337.56,success,Booking BK-013252 is confirmed.
+1795657081.154,async_book,async_book_15u,15,book,11,200,258.85,success,Booking BK-013251 is confirmed.
+1795657081.2,async_book,async_book_15u,15,book,5,200,172.99,success,Booking BK-013253 is confirmed.
+1795657081.217,async_book,async_book_15u,15,book,4,200,111.49,success,Booking BK-013254 is confirmed.
+1795657081.227,async_book,async_book_15u,15,book,8,200,351.46,success,Booking BK-013255 is confirmed.
+1795657081.529,async_book,async_book_15u,15,api_search,14,200,24.62,ok,
+1795657081.551,async_book,async_book_15u,15,prepare,14,200,22.84,ok,
+1795657081.621,async_book,async_book_15u,15,book,14,200,69.65,success,Booking BK-013256 is confirmed.
+1795657081.628,async_book,async_book_15u,15,api_search,12,200,20.2,ok,
+1795657081.651,async_book,async_book_15u,15,api_search,2,200,22.36,ok,
+1795657081.652,async_book,async_book_15u,15,prepare,12,200,23.48,ok,
+1795657081.681,async_book,async_book_15u,15,prepare,2,200,30.45,ok,
+1795657081.73,async_book,async_book_15u,15,book,12,200,78.72,success,Booking BK-013257 is confirmed.
+1795657081.793,async_book,async_book_15u,15,api_search,1,200,22.81,ok,
+1795657081.824,async_book,async_book_15u,15,prepare,1,200,31.05,ok,
+1795657081.829,async_book,async_book_15u,15,book,2,200,147.92,success,Booking BK-013258 is confirmed.
+1795657081.885,async_book,async_book_15u,15,api_search,3,200,22.86,ok,
+1795657081.891,async_book,async_book_15u,15,book,1,200,66.88,success,Booking BK-013259 is confirmed.
+1795657081.908,async_book,async_book_15u,15,prepare,3,200,22.76,ok,
+1795657081.917,async_book,async_book_15u,15,api_search,6,200,21.89,ok,
+1795657081.947,async_book,async_book_15u,15,prepare,6,200,30.0,ok,
+1795657081.973,async_book,async_book_15u,15,book,3,200,65.36,success,Booking BK-013260 is confirmed.
+1795657082.024,async_book,async_book_15u,15,book,6,200,76.42,success,Booking BK-013261 is confirmed.
+1795657082.16,async_book,async_book_15u,15,api_search,9,200,20.59,ok,
+1795657082.162,async_book,async_book_15u,15,api_search,8,200,23.22,ok,
+1795657082.184,async_book,async_book_15u,15,prepare,9,200,24.44,ok,
+1795657082.191,async_book,async_book_15u,15,prepare,8,200,29.74,ok,
+1795657082.239,async_book,async_book_15u,15,api_search,15,200,37.58,ok,
+1795657082.268,async_book,async_book_15u,15,api_search,11,200,30.12,ok,
+1795657082.281,async_book,async_book_15u,15,prepare,15,200,42.48,ok,
+1795657082.319,async_book,async_book_15u,15,book,9,200,133.94,success,Booking BK-013262 is confirmed.
+1795657082.319,async_book,async_book_15u,15,prepare,11,200,51.33,ok,
+1795657082.323,async_book,async_book_15u,15,book,8,200,131.42,success,Booking BK-013263 is confirmed.
+1795657082.359,async_book,async_book_15u,15,api_search,4,200,44.19,ok,
+1795657082.391,async_book,async_book_15u,15,prepare,4,200,31.68,ok,
+1795657082.419,async_book,async_book_15u,15,book,15,200,137.52,success,Booking BK-013264 is confirmed.
+1795657082.442,async_book,async_book_15u,15,book,11,200,122.63,success,Booking BK-013265 is confirmed.
+1795657082.473,async_book,async_book_15u,15,book,4,200,81.85,success,Booking BK-013266 is confirmed.
+1795657082.48,async_book,async_book_15u,15,api_search,7,200,25.43,ok,
+1795657082.496,async_book,async_book_15u,15,prepare,7,200,15.88,ok,
+1795657082.546,async_book,async_book_15u,15,api_search,10,200,20.43,ok,
+1795657082.551,async_book,async_book_15u,15,api_search,13,200,24.64,ok,
+1795657082.568,async_book,async_book_15u,15,book,7,200,72.03,success,Booking BK-013267 is confirmed.
+1795657082.568,async_book,async_book_15u,15,prepare,10,200,22.63,ok,
+1795657082.581,async_book,async_book_15u,15,prepare,13,200,30.25,ok,
+1795657082.651,async_book,async_book_15u,15,book,10,200,82.72,success,Booking BK-013268 is confirmed.
+1795657082.652,async_book,async_book_15u,15,api_search,5,200,22.98,ok,
+1795657082.683,async_book,async_book_15u,15,book,13,200,101.68,success,Booking BK-013269 is confirmed.
+1795657082.69,async_book,async_book_15u,15,prepare,5,200,38.52,ok,
+1795657082.695,async_book,async_book_15u,15,api_search,14,200,40.98,ok,
+1795657082.719,async_book,async_book_15u,15,prepare,14,200,24.02,ok,
+1795657082.761,async_book,async_book_15u,15,book,5,200,70.48,success,Booking BK-013270 is confirmed.
+1795657082.783,async_book,async_book_15u,15,book,14,200,63.83,success,Booking BK-013271 is confirmed.
+1795657082.837,async_book,async_book_15u,15,api_search,12,200,17.44,ok,
+1795657082.85,async_book,async_book_15u,15,prepare,12,200,13.56,ok,
+1795657082.901,async_book,async_book_15u,15,api_search,2,200,24.23,ok,
+1795657082.917,async_book,async_book_15u,15,book,12,200,66.39,success,Booking BK-013272 is confirmed.
+1795657082.926,async_book,async_book_15u,15,prepare,2,200,25.39,ok,
+1795657083.0,async_book,async_book_15u,15,api_search,6,200,28.5,ok,
+1795657083.002,async_book,async_book_15u,15,book,2,200,75.2,success,Booking BK-013273 is confirmed.
+1795657083.02,async_book,async_book_15u,15,prepare,6,200,19.55,ok,
+1795657083.082,async_book,async_book_15u,15,book,6,200,61.94,success,Booking BK-013274 is confirmed.
+1795657083.144,async_book,async_book_15u,15,api_search,3,200,23.35,ok,
+1795657083.167,async_book,async_book_15u,15,prepare,3,200,22.42,ok,
+1795657083.224,async_book,async_book_15u,15,book,3,200,57.62,success,Booking BK-013275 is confirmed.
+1795657083.227,async_book,async_book_15u,15,api_search,9,200,20.34,ok,
+1795657083.242,async_book,async_book_15u,15,prepare,9,200,14.96,ok,
+1795657083.3,async_book,async_book_15u,15,book,9,200,58.0,success,Booking BK-013276 is confirmed.
+1795657083.383,async_book,async_book_15u,15,api_search,4,200,27.4,ok,
+1795657083.399,async_book,async_book_15u,15,prepare,4,200,16.24,ok,
+1795657083.473,async_book,async_book_15u,15,book,4,200,73.76,success,Booking BK-013277 is confirmed.
+1795657083.477,async_book,async_book_15u,15,api_search,11,200,27.95,ok,
+1795657083.481,async_book,async_book_15u,15,api_search,1,200,32.21,ok,
+1795657083.499,async_book,async_book_15u,15,prepare,11,200,22.13,ok,
+1795657083.506,async_book,async_book_15u,15,prepare,1,200,25.33,ok,
+1795657083.573,async_book,async_book_15u,15,api_search,8,200,30.24,ok,
+1795657083.599,async_book,async_book_15u,15,book,11,200,99.95,success,Booking BK-013278 is confirmed.
+1795657083.599,async_book,async_book_15u,15,book,1,200,93.35,success,Booking BK-013279 is confirmed.
+1795657083.607,async_book,async_book_15u,15,prepare,8,200,33.35,ok,
+1795657083.667,async_book,async_book_15u,15,book,8,200,60.18,success,Booking BK-013280 is confirmed.
+1795657083.701,async_book,async_book_15u,15,api_search,5,200,23.17,ok,
+1795657083.713,async_book,async_book_15u,15,api_search,14,200,20.83,ok,
+1795657083.728,async_book,async_book_15u,15,prepare,5,200,27.17,ok,
+1795657083.738,async_book,async_book_15u,15,prepare,14,200,24.25,ok,
+1795657083.814,async_book,async_book_15u,15,book,14,200,76.67,success,Booking BK-013282 is confirmed.
+1795657083.815,async_book,async_book_15u,15,book,5,200,86.6,success,Booking BK-013281 is confirmed.
+1795657083.826,async_book,async_book_15u,15,api_search,7,200,17.81,ok,
+1795657083.84,async_book,async_book_15u,15,prepare,7,200,14.11,ok,
+1795657083.873,async_book,async_book_15u,15,api_search,15,200,23.61,ok,
+1795657083.903,async_book,async_book_15u,15,prepare,15,200,29.58,ok,
+1795657083.914,async_book,async_book_15u,15,api_search,13,200,30.23,ok,
+1795657083.916,async_book,async_book_15u,15,api_search,12,200,31.56,ok,
+1795657083.938,async_book,async_book_15u,15,book,7,200,98.09,success,Booking BK-013283 is confirmed.
+1795657083.95,async_book,async_book_15u,15,prepare,13,200,36.21,ok,
+1795657083.962,async_book,async_book_15u,15,prepare,12,200,46.39,ok,
+1795657084.021,async_book,async_book_15u,15,book,15,200,118.66,success,Booking BK-013284 is confirmed.
+1795657084.034,async_book,async_book_15u,15,book,13,200,83.65,success,Booking BK-013285 is confirmed.
+1795657084.05,async_book,async_book_15u,15,book,12,200,87.38,success,Booking BK-013286 is confirmed.
+1795657084.174,async_book,async_book_15u,15,api_search,10,200,25.34,ok,
+1795657084.19,async_book,async_book_15u,15,prepare,10,200,15.34,ok,
+1795657084.268,async_book,async_book_15u,15,api_search,6,200,62.14,ok,
+1795657084.297,async_book,async_book_15u,15,prepare,6,200,29.33,ok,
+1795657084.298,async_book,async_book_15u,15,book,10,200,108.43,success,Booking BK-013287 is confirmed.
+1795657084.377,async_book,async_book_15u,15,api_search,2,200,22.4,ok,
+1795657084.378,async_book,async_book_15u,15,book,6,200,81.09,success,Booking BK-013288 is confirmed.
+1795657084.395,async_book,async_book_15u,15,prepare,2,200,17.28,ok,
+1795657084.467,async_book,async_book_15u,15,book,2,200,72.55,success,Booking BK-013289 is confirmed.
+1795657084.471,async_book,async_book_15u,15,api_search,1,200,26.25,ok,
+1795657084.493,async_book,async_book_15u,15,prepare,1,200,21.89,ok,
+1795657084.558,async_book,async_book_15u,15,book,1,200,65.06,success,Booking BK-013290 is confirmed.

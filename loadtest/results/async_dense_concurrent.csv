@@ -1,0 +1,21 @@
+﻿ts,scenario,label,users,action,vu,status_code,latency_ms,outcome,detail
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1284.02,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1249.29,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1307.66,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1341.27,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1155.49,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,897.5,success,Booking BK-012650 is confirmed.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1339.78,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1246.07,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1003.33,success,Booking BK-012651 is confirmed.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1318.63,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1293.13,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1280.52,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1309.93,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1337.69,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1285.58,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1285.53,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1328.93,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1303.39,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1229.63,sold_out,No single room covers the entire stay.
+1795656963.875,async_dense_concurrent,async_dense_concurrent,20,book,0,200,1214.78,sold_out,No single room covers the entire stay.

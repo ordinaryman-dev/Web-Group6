@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import statistics
 from collections import Counter
 from pathlib import Path
 
@@ -98,14 +99,37 @@ STRINGS = {
         "Read-path vs write-path scalability",
     ),
     "ramp_browse_title": (
-        "S-browse 阶梯压测：40 VU 时约 154 请求/秒，P95 354ms",
-        "S-browse ramp: ~154 req/s at 40 VU, P95 354 ms",
+        "S-browse 阶梯压测：40 VU 时约 108 请求/秒，P95 483ms",
+        "S-browse ramp: ~108 req/s at 40 VU, P95 483 ms",
     ),
     "ramp_book_title": (
-        "S-book 阶梯压测：写路径在约 33 请求/秒处饱和",
-        "S-book ramp: the write path saturates at ~33 req/s",
+        "S-book 阶梯压测：写路径在约 28 请求/秒处饱和",
+        "S-book ramp: the write path saturates at ~28 req/s",
     ),
     "conflict_label": ("S-conflict\n20 并发抢房", "S-conflict\n20 concurrent"),
+    "async_title": (
+        "同步客户端与 asyncio 客户端对比：吞吐由服务端决定",
+        "Threaded vs asyncio clients: throughput is server-bound",
+    ),
+    "async_sync": ("同步客户端（线程）", "Threaded client"),
+    "async_asyncio": ("异步客户端（aiohttp）", "asyncio client (aiohttp)"),
+    "dense_title": (
+        "旺季高压分房：83% 压力下选择剩余空档最少的房间",
+        "Peak-season allocation at 83% pressure: least-slack room wins",
+    ),
+    "dense_slack_title": (
+        "三晚住宿后剩余空档（越少越优先）",
+        "Slack left after the three-night stay (less is better)",
+    ),
+    "dense_x": ("相对入住日的天数（T = 入住日）", "Days relative to check-in (T = check-in)"),
+    "dense_slack_y": ("剩余空晚数", "Unused nights"),
+    "dense_booking": ("本次三晚预订", "Three-night booking"),
+    "ab_title": (
+        "新旧分房代码对比（S-mixed 20 VU）",
+        "Old vs new allocation (S-mixed 20 VU)",
+    ),
+    "ab_old": ("旧代码 67a2ee7", "Old code 67a2ee7"),
+    "ab_new": ("新代码 3d98ba5", "New code 3d98ba5"),
 }
 
 
@@ -391,6 +415,104 @@ def chart_scaling_compare(output_dir, browse_ramp, book_ramp, book_extra):
     save(figure, output_dir, "chart_scaling_compare.png")
 
 
+def chart_async_compare(output_dir, sync_payloads, async_payload):
+    names = ["S-browse\n20 VU", "S-book\n15 VU", "S-mixed\n15 VU"]
+    keys = ("browse", "book", "mixed")
+    sync_rps = [item["summary"]["rps"] for item in sync_payloads]
+    async_rps = [async_payload[key]["rps"] for key in keys]
+    sync_p95 = [item["summary"]["latency"]["p95_ms"] for item in sync_payloads]
+    async_p95 = [async_payload[key]["latency"]["p95_ms"] for key in keys]
+    x = range(len(names))
+    width = 0.34
+    figure, (left, right) = plt.subplots(
+        1, 2, figsize=(11, 4.2), gridspec_kw={"width_ratios": [1, 1]}
+    )
+    for axis, sync_values, async_values, ylabel in (
+        (left, sync_rps, async_rps, t("requests_per_second")),
+        (right, sync_p95, async_p95, t("p95_latency")),
+    ):
+        axis.bar([i - width / 2 for i in x], sync_values, width,
+                 color=GREEN, label=t("async_sync"))
+        axis.bar([i + width / 2 for i in x], async_values, width,
+                 color=GOLD, label=t("async_asyncio"))
+        for index, value in enumerate(sync_values):
+            axis.annotate(f"{value:.1f}", (index - width / 2, value),
+                          ha="center", va="bottom", fontsize=8)
+        for index, value in enumerate(async_values):
+            axis.annotate(f"{value:.1f}", (index + width / 2, value),
+                          ha="center", va="bottom", fontsize=8)
+        axis.set_xticks(list(x))
+        axis.set_xticklabels(names, fontsize=8)
+        axis.set_ylabel(ylabel)
+    left.set_title(t("async_title"))
+    left.legend(frameon=False, loc="upper right")
+    save(figure, output_dir, "chart_async_compare.png")
+
+
+def chart_dense(output_dir):
+    rooms = ["D901", "D902", "D903", "D904", "D905", "D906"]
+    blocks = {
+        "D901": [(0, 1)],
+        "D902": [(0, 1)],
+        "D903": [(0, 1)],
+        "D904": [(0, 1)],
+        "D905": [(-6, 0), (4, 5)],
+        "D906": [(-2, -1), (7, 8)],
+    }
+    figure, (left, right) = plt.subplots(
+        1, 2, figsize=(11, 4.2), gridspec_kw={"width_ratios": [1.7, 1]}
+    )
+    for row, room in enumerate(rooms):
+        for start, end in blocks[room]:
+            left.barh(row, end - start, left=start, height=0.5,
+                      color="#ddd6c6", edgecolor="#bcb29a")
+    left.barh(4, 3, left=0, height=0.5, color=GOLD, alpha=0.9,
+              label=t("dense_booking"))
+    left.text(1.5, 4.62, t("dense_booking"), ha="center", fontsize=8, color=GOLD)
+    left.set_yticks(range(len(rooms)))
+    left.set_yticklabels(rooms)
+    left.invert_yaxis()
+    left.set_xlim(-7, 10)
+    left.set_xlabel(t("dense_x"))
+    left.set_title(t("dense_title"))
+    left.grid(axis="x", alpha=0.4)
+    left.legend(frameon=False, loc="lower right")
+
+    right.bar(["D905", "D906"], [1, 5], color=[GREEN, "#c9c2b4"], width=0.55)
+    for index, value in enumerate([1, 5]):
+        right.annotate(f"{value}", (index, value), ha="center", va="bottom", fontsize=10)
+    right.set_ylabel(t("dense_slack_y"))
+    right.set_title(t("dense_slack_title"))
+    right.set_ylim(0, 6.5)
+    save(figure, output_dir, "chart_dense_allocation.png")
+
+
+def chart_ab(output_dir, old_summaries, new_summaries):
+    old_rps = statistics.median(item["rps"] for item in old_summaries)
+    new_rps = statistics.median(item["rps"] for item in new_summaries)
+    old_p95 = statistics.median(item["latency"]["p95_ms"] for item in old_summaries)
+    new_p95 = statistics.median(item["latency"]["p95_ms"] for item in new_summaries)
+    figure, (left, right) = plt.subplots(1, 2, figsize=(10, 4.0))
+    left.bar([0, 1], [old_rps, new_rps], color=[GREEN, RED], width=0.55)
+    for index, value in enumerate([old_rps, new_rps]):
+        left.annotate(f"{value:.1f}", (index, value), ha="center", va="bottom", fontsize=10)
+    left.set_xticks([0, 1])
+    left.set_xticklabels([t("ab_old"), t("ab_new")])
+    left.set_ylabel(t("requests_per_second"))
+    left.set_title(t("ab_title"))
+    left.set_ylim(0, max(old_rps, new_rps) * 1.25)
+
+    right.bar([0, 1], [old_p95, new_p95], color=[GREEN, RED], width=0.55)
+    for index, value in enumerate([old_p95, new_p95]):
+        right.annotate(f"{value:.0f} ms", (index, value), ha="center",
+                       va="bottom", fontsize=10)
+    right.set_xticks([0, 1])
+    right.set_xticklabels([t("ab_old"), t("ab_new")])
+    right.set_ylabel(t("p95_latency"))
+    right.set_ylim(0, max(old_p95, new_p95) * 1.25)
+    save(figure, output_dir, "chart_ab_mixed.png")
+
+
 def main():
     global LANG
     parser = argparse.ArgumentParser()
@@ -404,12 +526,12 @@ def main():
     payloads = {
         "browse": load(args.results, "browse_20u.json"),
         "book": load(args.results, "book_15u.json"),
-        "mixed": load(args.results, "mixed_20u.json"),
+        "mixed": load(args.results, "mixed_15u.json"),
     }
     scenarios = [
         ("S-browse\n20 VU", payloads["browse"]),
         ("S-book\n15 VU", payloads["book"]),
-        ("S-mixed\n20 VU", payloads["mixed"]),
+        ("S-mixed\n15 VU", payloads["mixed"]),
     ]
     chart_latency_percentiles(args.output, scenarios)
     chart_ecdf(args.output, scenarios)
@@ -436,9 +558,27 @@ def main():
     conflict_for_db = (t("conflict_label"), conflict)
     book_for_db = ("S-book\n15 VU", payloads["book"])
     browse_for_db = ("S-browse\n20 VU", payloads["browse"])
-    mixed_for_db = ("S-mixed\n20 VU", payloads["mixed"])
+    mixed_for_db = ("S-mixed\n15 VU", payloads["mixed"])
     chart_db_contention(args.output, [browse_for_db, book_for_db, mixed_for_db, conflict_for_db])
-    chart_timeline(args.output, payloads["mixed"])
+    chart_timeline(args.output, payloads["mixed"], label="S-mixed 15 VU")
+
+    async_payload = load(args.results, "async_summary.json")
+    chart_async_compare(
+        args.output,
+        [payloads["browse"], payloads["book"], payloads["mixed"]],
+        async_payload,
+    )
+    chart_dense(args.output)
+    old_mixed = [
+        load(args.results, "ab_old/ab_old_mixed_20u.json")["summary"],
+        load(args.results, "ab_old/ab_old_mixed_20u_r2.json")["summary"],
+    ]
+    new_mixed = [
+        load(args.results, "mixed_20u_r1.json")["summary"],
+        load(args.results, "mixed_20u_r2.json")["summary"],
+        load(args.results, "mixed_20u_r3.json")["summary"],
+    ]
+    chart_ab(args.output, old_mixed, new_mixed)
 
 
 if __name__ == "__main__":

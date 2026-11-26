@@ -8,69 +8,69 @@
         "scenario": "browse",
         "label": "ramp_browse_1u",
         "users": 1,
-        "started_at": 1795258278.0162852,
-        "finished_at": 1795258308.0470543,
-        "duration_s": 30.03,
-        "requests": 384,
-        "rps": 12.79,
+        "started_at": 1795656344.2920282,
+        "finished_at": 1795656374.337363,
+        "duration_s": 30.05,
+        "requests": 314,
+        "rps": 10.45,
         "outcomes": {
-          "ok": 384
+          "ok": 314
         },
         "success_rate": 1.0,
         "latency": {
-          "count": 384,
-          "min_ms": 5.73,
-          "mean_ms": 27.78,
-          "p50_ms": 29.36,
-          "p90_ms": 38.57,
-          "p95_ms": 42.42,
-          "p99_ms": 57.75,
-          "max_ms": 61.4
+          "count": 314,
+          "min_ms": 10.14,
+          "mean_ms": 45.01,
+          "p50_ms": 43.04,
+          "p90_ms": 62.44,
+          "p95_ms": 65.01,
+          "p99_ms": 77.78,
+          "max_ms": 186.79
         },
         "latency_success_only": {
-          "count": 384,
-          "min_ms": 5.73,
-          "mean_ms": 27.78,
-          "p50_ms": 29.36,
-          "p90_ms": 38.57,
-          "p95_ms": 42.42,
-          "p99_ms": 57.75,
-          "max_ms": 61.4
+          "count": 314,
+          "min_ms": 10.14,
+          "mean_ms": 45.01,
+          "p50_ms": 43.04,
+          "p90_ms": 62.44,
+          "p95_ms": 65.01,
+          "p99_ms": 77.78,
+          "max_ms": 186.79
         },
         "by_action": {
           "api_search": {
-            "requests": 264,
+            "requests": 214,
             "outcomes": {
-              "ok": 264
+              "ok": 214
             },
-            "count": 264,
-            "min_ms": 9.08,
-            "mean_ms": 25.8,
-            "p50_ms": 27.47,
-            "p90_ms": 35.92,
-            "p95_ms": 36.79,
-            "p99_ms": 41.25,
-            "max_ms": 59.4
+            "count": 214,
+            "min_ms": 21.32,
+            "mean_ms": 48.57,
+            "p50_ms": 48.19,
+            "p90_ms": 63.3,
+            "p95_ms": 65.43,
+            "p99_ms": 77.78,
+            "max_ms": 186.79
           },
           "search_page": {
-            "requests": 120,
+            "requests": 100,
             "outcomes": {
-              "ok": 120
+              "ok": 100
             },
-            "count": 120,
-            "min_ms": 5.73,
-            "mean_ms": 32.13,
-            "p50_ms": 33.42,
-            "p90_ms": 43.15,
-            "p95_ms": 43.84,
-            "p99_ms": 58.06,
-            "max_ms": 61.4
+            "count": 100,
+            "min_ms": 10.14,
+            "mean_ms": 37.37,
+            "p50_ms": 35.91,
+            "p90_ms": 55.4,
+            "p95_ms": 63.52,
+            "p99_ms": 68.89,
+            "max_ms": 96.77
           }
         }
       },
       "db_delta": {
-        "Questions": 2647,
-        "Com_select": 2112,
+        "Questions": 3008,
+        "Com_select": 2573,
         "Com_insert": 0,
         "Com_update": 0,
         "Com_delete": 0,
@@ -86,69 +86,69 @@
         "scenario": "browse",
         "label": "ramp_browse_5u",
         "users": 5,
-        "started_at": 1795258308.1458967,
-        "finished_at": 1795258338.2004876,
-        "duration_s": 30.05,
-        "requests": 1951,
-        "rps": 64.92,
+        "started_at": 1795656374.5936773,
+        "finished_at": 1795656404.672257,
+        "duration_s": 30.08,
+        "requests": 1690,
+        "rps": 56.19,
         "outcomes": {
-          "ok": 1951
+          "ok": 1690
         },
         "success_rate": 1.0,
         "latency": {
-          "count": 1951,
-          "min_ms": 5.07,
-          "mean_ms": 26.54,
-          "p50_ms": 27.55,
-          "p90_ms": 38.48,
-          "p95_ms": 41.95,
-          "p99_ms": 50.14,
-          "max_ms": 64.29
+          "count": 1690,
+          "min_ms": 7.42,
+          "mean_ms": 38.27,
+          "p50_ms": 36.46,
+          "p90_ms": 55.21,
+          "p95_ms": 61.83,
+          "p99_ms": 95.14,
+          "max_ms": 221.01
         },
         "latency_success_only": {
-          "count": 1951,
-          "min_ms": 5.07,
-          "mean_ms": 26.54,
-          "p50_ms": 27.55,
-          "p90_ms": 38.48,
-          "p95_ms": 41.95,
-          "p99_ms": 50.14,
-          "max_ms": 64.29
+          "count": 1690,
+          "min_ms": 7.42,
+          "mean_ms": 38.27,
+          "p50_ms": 36.46,
+          "p90_ms": 55.21,
+          "p95_ms": 61.83,
+          "p99_ms": 95.14,
+          "max_ms": 221.01
         },
         "by_action": {
           "api_search": {
-            "requests": 1360,
+            "requests": 1171,
             "outcomes": {
-              "ok": 1360
+              "ok": 1171
             },
-            "count": 1360,
-            "min_ms": 8.41,
-            "mean_ms": 25.38,
-            "p50_ms": 26.6,
-            "p90_ms": 36.68,
-            "p95_ms": 38.59,
-            "p99_ms": 43.73,
-            "max_ms": 64.29
+            "count": 1171,
+            "min_ms": 13.7,
+            "mean_ms": 40.95,
+            "p50_ms": 38.97,
+            "p90_ms": 57.78,
+            "p95_ms": 64.39,
+            "p99_ms": 97.26,
+            "max_ms": 221.01
           },
           "search_page": {
-            "requests": 591,
+            "requests": 519,
             "outcomes": {
-              "ok": 591
+              "ok": 519
             },
-            "count": 591,
-            "min_ms": 5.07,
-            "mean_ms": 29.22,
-            "p50_ms": 30.28,
-            "p90_ms": 42.85,
-            "p95_ms": 45.27,
-            "p99_ms": 55.67,
-            "max_ms": 57.95
+            "count": 519,
+            "min_ms": 7.42,
+            "mean_ms": 32.21,
+            "p50_ms": 30.8,
+            "p90_ms": 47.83,
+            "p95_ms": 52.9,
+            "p99_ms": 78.14,
+            "max_ms": 156.37
           }
         }
       },
       "db_delta": {
-        "Questions": 13607,
-        "Com_select": 10880,
+        "Questions": 16409,
+        "Com_select": 14052,
         "Com_insert": 0,
         "Com_update": 0,
         "Com_delete": 0,
@@ -164,69 +164,69 @@
         "scenario": "browse",
         "label": "ramp_browse_10u",
         "users": 10,
-        "started_at": 1795258338.348645,
-        "finished_at": 1795258368.4201148,
-        "duration_s": 30.07,
-        "requests": 3616,
-        "rps": 120.25,
+        "started_at": 1795656404.8543997,
+        "finished_at": 1795656434.9424787,
+        "duration_s": 30.09,
+        "requests": 2835,
+        "rps": 94.22,
         "outcomes": {
-          "ok": 3616
+          "ok": 2835
         },
         "success_rate": 1.0,
         "latency": {
-          "count": 3616,
-          "min_ms": 4.8,
-          "mean_ms": 32.63,
-          "p50_ms": 31.97,
-          "p90_ms": 49.37,
-          "p95_ms": 55.67,
-          "p99_ms": 67.03,
-          "max_ms": 106.78
+          "count": 2835,
+          "min_ms": 5.96,
+          "mean_ms": 55.35,
+          "p50_ms": 53.22,
+          "p90_ms": 82.28,
+          "p95_ms": 91.54,
+          "p99_ms": 123.7,
+          "max_ms": 186.99
         },
         "latency_success_only": {
-          "count": 3616,
-          "min_ms": 4.8,
-          "mean_ms": 32.63,
-          "p50_ms": 31.97,
-          "p90_ms": 49.37,
-          "p95_ms": 55.67,
-          "p99_ms": 67.03,
-          "max_ms": 106.78
+          "count": 2835,
+          "min_ms": 5.96,
+          "mean_ms": 55.35,
+          "p50_ms": 53.22,
+          "p90_ms": 82.28,
+          "p95_ms": 91.54,
+          "p99_ms": 123.7,
+          "max_ms": 186.99
         },
         "by_action": {
           "api_search": {
-            "requests": 2491,
+            "requests": 1966,
             "outcomes": {
-              "ok": 2491
+              "ok": 1966
             },
-            "count": 2491,
-            "min_ms": 8.92,
-            "mean_ms": 32.24,
-            "p50_ms": 31.28,
-            "p90_ms": 48.76,
-            "p95_ms": 54.98,
-            "p99_ms": 69.21,
-            "max_ms": 106.78
+            "count": 1966,
+            "min_ms": 15.56,
+            "mean_ms": 60.91,
+            "p50_ms": 59.52,
+            "p90_ms": 85.59,
+            "p95_ms": 93.82,
+            "p99_ms": 129.71,
+            "max_ms": 186.99
           },
           "search_page": {
-            "requests": 1125,
+            "requests": 869,
             "outcomes": {
-              "ok": 1125
+              "ok": 869
             },
-            "count": 1125,
-            "min_ms": 4.8,
-            "mean_ms": 33.49,
-            "p50_ms": 33.26,
-            "p90_ms": 50.69,
-            "p95_ms": 56.55,
-            "p99_ms": 61.63,
-            "max_ms": 79.47
+            "count": 869,
+            "min_ms": 5.96,
+            "mean_ms": 42.76,
+            "p50_ms": 41.48,
+            "p90_ms": 62.2,
+            "p95_ms": 70.87,
+            "p99_ms": 113.7,
+            "max_ms": 148.58
           }
         }
       },
       "db_delta": {
-        "Questions": 24913,
-        "Com_select": 19928,
+        "Questions": 27536,
+        "Com_select": 23592,
         "Com_insert": 0,
         "Com_update": 0,
         "Com_delete": 0,
@@ -242,69 +242,69 @@
         "scenario": "browse",
         "label": "ramp_browse_20u",
         "users": 20,
-        "started_at": 1795258368.5851183,
-        "finished_at": 1795258398.6862266,
-        "duration_s": 30.1,
-        "requests": 4544,
-        "rps": 150.96,
+        "started_at": 1795656435.136095,
+        "finished_at": 1795656465.2855961,
+        "duration_s": 30.15,
+        "requests": 3101,
+        "rps": 102.85,
         "outcomes": {
-          "ok": 4544
+          "ok": 3101
         },
         "success_rate": 1.0,
         "latency": {
-          "count": 4544,
-          "min_ms": 12.05,
-          "mean_ms": 81.88,
-          "p50_ms": 77.16,
-          "p90_ms": 114.22,
-          "p95_ms": 129.17,
-          "p99_ms": 160.33,
-          "max_ms": 211.92
+          "count": 3101,
+          "min_ms": 59.05,
+          "mean_ms": 143.39,
+          "p50_ms": 140.24,
+          "p90_ms": 180.83,
+          "p95_ms": 194.38,
+          "p99_ms": 221.95,
+          "max_ms": 263.33
         },
         "latency_success_only": {
-          "count": 4544,
-          "min_ms": 12.05,
-          "mean_ms": 81.88,
-          "p50_ms": 77.16,
-          "p90_ms": 114.22,
-          "p95_ms": 129.17,
-          "p99_ms": 160.33,
-          "max_ms": 211.92
+          "count": 3101,
+          "min_ms": 59.05,
+          "mean_ms": 143.39,
+          "p50_ms": 140.24,
+          "p90_ms": 180.83,
+          "p95_ms": 194.38,
+          "p99_ms": 221.95,
+          "max_ms": 263.33
         },
         "by_action": {
           "api_search": {
-            "requests": 3196,
+            "requests": 2182,
             "outcomes": {
-              "ok": 3196
+              "ok": 2182
             },
-            "count": 3196,
-            "min_ms": 18.6,
-            "mean_ms": 76.87,
-            "p50_ms": 72.9,
-            "p90_ms": 103.67,
-            "p95_ms": 118.01,
-            "p99_ms": 144.56,
-            "max_ms": 161.72
+            "count": 2182,
+            "min_ms": 59.05,
+            "mean_ms": 136.07,
+            "p50_ms": 134.67,
+            "p90_ms": 167.87,
+            "p95_ms": 176.97,
+            "p99_ms": 201.87,
+            "max_ms": 256.76
           },
           "search_page": {
-            "requests": 1348,
+            "requests": 919,
             "outcomes": {
-              "ok": 1348
+              "ok": 919
             },
-            "count": 1348,
-            "min_ms": 12.05,
-            "mean_ms": 93.77,
-            "p50_ms": 89.1,
-            "p90_ms": 129.58,
-            "p95_ms": 147.75,
-            "p99_ms": 193.65,
-            "max_ms": 211.92
+            "count": 919,
+            "min_ms": 71.99,
+            "mean_ms": 160.78,
+            "p50_ms": 160.51,
+            "p90_ms": 199.67,
+            "p95_ms": 213.83,
+            "p99_ms": 233.74,
+            "max_ms": 263.33
           }
         }
       },
       "db_delta": {
-        "Questions": 31975,
-        "Com_select": 25568,
+        "Questions": 30554,
+        "Com_select": 26184,
         "Com_insert": 0,
         "Com_update": 0,
         "Com_delete": 0,
@@ -320,69 +320,69 @@
         "scenario": "browse",
         "label": "ramp_browse_40u",
         "users": 40,
-        "started_at": 1795258398.8382103,
-        "finished_at": 1795258429.022079,
-        "duration_s": 30.18,
-        "requests": 4635,
-        "rps": 153.56,
+        "started_at": 1795656465.446906,
+        "finished_at": 1795656495.7540107,
+        "duration_s": 30.31,
+        "requests": 3283,
+        "rps": 108.32,
         "outcomes": {
-          "ok": 4635
+          "ok": 3283
         },
         "success_rate": 1.0,
         "latency": {
-          "count": 4635,
-          "min_ms": 38.89,
-          "mean_ms": 209.31,
-          "p50_ms": 194.05,
-          "p90_ms": 302.36,
-          "p95_ms": 353.58,
-          "p99_ms": 413.44,
-          "max_ms": 459.67
+          "count": 3283,
+          "min_ms": 75.99,
+          "mean_ms": 316.78,
+          "p50_ms": 288.63,
+          "p90_ms": 449.45,
+          "p95_ms": 482.85,
+          "p99_ms": 549.31,
+          "max_ms": 641.91
         },
         "latency_success_only": {
-          "count": 4635,
-          "min_ms": 38.89,
-          "mean_ms": 209.31,
-          "p50_ms": 194.05,
-          "p90_ms": 302.36,
-          "p95_ms": 353.58,
-          "p99_ms": 413.44,
-          "max_ms": 459.67
+          "count": 3283,
+          "min_ms": 75.99,
+          "mean_ms": 316.78,
+          "p50_ms": 288.63,
+          "p90_ms": 449.45,
+          "p95_ms": 482.85,
+          "p99_ms": 549.31,
+          "max_ms": 641.91
         },
         "by_action": {
           "api_search": {
-            "requests": 3305,
+            "requests": 2353,
             "outcomes": {
-              "ok": 3305
+              "ok": 2353
             },
-            "count": 3305,
-            "min_ms": 38.89,
-            "mean_ms": 176.16,
-            "p50_ms": 169.42,
-            "p90_ms": 226.98,
-            "p95_ms": 239.88,
-            "p99_ms": 262.98,
-            "max_ms": 281.59
+            "count": 2353,
+            "min_ms": 75.99,
+            "mean_ms": 270.69,
+            "p50_ms": 267.43,
+            "p90_ms": 323.19,
+            "p95_ms": 344.08,
+            "p99_ms": 379.16,
+            "max_ms": 414.19
           },
           "search_page": {
-            "requests": 1330,
+            "requests": 930,
             "outcomes": {
-              "ok": 1330
+              "ok": 930
             },
-            "count": 1330,
-            "min_ms": 187.18,
-            "mean_ms": 291.69,
-            "p50_ms": 278.35,
-            "p90_ms": 376.8,
-            "p95_ms": 406.94,
-            "p99_ms": 433.12,
-            "max_ms": 459.67
+            "count": 930,
+            "min_ms": 291.23,
+            "mean_ms": 433.39,
+            "p50_ms": 431.46,
+            "p90_ms": 506.41,
+            "p95_ms": 538.62,
+            "p99_ms": 596.04,
+            "max_ms": 641.91
           }
         }
       },
       "db_delta": {
-        "Questions": 33053,
-        "Com_select": 26440,
+        "Questions": 32945,
+        "Com_select": 28236,
         "Com_insert": 0,
         "Com_update": 0,
         "Com_delete": 0,

@@ -453,8 +453,8 @@ def add_header_footer(section):
     header = section.header.paragraphs[0]
     header.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     run = header.add_run(tr(
-        "Hero Hotel · HTTP 并发与压力测试报告 · 2026-11-21",
-        "Hero Hotel · HTTP Concurrency and Stress Test Report · 2026-11-21",
+        "Hero Hotel · 旺季分房、并发与压力测试报告 · 2026-11-26",
+        "Hero Hotel · Peak-Season, Concurrency and Stress Test Report · 2026-11-26",
     ))
     set_run_font(run, size=7.6, color=GRAY)
     paragraph_border(header, "bottom", "DFE6E1", 4, 2)

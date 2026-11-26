@@ -1,8 +1,8 @@
 # HTTP concurrency and stress-test harness (`loadtest`)
 
 This directory is a black-box HTTP test harness kept separate from the application.
-It covers **L6 (HTTP concurrency/conflict)** and **L7 (stress)** in the Milestone 2
-report. Every virtual user follows the real browser flow — login form, CSRF, search,
+It covers **L6 (HTTP concurrency/conflict)**, **L7 (stress)**, **L8 (peak-season
+allocation)** and **L9 (asyncio client)** in the Milestone 2 report. Every virtual user follows the real browser flow — login form, CSRF, search,
 confirmation page, booking POST — and never calls a Python service function directly.
 
 ## Layout
@@ -14,16 +14,19 @@ loadtest/
 ├── run_conflict.py           same-room contention + idempotency + false sold-out
 ├── run_stress.py             S-browse / S-book / S-mixed
 ├── run_ramp.py               stepwise virtual-user ramp
+├── run_async.py              asyncio: conflict, dense allocation, stress
 ├── run_seed_check.py         F1 seed-data regression checks (9)
 ├── run_dbcheck.py            I1–I15 consistency SQL
 ├── lib/
 │   ├── http.py               per-VU session; login, CSRF, search, booking
+│   ├── async_http.py         aiohttp per-VU session (same flow)
 │   ├── metrics.py            thread-safe samples, percentiles, CSV/JSON
 │   ├── seed.py               test accounts, contention fixture, cleanup
 │   └── dbcheck.py            15 invariants plus MySQL status counters
 ├── scenarios/
 │   ├── conflict.py           barrier-synchronised 2/20-client contention
-│   └── stress.py             browse, booking and mixed virtual-user loops
+│   ├── stress.py             browse, booking and mixed virtual-user loops
+│   └── async_suite.py        asyncio barrier, dense allocation, async stress
 ├── tools/
 │   ├── make_charts.py        raw JSON → report charts (`--lang zh|en`)
 │   └── html_to_docx.py       report HTML → DOCX/PDF layout
@@ -69,11 +72,17 @@ python -m loadtest.run_conflict --two-clients 4 --heavy-clients 20 --heavy-round
 # Single-scenario stress
 python -m loadtest.run_stress --scenario browse --users 20 --duration 45
 python -m loadtest.run_stress --scenario book   --users 15 --duration 60
-python -m loadtest.run_stress --scenario mixed  --users 20 --duration 60
+python -m loadtest.run_stress --scenario mixed  --users 15 --duration 60
 
 # Ramps
 python -m loadtest.run_ramp --scenario browse --users 1,5,10,20,40 --duration 30
-python -m loadtest.run_ramp --scenario book   --users 1,5,10,20 --duration 20
+python -m loadtest.run_ramp --scenario book   --users 1,5,10,20,30 --duration 30
+
+# Asyncio suite: contention, peak-season allocation and stress
+python -m loadtest.run_async --suite all --browse-users 20 --book-users 15 \n  --mixed-users 15 --duration 60
+
+# Same 83.3% fixture with the dense mode disabled (start a second server first)
+python -m loadtest.run_async --suite dense --mode balanced --base-url http://127.0.0.1:5002
 
 # Consistency and seed checks
 python -m loadtest.run_dbcheck
@@ -92,7 +101,9 @@ afterwards with:
 python -c "from loadtest.lib import seed; seed.remove_conflict_fixture()"
 ```
 
-This keeps the demo UI at 293 rooms.
+The two dense fixtures (`lt-dense`, `lt-dense-b`) and the concurrency one
+(`lt-dense-c`) are removed with `seed.remove_dense_fixture(code)`. This keeps the demo
+UI at 293 rooms.
 
 ## Design notes
 
@@ -117,6 +128,16 @@ This keeps the demo UI at 293 rooms.
 - **F1 regression:** `run_seed_check.py` checks 9 properties of the demo seed data.
   `seed-desk` now reuses the physical room type, repairs legacy demo bookings on repeat
   execution and removes unreferenced duplicate room types.
+
+## Measurement protocol
+
+- Restart the test server before a measurement block. A long-lived Werkzeug process on
+  a shared machine drifts downward; restarting removes that drift from comparisons.
+- Close every per-VU session when a worker finishes. Leaked keep-alive sessions keep
+  server threads alive and make later runs look slower.
+- The asyncio client is a second runtime, not a faster one: it removes thread-pool
+  overhead but still competes for the same server. Use it to confirm that the envelope
+  is server-side.
 
 ## Known limitations
 
