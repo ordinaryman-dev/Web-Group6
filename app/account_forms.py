@@ -1,4 +1,4 @@
-# 三个角色共用的改密码表单：旧密码必填、新密码为 8～128 字符、两次新密码必须一致；身份校验由后端完成。
+# Change-password form shared by all three roles: the old password is required, the new password is 8-128 characters, and the two new entries must match; identity is verified server-side.
 from flask_wtf import FlaskForm
 from wtforms import PasswordField, SubmitField
 from wtforms.validators import EqualTo, InputRequired, Length

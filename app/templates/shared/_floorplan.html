@@ -1,4 +1,4 @@
-{# 共用 SVG 房态图：读取 Python 计算的几何数据，分别绘制建筑、房间和电梯。 #}{% set g = geometry %}
+{# Shared SVG floor plan: reads geometry computed by Python and draws the building, rooms and elevators separately. #}{% set g = geometry %}
 <svg class="plan-svg" viewBox="0 0 {{ width }} {{ g.height }}" role="img" aria-label="Floor plan">
   <defs>
     <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">

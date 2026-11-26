@@ -1,4 +1,4 @@
-# 压力场景：S-browse（只读浏览）、S-book（登录后真实下单）、S-mixed（浏览+下单+查单混合）。
+# Stress scenarios: S-browse (read-only browsing), S-book (real bookings after login) and S-mixed (browsing, booking and lookup mixed together).
 """Virtual-user loops for the three planned stress scenarios."""
 
 import random
@@ -51,7 +51,7 @@ def run_browse(users=20, duration=45, base_url=BASE_URL, output_dir="loadtest/re
     rng = random.Random(20261121 + users)
 
     def worker(vu, deadline):
-        # 每个虚拟用户独立 Session，避免 40 个线程挤在 urllib3 默认 10 条连接上。
+        # One Session per virtual user, so forty threads do not queue on the ten connections urllib3 pools by default.
         public = public_api_client(base_url)
         local_rng = random.Random(rng.random())
         try:

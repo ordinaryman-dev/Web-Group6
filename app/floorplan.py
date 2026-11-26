@@ -1,4 +1,4 @@
-# 房态图布局：Python 计算房间、走廊和门窗位置，shared 模板输出 SVG；展示不改变数据库中的房态。
+# Floor-plan layout: Python computes the positions of rooms, corridors, doors and windows and the shared template outputs the SVG; rendering never changes the room states in the database.
 from flask import render_template
 from markupsafe import Markup
 
@@ -22,7 +22,7 @@ DOOR = 20          # door opening on the corridor side
 WINDOW_INSET = 14  # window line inset from the room ends
 
 def floor_plan_geometry(plan):
-    # 统一计算走廊和画布尺寸，两个翼楼使用同一个连接带位置。
+    # Computes the corridor and canvas dimensions in one place so both wings use the same link-band position.
     west, east = plan["west"], plan["east"]
     slots = plan.get("slots") or max(len(west["outer"]), len(east["outer"]))
     if not slots:
@@ -74,7 +74,7 @@ def floor_plan_geometry(plan):
 
 
 def placed_rooms(plan, geometry):
-    # 把每一间房映射到唯一坐标；只安排显示位置，不选择客户实际入住的房间。
+    # Maps each room to a unique coordinate; this only arranges display positions and never picks the room a guest actually occupies.
     positions = []
     slots, link_slot = geometry["slots"], geometry["link_slot"]
     for x_leg, leg, mirrored in ((geometry["left_x"], plan["west"], False),
@@ -99,7 +99,7 @@ def placed_rooms(plan, geometry):
 
 
 def render_floor_plan(plan, states, types_by_id, href_for, matched=None, *, focused=None):
-    # 用户可变文本交给 HTML 模板自动转义；仅最终渲染结果标记为可信 HTML。
+    # User-supplied text is left to the HTML template for automatic escaping; only the final rendered output is marked as trusted HTML.
     if not plan:
         return Markup()
     geometry = floor_plan_geometry(plan)
@@ -126,7 +126,7 @@ def render_floor_plan(plan, states, types_by_id, href_for, matched=None, *, focu
 
 
 def build_floor_plan(rooms):
-    # 先确定两侧外列和内列，再统一预留走廊占用的两行，防止奇数或较大楼层漏画房间。
+    # Determine the outer and inner columns on both sides first, then reserve the two rows taken by the corridor, so odd or larger floors never lose rooms.
     """Use one shared corridor position so uneven columns never clip rooms."""
     rooms = list(rooms)
     if not rooms:

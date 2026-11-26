@@ -1,4 +1,4 @@
-{# 单间房的 SVG：所有可变文字和链接由 Jinja 自动转义；门窗和状态只是展示。 #}{% set x, y, room = item.x, item.y, item.room %}
+{# Single-room SVG: all variable text and links are auto-escaped by Jinja; doors, windows and status are display-only. #}{% set x, y, room = item.x, item.y, item.room %}
 <a href="{{ item.href }}" class="sv-room{{ ' dim' if item.dim }}{{ ' is-match' if item.focused }}"{% if item.focused %} aria-current="true"{% endif %}>
   <title>{{ item.label }}</title>
   <rect x="{{ x }}" y="{{ y }}" width="{{ room_w }}" height="{{ room_h }}" class="room {{ item.state }}"/>

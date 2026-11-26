@@ -1,4 +1,4 @@
-# 图表生成：把压测原始 JSON 转成报告用的延迟、吞吐、结果分布和锁竞争图。
+# Chart generation: turn the raw load-test JSON into report charts for latency, throughput, outcome distribution and lock contention.
 """Render the report charts from the raw load-test JSON files."""
 
 import argparse
@@ -29,113 +29,63 @@ BLUE = "#2f5d8a"
 GRAY = "#6b7280"
 PALE = "#dce8e0"
 
-LANG = "zh"
 STRINGS = {
-    "latency_x": ("响应时间（毫秒，对数轴）", "Response time (ms, log scale)"),
-    "cumulative_requests": ("累计请求比例", "Cumulative share of requests"),
-    "ms": ("毫秒", "Milliseconds"),
-    "latency_title": (
-        "三类压力场景的响应时间分位（成功与业务拒绝合并统计）",
-        "Response-time percentiles across the three stress scenarios",
-    ),
-    "single_request_x": (
-        "单请求响应时间（毫秒，对数轴）",
-        "Single-request response time (ms, log scale)",
-    ),
-    "cumulative_share": ("累计比例", "Cumulative share"),
-    "ecdf_title": (
-        "响应时间累计分布（ECDF）：尾部延迟对比",
-        "Response-time ECDF: tail-latency comparison",
-    ),
-    "throughput": ("吞吐量（请求/秒）", "Throughput (req/s)"),
-    "concurrent_users": ("并发虚拟用户数", "Concurrent virtual users"),
-    "requests_per_second": ("请求/秒", "Requests/s"),
-    "p95_latency": ("P95 延迟（毫秒）", "P95 latency (ms)"),
-    "total_requests": ("请求总数", "Total requests"),
-    "requests_per_scenario": ("各场景实际发出的请求数", "Requests issued per scenario"),
-    "abnormal_rate": ("非正常响应比例（%）", "Non-normal response rate (%)"),
-    "outcome_title": (
-        "业务拒绝与 HTTP 错误：无 5xx",
-        "Business rejections and HTTP errors: no 5xx",
-    ),
-    "clients": ("客户端", "clients"),
-    "post_latency": (
-        "POST /guest/book 响应时间（毫秒）",
-        "POST /guest/book response time (ms)",
-    ),
-    "conflict_title": (
-        "同一间房的抢订延迟：20 个请求在 Room 行锁上排队",
-        "Same-room contention: 20 requests queue on the Room row lock",
-    ),
-    "two_clients": ("2 客户端", "2 clients"),
-    "twenty_clients": ("20 客户端", "20 clients"),
-    "success_orders": ("成功创建订单", "Successful bookings"),
-    "rejected": ("被拒绝（售罄/忙碌）", "Rejected (sold out / busy)"),
-    "success": ("成功", "success"),
-    "requests": ("请求数", "Requests"),
-    "conflict_outcome_title": (
-        "每一轮恰好只有一张订单写入，无超售",
-        "Exactly one booking per round, no overbooking",
-    ),
-    "row_lock_waits": ("InnoDB 行锁等待次数", "InnoDB row-lock waits"),
-    "slow_queries": ("慢查询数", "Slow queries"),
-    "count": ("次数", "Count"),
-    "db_title": (
-        "数据库侧锁竞争：读路径为 0，写入场景出现可解释的行锁等待",
-        "Database-side lock contention: zero waits on reads, explainable waits on writes",
-    ),
-    "seconds": ("压测开始后的秒数", "Seconds since load start"),
-    "rps_per_second": ("每秒请求数", "Requests per second"),
-    "timeline_title": (
-        "{label}：负载期间每秒请求数（稳态，无雪崩）",
-        "{label}: requests per second during the run (steady state, no collapse)",
-    ),
-    "read_only": ("S-browse（只读）", "S-browse (read-only)"),
-    "write_book": ("S-book（写订单）", "S-book (write)"),
-    "scaling_x": ("并发虚拟用户数", "Concurrent virtual users"),
-    "scaling_y": ("吞吐量（请求/秒）", "Throughput (req/s)"),
-    "scaling_title": (
-        "读路径与写路径的扩展性对比",
-        "Read-path vs write-path scalability",
-    ),
-    "ramp_browse_title": (
-        "S-browse 阶梯压测：40 VU 时约 108 请求/秒，P95 483ms",
-        "S-browse ramp: ~108 req/s at 40 VU, P95 483 ms",
-    ),
-    "ramp_book_title": (
-        "S-book 阶梯压测：写路径在约 28 请求/秒处饱和",
-        "S-book ramp: the write path saturates at ~28 req/s",
-    ),
-    "conflict_label": ("S-conflict\n20 并发抢房", "S-conflict\n20 concurrent"),
-    "async_title": (
-        "同步客户端与 asyncio 客户端对比：吞吐由服务端决定",
-        "Threaded vs asyncio clients: throughput is server-bound",
-    ),
-    "async_sync": ("同步客户端（线程）", "Threaded client"),
-    "async_asyncio": ("异步客户端（aiohttp）", "asyncio client (aiohttp)"),
-    "dense_title": (
-        "旺季高压分房：83% 压力下选择剩余空档最少的房间",
-        "Peak-season allocation at 83% pressure: least-slack room wins",
-    ),
-    "dense_slack_title": (
-        "三晚住宿后剩余空档（越少越优先）",
-        "Slack left after the three-night stay (less is better)",
-    ),
-    "dense_x": ("相对入住日的天数（T = 入住日）", "Days relative to check-in (T = check-in)"),
-    "dense_slack_y": ("剩余空晚数", "Unused nights"),
-    "dense_booking": ("本次三晚预订", "Three-night booking"),
-    "ab_title": (
-        "新旧分房代码对比（S-mixed 20 VU）",
-        "Old vs new allocation (S-mixed 20 VU)",
-    ),
-    "ab_old": ("旧代码 67a2ee7", "Old code 67a2ee7"),
-    "ab_new": ("新代码 3d98ba5", "New code 3d98ba5"),
+    "latency_x": "Response time (ms, log scale)",
+    "cumulative_requests": "Cumulative share of requests",
+    "ms": "Milliseconds",
+    "latency_title": "Response-time percentiles across the three stress scenarios",
+    "single_request_x": "Single-request response time (ms, log scale)",
+    "cumulative_share": "Cumulative share",
+    "ecdf_title": "Response-time ECDF: tail-latency comparison",
+    "throughput": "Throughput (req/s)",
+    "concurrent_users": "Concurrent virtual users",
+    "requests_per_second": "Requests/s",
+    "p95_latency": "P95 latency (ms)",
+    "total_requests": "Total requests",
+    "requests_per_scenario": "Requests issued per scenario",
+    "abnormal_rate": "Non-normal response rate (%)",
+    "outcome_title": "Business rejections and HTTP errors: no 5xx",
+    "clients": "clients",
+    "post_latency": "POST /guest/book response time (ms)",
+    "conflict_title": "Same-room contention: 20 requests queue on the Room row lock",
+    "two_clients": "2 clients",
+    "twenty_clients": "20 clients",
+    "success_orders": "Successful bookings",
+    "rejected": "Rejected (sold out / busy)",
+    "success": "success",
+    "requests": "Requests",
+    "conflict_outcome_title": "Exactly one booking per round, no overbooking",
+    "row_lock_waits": "InnoDB row-lock waits",
+    "slow_queries": "Slow queries",
+    "count": "Count",
+    "db_title": "Database-side lock contention: zero waits on reads, explainable waits on writes",
+    "seconds": "Seconds since load start",
+    "rps_per_second": "Requests per second",
+    "timeline_title": "{label}: requests per second during the run (steady state, no collapse)",
+    "read_only": "S-browse (read-only)",
+    "write_book": "S-book (write)",
+    "scaling_x": "Concurrent virtual users",
+    "scaling_y": "Throughput (req/s)",
+    "scaling_title": "Read-path vs write-path scalability",
+    "ramp_browse_title": "S-browse ramp: ~108 req/s at 40 VU, P95 483 ms",
+    "ramp_book_title": "S-book ramp: the write path saturates at ~28 req/s",
+    "conflict_label": "S-conflict\n20 concurrent",
+    "async_title": "Threaded vs asyncio clients: throughput is server-bound",
+    "async_sync": "Threaded client",
+    "async_asyncio": "asyncio client (aiohttp)",
+    "dense_title": "Peak-season allocation at 83% pressure: least-slack room wins",
+    "dense_slack_title": "Slack left after the three-night stay (less is better)",
+    "dense_x": "Days relative to check-in (T = check-in)",
+    "dense_slack_y": "Unused nights",
+    "dense_booking": "Three-night booking",
+    "ab_title": "Old vs new allocation (S-mixed 20 VU)",
+    "ab_old": "Old code 67a2ee7",
+    "ab_new": "New code 3d98ba5",
 }
 
 
 def t(key):
-    chinese, english = STRINGS[key]
-    return chinese if LANG == "zh" else english
+    return STRINGS[key]
 
 
 def load(results_dir, name):
@@ -514,13 +464,12 @@ def chart_ab(output_dir, old_summaries, new_summaries):
 
 
 def main():
-    global LANG
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", default="loadtest/results")
     parser.add_argument("--output", required=True)
-    parser.add_argument("--lang", choices=("zh", "en"), default="zh")
+    parser.add_argument("--lang", choices=("zh", "en"), default="en",
+                        help="accepted for compatibility; charts are always in English")
     args = parser.parse_args()
-    LANG = args.lang
     Path(args.output).mkdir(parents=True, exist_ok=True)
 
     payloads = {

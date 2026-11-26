@@ -239,7 +239,7 @@
 <tr><th style="width:22%">Item</th><th>Detail</th></tr>
 <tr><td>Repository</td><td><code>hotel_booking_website</code>, branch <code>main</code></td></tr>
 <tr><td>Base commit</td><td><code>67a2ee7</code> — English edition of the previous M2 report (application code identical to <code>17a21e4</code>)</td></tr>
-<tr><td>Version tested</td><td><code>3d98ba5</code> — “按70%预订压力切换分房策略，兼顾轮换与连续空档”</td></tr>
+<tr><td>Version tested</td><td><code>3d98ba5</code> — “switch allocation strategy at 70% booking pressure, balancing rotation and continuous gaps”</td></tr>
 <tr><td>Application change</td><td>Dual-mode allocation: below the threshold, the previous load/rotation order; at or above it, the smallest continuous free gap first. New <code>booking_pressure</code> and <code>gap_scores</code> in <code>app/allocation.py</code>; threshold validated at startup and passed to Sessions through the engine.</td></tr>
 <tr><td>Configuration</td><td><code>ALLOCATION_DENSE_THRESHOLD</code>, default <code>0.70</code> (fraction, not a percentage); <code>0</code> forces dense mode, <code>1</code> switches only at 100%.</td></tr>
 <tr><td>Database head</td><td>Alembic <code>20261121_11</code>; no migration in this commit</td></tr>

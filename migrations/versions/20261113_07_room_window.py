@@ -1,4 +1,4 @@
-# 记录实体房是否有窗，供房态图和筛选展示。这是历史迁移，已有数据库按 revision 链顺序执行。
+# Tracks whether a physical room has a window, for the floor plan and filters. This is a historical migration; existing databases run it in revision-chain order.
 """Room window flag for the front-desk ventilation filter
 
 Revision ID: 20261113_07
@@ -16,7 +16,7 @@ depends_on = None
 
 
 def upgrade():
-    # 升级只执行这一版需要的变更；日常更新通过 flask db upgrade 运行。
+    # Upgrade applies only the changes this revision needs; routine updates run through flask db upgrade.
     op.add_column(
         "rooms",
         sa.Column(
@@ -29,5 +29,5 @@ def upgrade():
 
 
 def downgrade():
-    # 按此版本定义恢复上一版结构；数据修复不一定能够自动逆转。
+    # Restore the previous schema as defined by this revision; data fixes are not always reversible automatically.
     op.drop_column("rooms", "has_window")

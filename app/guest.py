@@ -1,4 +1,4 @@
-# 客户页面与操作入口：搜索房型、预订、查看本人订单、提交申请和管理个人资料；始终核验订单归属。
+# Guest pages and actions: search room types, book, view own bookings, submit requests and manage the personal profile; booking ownership is always verified.
 from datetime import datetime, time, timedelta
 from functools import wraps
 from uuid import uuid4

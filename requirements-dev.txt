@@ -1,4 +1,4 @@
-# 开发和测试依赖；先复用运行依赖，再安装 pytest。
+# Development and test dependencies: reuse the runtime dependencies, then add pytest.
 -r requirements.txt
 pytest==9.2.0
 aiohttp==3.14.5

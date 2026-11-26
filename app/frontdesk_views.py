@@ -1,4 +1,4 @@
-# 员工页面的数据准备：只查询并组织筛选、房态、当班任务和抽屉内容，不提交业务写入。
+# Front-desk page data preparation: only queries and assembles filters, room states, shift tasks and drawer content, and never commits business writes.
 import re
 from datetime import date, timedelta, timezone
 from decimal import Decimal
@@ -219,7 +219,7 @@ def _order_rows(session, tab, status, query, now, page=1, per_page=50):
 
 
 def desk_snapshot(session, now=None):
-    # 一次组织待处理申请、逾期到店、维修冲突和脏房，供初次渲染与轮询共同使用。
+    # Assembles pending requests, late arrivals, maintenance conflicts and dirty rooms in one pass, shared by the first render and the polling endpoint.
     """Pending requests, late arrivals, maintenance conflicts and dirty rooms.
 
     The page and the polling endpoint both call this, so the bell and the counters
@@ -328,7 +328,7 @@ def desk_snapshot(session, now=None):
 
 
 def _selection_context(now):
-    # 将 URL 参数转换为受限的日期、筛选条件和选中对象，无效值回退到默认值。
+    # Turns URL parameters into bounded dates, filters and selected objects, falling back to defaults for invalid values.
     today = now.date()
     view = request.args.get("view") or "grid"
     if view not in ("grid", "orders", "tasks"):
@@ -392,7 +392,7 @@ def _selection_context(now):
 
 
 def _board_context(now, selection):
-    # 准备完整日期区间的数据，但只绘制当前楼层；筛选只影响展示，不代表最终可分配结果。
+    # Prepares data for the whole date range but draws only the active floor; filters affect the display only and do not determine the final allocation.
     today = now.date()
     selected_date = selection["selected_date"]
     stay_end = selection["stay_end"]
@@ -573,7 +573,7 @@ def _board_context(now, selection):
 
 
 def _shift_context(now):
-    # 组织当班统计、通知和逾期到店分页，页面与通知接口复用相同业务口径。
+    # Assembles shift statistics, notifications and late-arrival pages, with the page and the notifications endpoint sharing the same definitions.
     today = now.date()
     arrivals_today, in_house, departures_today = desk.desk_today(db.session, now)
     snapshot = desk_snapshot(db.session, now)
@@ -609,7 +609,7 @@ def _shift_context(now):
 
 
 def _drawer_context(now, selection, board, is_manager):
-    # 根据选中订单或房间计算可见按钮和说明，点击后仍由后端业务服务再检查。
+    # Works out the visible buttons and captions from the selected booking or room; after a click the backend service checks everything again.
     today = now.date()
     booking_param = selection["booking_param"]
     room_param = selection["room_param"]
@@ -732,7 +732,7 @@ def _drawer_context(now, selection, board, is_manager):
 
 
 def _form_context(now, selection, board, drawer):
-    # 准备带前缀的表单，避免一个页面中的多个表单字段互相覆盖。
+    # Builds the prefixed forms so the many forms on one page do not overwrite each other's fields.
     today = now.date()
     selected_date = selection["selected_date"]
     selected_room = drawer["selected_room"]
@@ -824,7 +824,7 @@ def _desk_url(**overrides):
 
 
 def _list_context(now, selection, pending):
-    # 分别计算订单、客户申请和逾期到店列表的页码，保留各自的筛选状态。
+    # Computes the page numbers for the orders, guest requests and late arrivals lists separately, keeping each filter state independent.
     query = selection["query"]
     view = selection["view"]
     order_tab = request.args.get("tab") or ("all" if query else "arrivals")
@@ -863,7 +863,7 @@ def _list_context(now, selection, pending):
 
 
 def build_desk_context(now, is_manager):
-    # 按页面职责组装上下文；此处只准备显示数据，不执行提交、退款或房间分配。
+    # Assembles the context by page responsibility; this only prepares display data and never submits, refunds or allocates rooms.
     selection = _selection_context(now)
     board = _board_context(now, selection)
     shift = _shift_context(now)

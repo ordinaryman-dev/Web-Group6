@@ -1,18 +1,18 @@
-ID   状态     检查项                   实测值
-I1   PASS   同一房间同一晚出现两条房晚记录（超售）   0
-I2   PASS   同一房间存在时间段重叠的有效订单      0
-I3   PASS   有效订单的房晚数与住宿天数不一致      0
-I4   PASS   房晚落在订单入住区间之外          0
-I5   PASS   已取消/未到店订单仍占用房晚        0
-I6   PASS   有效订单的逐晚金额合计与订单总额不一致   0
-I7   PASS   压测创建的订单落在维修封锁区间内      0
-I8   PASS   同一操作人同一幂等键产生多张订单      0
-I9   PASS   同一操作人同一幂等键产生多条收款/退款   0
-I10  PASS   单张订单退款金额超过成功收款金额      0
-I11  PASS   订单总额为负，或逐晚金额为负        0
-I12  PASS   订单的房晚房间与订单房型不一致       0
-I13  PASS   房晚落在房间停用期内            0
-I14  PASS   孤儿房晚（订单或房间已不存在）       0
-I15  PASS   同名房型重复（演示数据会产生重复筛选行）  0
+ID   Status   Check                                                              Actual
+I1   PASS   Two room-night rows for the same room and night (overbooking)   0
+I2   PASS   Overlapping active bookings for the same room      0
+I3   PASS   Active booking whose room-night count differs from its length of stay      0
+I4   PASS   Room-night outside the booking's stay dates          0
+I5   PASS   Cancelled or no-show booking still holds room-nights        0
+I6   PASS   Active booking whose per-night amounts do not add up to its total   0
+I7   PASS   Load-test booking falls inside a maintenance block      0
+I8   PASS   Several bookings for one operator and idempotency key      0
+I9   PASS   Several payments or refunds for one operator and idempotency key   0
+I10  PASS   Refunds on a booking exceed its successful payments      0
+I11  PASS   Negative booking total or negative per-night amount        0
+I12  PASS   Room on a room-night differs from the booking's room type       0
+I13  PASS   Room-night falls inside the room's out-of-service period            0
+I14  PASS   Orphan room-night (booking or room no longer exists)       0
+I15  PASS   Duplicate room-type names (demo data yields duplicate filter rows)  0
 
 15/15 passed

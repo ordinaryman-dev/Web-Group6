@@ -1,4 +1,4 @@
-# 管理员功能与授权：配置、账号、黑名单、订单、审计及修改密码。
+# Manager features and authorisation: configuration, accounts, blacklist, bookings, audit and password changes.
 import csv
 import re
 from concurrent.futures import ThreadPoolExecutor

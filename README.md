@@ -162,7 +162,7 @@ python -m flask --app app run --host 127.0.0.1 --port 5000
 Use a fraction from `0` to `1`: `0.75` means 75%, not `75`. The default is `0.70`;
 invalid values fail at startup. `0` forces dense selection; `1` switches only at 100%
 projected pressure or above. This does not change the manager's historical occupancy
-report and requires no database migration. See [房间分配策略与阈值](docs/房间分配策略与阈值.md)
+report and requires no database migration. See [Room Allocation Strategy and Thresholds](docs/allocation-strategy.md)
 for examples, concurrency rules and the proposed commit description.
 
 ## MySQL integration tests
@@ -172,10 +172,10 @@ TEST_DATABASE_URL to it before running python -m pytest. The test suite applies 
 migrations to the empty database and leaves the test data in place. Use another empty
 test database for the next run. Without this variable the MySQL tests are skipped.
 
-## 代码阅读与中文注释
+## Code Reading Guide
 
-完整阅读路线见 [代码结构与中文注释导读](docs/代码结构与中文注释导读.md)。
-员工端已拆分为请求路由、表单、只读页面数据和模板片段；三个角色共用修改密码表单。
-房态图由 Python 计算布局、Jinja 输出 SVG，并覆盖不规则楼层容量及文本转义测试。
-后端、页面模板、JavaScript、CSS、数据库模型和迁移、测试、依赖及本地启动脚本均附有中文职责说明，关键事务和权限处另有解释。
-这些整理保留现有业务规则、加锁、回滚、重试和价格快照；未增加数据库结构迁移。
+See [Code Structure and Comment Guide](docs/code-structure.md) for the full reading path.
+The staff side is split into request routing, forms, read-only page data and template partials; all three roles share the change-password form.
+The floor-plan layout is computed in Python and rendered as SVG by Jinja, with coverage for irregular floor capacities and text escaping tests.
+The backend, page templates, JavaScript, CSS, database models and migrations, tests, dependencies and local startup scripts all carry English comments describing their responsibilities, with additional explanations around key transactions and permissions.
+These cleanups preserve the existing business rules, locking, rollback, retry and price snapshots; no database schema migrations were added.

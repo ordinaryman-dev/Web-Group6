@@ -1,4 +1,4 @@
-# 增加最近成功分房时间，并用已有订单初始化历史值，支持负载相同时轮换。这是历史迁移，已有数据库按 revision 链顺序执行。
+# Adds the time of the last successful room assignment and backfills it from existing bookings, so rooms rotate when loads tie. This is a historical migration; existing databases run it in revision-chain order.
 """Remember successful room assignments for load-based rotation."""
 from alembic import op
 import sqlalchemy as sa
@@ -12,7 +12,7 @@ depends_on = None
 
 
 def upgrade():
-    # 升级只执行这一版需要的变更；日常更新通过 flask db upgrade 运行。
+    # Upgrade applies only the changes this revision needs; routine updates run through flask db upgrade.
     op.add_column("rooms", sa.Column("last_allocated_at", mysql.DATETIME(fsp=6), nullable=True))
     # Existing orders are the available evidence for an earlier assignment.
     # Unused rooms keep NULL and precede previously assigned rooms on a load tie.
@@ -27,5 +27,5 @@ def upgrade():
 
 
 def downgrade():
-    # 按此版本定义恢复上一版结构；数据修复不一定能够自动逆转。
+    # Restore the previous schema as defined by this revision; data fixes are not always reversible automatically.
     op.drop_column("rooms", "last_allocated_at")

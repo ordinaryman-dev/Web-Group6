@@ -1,7 +1,7 @@
-# 启动顺序：先启动数据库，再启动网页；整个流程复用同目录的两个脚本。
-# 一键启动：MySQL + Web
-# 用法：powershell -ExecutionPolicy Bypass -File .\start_all.ps1
-# 停止：Ctrl+C 停 Web，再运行 .\stop_all.ps1 停 MySQL
+# Startup order: start the database first, then the web app; the whole flow reuses the two scripts in this directory.
+# One-click startup: MySQL + Web
+# Usage: powershell -ExecutionPolicy Bypass -File .\start_all.ps1
+# Stop: press Ctrl+C to stop the web app, then run .\stop_all.ps1 to stop MySQL
 
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot

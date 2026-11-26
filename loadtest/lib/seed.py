@@ -1,4 +1,4 @@
-# 测试数据准备：创建虚拟用户、冲突夹具房型与唯一一间房，并可清理上一轮压测产生的订单。
+# Test data setup: create virtual users, the contention fixture room type and its single room, and clear bookings left by the previous run.
 """Database fixtures used only by the HTTP test harness."""
 
 from datetime import date, timedelta
@@ -19,7 +19,7 @@ from ..config import (
 from ..lib.http import GuestClient
 
 
-# 测试账号只用于登录流程，使用较低迭代次数以免把压测时间耗在密码哈希上。
+# Test accounts only exercise the login flow, so a low iteration count keeps load-test time from being spent on password hashing.
 TEST_HASH_METHOD = "pbkdf2:sha256:1000"
 LOAD_EMAIL_PATTERN = "%@load.test"
 

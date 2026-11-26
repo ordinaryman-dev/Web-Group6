@@ -1,4 +1,4 @@
-# 页面交互回归：覆盖房态图、表单状态及不同入口衔接中的易漏场景。
+# Page-interaction regressions: covers easily missed cases in the floor plan, form state and hand-offs between different entry points.
 """Cross-end gaps that belong to this task: a blacklisted guest cannot extend a
 stay, and the front desk can read the floor plan without opening each room.
 """

@@ -1,9 +1,9 @@
-/* 员工交互：各初始化函数分别处理时钟、提交保护、抽屉、通知和维修预检；页面不直接改数据库。 */
+/* Front desk interaction: the init functions each handle the clock, submit guards, drawers, notifications and maintenance pre-checks; the page does not write to the database directly. */
 /* Front desk interactions: live clock, confirmation, submit guard, row links. */
 (function () {
   "use strict";
 
-  // 以服务器时间校准显示，再按北京时间刷新，避免客户端时钟偏差影响阅读。
+  // Calibrate the display against server time, then refresh in Beijing time, so client clock skew does not affect reading.
   function initClock() {
     const clock = document.getElementById("desk-clock");
     if (clock) {
@@ -24,7 +24,7 @@
     }
   }
 
-  // 已由其他窗口处理的申请停止提交，提示刷新查看结果。
+  // Stop submitting requests already handled by another window, and prompt the user to refresh for the result.
   const markRequestStale = function (card) {
     if (!card || card.classList.contains("is-stale")) {
       return;
@@ -41,7 +41,7 @@
     }
   };
 
-  // 提交审批前查询最新申请状态；这是提前提示，数据库中的加锁复查才是最终保障。
+  // Query the latest request state before submitting an approval; this is only an early warning, and the locked re-check in the database is the final safeguard.
   function initRequestCheck() {
     const requestFeedShell = document.querySelector("[data-notify-feed]");
     document.addEventListener("submit", function (event) {
@@ -88,7 +88,7 @@
     }, true);
   }
 
-  // 确认敏感操作并暂时禁用提交按钮，降低连续点击造成的重复请求。
+  // Confirm sensitive actions and temporarily disable the submit button to reduce duplicate requests caused by repeated clicks.
   function initSubmitGuard() {
     document.addEventListener("submit", function (event) {
       const form = event.target;
@@ -113,7 +113,7 @@
     });
   }
 
-  // 表格行支持鼠标和键盘跳转，但不拦截行内链接、按钮或表单。
+  // Table rows support mouse and keyboard navigation, but inline links, buttons and forms are not intercepted.
   function initRowNavigation() {
     document.querySelectorAll("tr[data-href]").forEach(function (row) {
       row.setAttribute("tabindex", "0");
@@ -133,7 +133,7 @@
     });
   }
 
-  // 打开抽屉后聚焦关闭入口，并允许用 Escape 返回原工作台。
+  // Focus the close control after opening the drawer and allow Escape to return to the original workspace.
   function initDrawer() {
     const drawer = document.querySelector(".drawer[data-close-url]");
     if (drawer) {
@@ -157,7 +157,7 @@
     });
   }
 
-  // 定时读取通知；窗口不可见时暂停，网络失败时保留服务器首次渲染的内容。
+  // Poll notifications on a timer; pause when the window is hidden and keep the content rendered by the server on first load when the network fails.
   function initNotifications() {
     // Live bell: poll the notification feed so a new guest request shows up without
     // a page reload. Everything falls back to the server-rendered markup when the
@@ -262,7 +262,7 @@
     }
   }
 
-  // 默认日期也立即检查冲突；最终保存仍由后端重新检查，预检结果不能当作锁房。
+  // Check conflicts immediately for the default dates as well; the backend still re-checks on save, and a pre-check result must not be treated as a room lock.
   function initMaintenancePreview() {
     // Check a maintenance block for overlapping bookings before it is submitted.
     const blockForm = document.querySelector("form[data-block-preview]");

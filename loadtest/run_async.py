@@ -1,4 +1,4 @@
-# 异步测试入口：asyncio/aiohttp 驱动抢房、旺季高压分房和压力场景，并输出原始数据。
+# Async entry point: asyncio and aiohttp drive the room race, peak-season allocation and stress scenarios, then raw samples are written.
 """Run the asyncio HTTP test suite.
 
     python -m loadtest.run_async --suite all

@@ -1,4 +1,4 @@
-# 统一审计入口：记录谁对哪个对象做了什么，随业务事务保存，不单独提交，也不保存明文密码。
+# Central audit entry point: records who did what to which object; stored within the business transaction, never committed separately, and never stores plain-text passwords.
 from .models import AuditLog
 
 

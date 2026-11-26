@@ -1,4 +1,4 @@
-# 报告排版：把测试报告 HTML 转成可编辑 DOCX（封面、目录、表格、图表、代码块），再由 LibreOffice 导出 PDF。
+# Report layout: convert the report HTML into an editable DOCX (cover, contents, tables, charts, code blocks), then export a PDF with LibreOffice.
 """Build a print-quality DOCX from the report HTML.
 
 The HTML is the single source of narrative content; this script only maps its
@@ -34,12 +34,7 @@ PALE_GOLD = RGBColor(0xCD, 0xBF, 0x9A)
 MUTED_WHITE = RGBColor(0xCF, 0xDC, 0xD4)
 FONT = "Microsoft YaHei"
 MONO = "Consolas"
-LANG = "zh"
 CONTENT_WIDTH = Cm(17.8)
-
-
-def tr(chinese, english):
-    return english if LANG == "en" else chinese
 
 
 def set_run_font(run, size=None, bold=None, color=None, name=None, italic=None):
@@ -385,12 +380,8 @@ def build_cover(doc, soup):
     title = cover.find("h1")
     if title:
         lines = [line.strip() for line in title.get_text("\n", strip=True).split("\n") if line.strip()]
-        for index, line in enumerate(lines):
-            if LANG == "en":
-                size = 30
-            else:
-                size = 31 if index == 0 else 24
-            cover_paragraph(line, size, WHITE, bold=True, space_after=2)
+        for line in lines:
+            cover_paragraph(line, 30, WHITE, bold=True, space_after=2)
 
     subtitle = cover.find("div", class_="subtitle")
     if subtitle:
@@ -452,16 +443,15 @@ def add_header_footer(section):
     section.footer.is_linked_to_previous = False
     header = section.header.paragraphs[0]
     header.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    run = header.add_run(tr(
-        "Hero Hotel · 旺季分房、并发与压力测试报告 · 2026-11-26",
-        "Hero Hotel · Peak-Season, Concurrency and Stress Test Report · 2026-11-26",
-    ))
+    run = header.add_run(
+        "Hero Hotel · Peak-Season, Concurrency and Stress Test Report · 2026-11-26"
+    )
     set_run_font(run, size=7.6, color=GRAY)
     paragraph_border(header, "bottom", "DFE6E1", 4, 2)
 
     footer = section.footer.paragraphs[0]
     footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    run = footer.add_run(tr("第 ", "Page "))
+    run = footer.add_run("Page ")
     set_run_font(run, size=8, color=GRAY)
     field_begin = OxmlElement("w:fldChar")
     field_begin.set(qn("w:fldCharType"), "begin")
@@ -473,7 +463,7 @@ def add_header_footer(section):
     run._r.append(field_begin)
     run._r.append(instruction)
     run._r.append(field_end)
-    run = footer.add_run(tr(" 页", ""))
+    run = footer.add_run("")
     set_run_font(run, size=8, color=GRAY)
 
 
@@ -511,7 +501,7 @@ def build_toc(doc, soup):
     heading = doc.add_paragraph()
     heading.paragraph_format.space_before = Pt(0)
     heading.paragraph_format.space_after = Pt(14)
-    run = heading.add_run(tr("目录", "Contents"))
+    run = heading.add_run("Contents")
     set_run_font(run, size=18, bold=True, color=GREEN)
     paragraph_border(heading, "bottom", "DFE6E1", 6, 4)
 
@@ -560,7 +550,7 @@ def build_body(doc, soup, html_dir):
             continue
         if node.name == "h2":
             text = node.get_text(" ", strip=True)
-            if text in ("目录", "Contents"):
+            if text == "Contents":
                 continue
             heading = doc.add_heading(text, level=1)
             if first_section:
@@ -620,16 +610,16 @@ def setup_styles(doc):
 
 
 def main():
-    global FONT, LANG
+    global FONT
     parser = argparse.ArgumentParser()
     parser.add_argument("--html", required=True)
     parser.add_argument("--output", required=True, help="output .docx path")
     parser.add_argument("--font", default="Microsoft YaHei")
-    parser.add_argument("--lang", choices=("zh", "en"), default="zh")
+    parser.add_argument("--lang", choices=("zh", "en"), default="en",
+                        help="accepted for compatibility; the report is always in English")
     parser.add_argument("--no-pdf", action="store_true")
     args = parser.parse_args()
     FONT = args.font
-    LANG = args.lang
 
     html_path = Path(args.html).resolve()
     soup = BeautifulSoup(html_path.read_text(encoding="utf-8"), "html.parser")

@@ -1,4 +1,4 @@
-# 异步测试场景：aiohttp + asyncio 事件循环驱动，覆盖抢房、旺季高压分房与压力负载。
+# Async scenarios: driven by an aiohttp and asyncio event loop, covering room contention, peak-season allocation and stress load.
 """asyncio/aiohttp scenarios: contention, peak-season allocation and stress.
 
 The tests are black-box HTTP tests.  Every virtual user logs in through the
@@ -230,8 +230,8 @@ async def run_dense_assignment(mode="dense", base_url=BASE_URL, output_dir="load
     code = "lt-dense" if mode == "dense" else "lt-dense-b"
     prefix = "D" if mode == "dense" else "E"
     expected_key = "expected_dense_room" if mode == "dense" else "expected_balanced_room"
-    # 顾客端只允许预订未来 14 天，测试住宿必须落在窗口内；夹具的前后占用可以更远，
-    # 正好验证空档计算不会在第 14 天截断。
+    # Guests may only book within the next 14 days, so the test stay must fall inside that window; the fixture occupancy around it can sit further out,
+    # which also verifies that gap calculation is not truncated at day 14.
     payload = await _single_assignment(
         code, prefix, base_url, expected_key, output_dir, label,
         start_offset=8 if mode == "dense" else 9,
@@ -344,7 +344,7 @@ async def run_browse(users=20, duration=30, base_url=BASE_URL,
     rng = random.Random(20261126 + users)
 
     async def worker(vu):
-        # 每个虚拟用户独立连接池，避免共享客户端把服务端吞吐误测成客户端上限。
+        # One connection pool per virtual user, so a shared client cannot mistake a client-side ceiling for server throughput.
         session = new_session()
         public = async_public_client(base_url, session)
         local_rng = random.Random(rng.random())
