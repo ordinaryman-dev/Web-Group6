@@ -1,4 +1,4 @@
-# 压测后的一致性核验：用独立 SQL 检查超售、丢房晚、金额不一致、封锁冲突和幂等重复。
+# Post-run consistency checks: standalone SQL for overbooking, lost room-nights, amount mismatches, block conflicts and idempotent duplicates.
 """Post-run consistency checks executed directly against MySQL.
 
 Each check returns ``{id, title, sql, expected, actual, passed}``. A non-zero
@@ -12,7 +12,7 @@ import pymysql
 CHECKS = [
     {
         "id": "I1",
-        "title": "同一房间同一晚出现两条房晚记录（超售）",
+        "title": "Two room-night rows for the same room and night (overbooking)",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT room_id, stay_date FROM room_nights
@@ -22,7 +22,7 @@ CHECKS = [
     },
     {
         "id": "I2",
-        "title": "同一房间存在时间段重叠的有效订单",
+        "title": "Overlapping active bookings for the same room",
         "sql": """
             SELECT COUNT(*) AS n
             FROM bookings a
@@ -34,7 +34,7 @@ CHECKS = [
     },
     {
         "id": "I3",
-        "title": "有效订单的房晚数与住宿天数不一致",
+        "title": "Active booking whose room-night count differs from its length of stay",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT b.id
@@ -48,7 +48,7 @@ CHECKS = [
     },
     {
         "id": "I4",
-        "title": "房晚落在订单入住区间之外",
+        "title": "Room-night outside the booking's stay dates",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn JOIN bookings b ON rn.booking_id = b.id
@@ -57,7 +57,7 @@ CHECKS = [
     },
     {
         "id": "I5",
-        "title": "已取消/未到店订单仍占用房晚",
+        "title": "Cancelled or no-show booking still holds room-nights",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn JOIN bookings b ON rn.booking_id = b.id
@@ -66,7 +66,7 @@ CHECKS = [
     },
     {
         "id": "I6",
-        "title": "有效订单的逐晚金额合计与订单总额不一致",
+        "title": "Active booking whose per-night amounts do not add up to its total",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT b.id
@@ -81,7 +81,7 @@ CHECKS = [
     },
     {
         "id": "I7",
-        "title": "压测创建的订单落在维修封锁区间内",
+        "title": "Load-test booking falls inside a maintenance block",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn
@@ -94,7 +94,7 @@ CHECKS = [
     },
     {
         "id": "I8",
-        "title": "同一操作人同一幂等键产生多张订单",
+        "title": "Several bookings for one operator and idempotency key",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT actor_user_id, idempotency_key FROM bookings
@@ -104,7 +104,7 @@ CHECKS = [
     },
     {
         "id": "I9",
-        "title": "同一操作人同一幂等键产生多条收款/退款",
+        "title": "Several payments or refunds for one operator and idempotency key",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT actor_user_id, idempotency_key FROM payment_records
@@ -115,7 +115,7 @@ CHECKS = [
     },
     {
         "id": "I10",
-        "title": "单张订单退款金额超过成功收款金额",
+        "title": "Refunds on a booking exceed its successful payments",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT booking_id
@@ -129,7 +129,7 @@ CHECKS = [
     },
     {
         "id": "I11",
-        "title": "订单总额为负，或逐晚金额为负",
+        "title": "Negative booking total or negative per-night amount",
         "sql": """
             SELECT
                 (SELECT COUNT(*) FROM bookings WHERE total < 0)
@@ -138,7 +138,7 @@ CHECKS = [
     },
     {
         "id": "I12",
-        "title": "订单的房晚房间与订单房型不一致",
+        "title": "Room on a room-night differs from the booking's room type",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn
@@ -149,7 +149,7 @@ CHECKS = [
     },
     {
         "id": "I13",
-        "title": "房晚落在房间停用期内",
+        "title": "Room-night falls inside the room's out-of-service period",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn JOIN rooms r ON r.id = rn.room_id
@@ -159,7 +159,7 @@ CHECKS = [
     },
     {
         "id": "I14",
-        "title": "孤儿房晚（订单或房间已不存在）",
+        "title": "Orphan room-night (booking or room no longer exists)",
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn
@@ -170,7 +170,7 @@ CHECKS = [
     },
     {
         "id": "I15",
-        "title": "同名房型重复（演示数据会产生重复筛选行）",
+        "title": "Duplicate room-type names (demo data yields duplicate filter rows)",
         "sql": """
             SELECT COUNT(*) AS n FROM (
                 SELECT name FROM room_types GROUP BY name HAVING COUNT(*) > 1

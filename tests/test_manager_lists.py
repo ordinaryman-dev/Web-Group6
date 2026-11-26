@@ -1,4 +1,4 @@
-# 管理员大列表：验证搜索、自然排序、分页、房态筛选及报表展示。
+# Large manager lists: verifies search, natural ordering, pagination, room-status filters and report rendering.
 import re
 from datetime import timedelta
 from html import unescape

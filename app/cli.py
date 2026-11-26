@@ -1,4 +1,4 @@
-# 命令行维护工具：创建管理员、生成演示数据及维护演示库存；运行前按 README 选择对应命令。
+# Command-line maintenance tools: create managers, generate demo data and maintain the demo stock; pick the matching command from the README before running.
 import re
 from datetime import date, datetime, time, timedelta, timezone
 from decimal import Decimal
@@ -82,8 +82,8 @@ def seed_desk():
             record_audit(session, staff.id, "create_staff", "user", staff.id,
                          details={"email": DEMO_STAFF_EMAIL, "source": "seed"})
 
-        # 演示前台优先使用实体房已有的房型。只有房号不存在（例如单独执行
-        # seed-desk）时才创建兜底房型，避免 seed-rooms 之后出现同名重复房型。
+        # The demo front desk prefers the room types already used by physical rooms. A fallback room type is created only when the room numbers do not exist
+        # (for example when seed-desk is run on its own), so seed-rooms never leaves duplicate room types with the same name.
         room_specs = (
             ("301", "king", "harbour-king", "Harbour King", "Sea-facing king room.", 2, "680.00"),
             ("302", "king", "harbour-king", "Harbour King", "Sea-facing king room.", 2, "680.00"),
@@ -94,7 +94,7 @@ def seed_desk():
         )
 
         def desk_room_type(bed_type, code, name, description, capacity, price):
-            # 先找已有实体房的同床型房型；再按 code 复用；最后才新建。
+            # First look for an existing room type of the same bed type that already has physical rooms; then reuse one by code; only then create a new one.
             occupied = db.select(Room.id).where(
                 Room.room_type_id == RoomType.id
             ).correlate(RoomType).exists()
@@ -137,9 +137,9 @@ def seed_desk():
             room_types[number] = session.get(RoomType, room.room_type_id)
         session.flush()
 
-        # 老版本 seed-desk 曾把 301-306 的订单写成 Harbour King/City Twin，
-        # 与实体房房型不一致。重复执行本命令时先按房间实际房型修正旧订单、
-        # 逐晚金额和成功收款，再删除没有房间也没有订单的重复房型。
+        # Older versions of seed-desk recorded the bookings for rooms 301-306 as Harbour King/City Twin,
+        # which did not match the physical rooms' room types. Re-running this command first corrects the old bookings,
+        # their nightly amounts and successful payments to the actual room type, then deletes duplicate room types that have no rooms and no bookings.
         repaired = 0
         seed_bookings = session.scalars(
             db.select(Booking).where(

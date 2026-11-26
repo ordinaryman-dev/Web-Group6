@@ -1,4 +1,4 @@
-# 管理员页面与操作入口：配置房型、房间、价格、员工账号和黑名单，查看订单、报表及只读审计。
+# Manager pages and actions: configure room types, rooms, prices, staff accounts and the blacklist, and view bookings, reports and the read-only audit log.
 import csv
 from datetime import date, datetime, time, timedelta, timezone
 from io import StringIO

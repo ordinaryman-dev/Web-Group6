@@ -1,4 +1,4 @@
-/* 登录背景交互：按钮或方向键手动切图，没有自动轮播；不处理身份认证。 */
+/* Login background interaction: switch images manually with the buttons or arrow keys, with no autoplay carousel; authentication is not handled here. */
 /* Auth background gallery: manual previous/next only, no autoplay. */
 (function () {
   "use strict";

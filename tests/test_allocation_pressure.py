@@ -1,4 +1,4 @@
-# 双模式分房：验证 70% 边界、逐晚压力、真实连续空档、线上/线下复用及锁后策略变化。
+# Dual-mode allocation: verifies the 70% boundary, per-night pressure, real contiguous gaps, online/offline reuse and the policy change after locking.
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from decimal import Decimal
@@ -28,7 +28,7 @@ def four_rooms(app, inventory):
 
 
 def fill_calendar(session, data, start):
-    # 前两间分别保留完整的七晚和五晚空档，其他两间在目标期间已经售出。
+    # The first two rooms keep a full seven-night and a full five-night gap; the other two are already sold out across the target period.
     first, second, *others = data["rooms"]
     seed_booking(session, data, first, start + 7*DAY, start + 14*DAY)
     seed_booking(session, data, second, start + 5*DAY, start + 14*DAY)
@@ -39,7 +39,7 @@ def fill_calendar(session, data, start):
 @pytest.mark.parametrize("threshold,dense", [("0.70", True), ("0.75", True), ("0.7501", False)])
 def test_threshold_selects_five_night_gap_and_preserves_seven_night_booking(app, four_rooms, threshold, dense):
     data = four_rooms
-    # 阈值在应用启动时生效，测试也创建新应用，而不是在请求中偷偷改全局配置。
+    # The threshold takes effect at application start, so the test builds a new app rather than quietly changing global config during a request.
     configured = create_app({**app.config, "ALLOCATION_DENSE_THRESHOLD": threshold})
     with configured.app_context():
         fill_calendar(db.session, data, TODAY + DAY)
@@ -67,11 +67,11 @@ def test_pressure_uses_same_type_nightly_peak_incoming_room_and_ignores_old_orde
         for i, room in enumerate(rooms[:13]):
             offset = 0 if i < 9 else (1 if i < 12 else 2)
             own = seed_booking(db.session, data, room.id, start + offset*DAY, start + 3*DAY)
-        # 已取消但残留房晚的异常记录不能增加有效预订压力。
+        # An anomalous cancelled booking with leftover room-nights must not add to the effective booking pressure.
         seed_booking(db.session, data, rooms[-1].id, start, start + 3*DAY, status="cancelled")
         db.session.commit()
         stay = booking.Stay(start, start + 3*DAY, 1)
-        # 三晚含新单后分别为 50%、65%、70%，不能用三晚平均数决定模式。
+        # Including the new booking the three nights reach 50%, 65% and 70%, so the mode cannot be chosen from the three-night average.
         assert allocation.booking_pressure(db.session, data["type"], stay, TODAY) == Decimal("0.70")
         assert allocation.booking_pressure(db.session, data["type"], stay, TODAY,
                                            ignore_booking_id=own.id) == Decimal("0.65")
@@ -90,7 +90,7 @@ def test_pressure_deducts_operating_dates_and_deduplicates_maintenance(app, four
                                  reason="Released repair", effective=False))
         seed_booking(db.session, data, first, start, start + 2*DAY)
         db.session.commit()
-        # 第一晚仅两间在售：已有一间，加本次一间，压力是 100%；重叠维修只能扣一次。
+        # Only two rooms are on sale on the first night: one already taken plus this booking gives 100% pressure; overlapping maintenance counts only once.
         assert allocation.booking_pressure(db.session, data["type"],
                                            booking.Stay(start, start + 2*DAY, 1), TODAY) == Decimal("1")
 
@@ -128,7 +128,7 @@ def test_dense_ties_prefer_one_remaining_gap_to_two_short_pieces(app, four_rooms
     data = four_rooms
     first, second, *others = data["rooms"]
     with app.app_context():
-        # 请求住第 2～4 晚。第一间剩前置两晚，第二间剩前后各一晚：总剩余相同。
+        # The requested stay covers nights 2–4. The first room has two free nights before it and the second has one either side: the total slack is equal.
         seed_booking(db.session, data, first, TODAY + 4*DAY, TODAY + 10*DAY)
         seed_booking(db.session, data, second, TODAY, TODAY + DAY)
         seed_booking(db.session, data, second, TODAY + 5*DAY, TODAY + 6*DAY)
@@ -272,7 +272,7 @@ def test_threshold_environment_and_explicit_app_config(app, monkeypatch):
     assert configured.config["ALLOCATION_DENSE_THRESHOLD"] == Decimal("0.80")
     with configured.app_context():
         engine = db.engine.execution_options(isolation_level="READ COMMITTED")
-    # 离开 Flask 上下文以后，独立 Session 仍能拿到同一份启动配置。
+    # Outside the Flask context, a standalone Session still receives the same start-up configuration.
     with Session(engine) as session:
         assert session.get_bind().get_execution_options()["allocation_dense_threshold"] == Decimal("0.80")
     overridden = create_app({**settings, "ALLOCATION_DENSE_THRESHOLD": "0.75"})

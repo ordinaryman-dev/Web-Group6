@@ -1,4 +1,4 @@
-# 管理员表单：集中定义配置字段和校验；金额使用 Decimal，页面校验不能替代事务中的权限与状态检查。
+# Manager forms: configuration fields and validation defined centrally; amounts use Decimal, and form validation never replaces the permission and state checks inside the transaction.
 from decimal import Decimal
 
 from flask_wtf import FlaskForm

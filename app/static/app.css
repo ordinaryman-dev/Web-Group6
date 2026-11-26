@@ -1,4 +1,4 @@
-/* 公共与客户页面样式：基础色值、导航、表单、房型卡片、订单、弹窗及响应式布局。后面的同名规则会覆盖前面。 */
+/* Shared and guest page styles: base colors, navigation, forms, room-type cards, orders, dialogs and responsive layout. Later rules with the same name override earlier ones. */
 :root {
   --ink: #17201c;
   --body: #3f4a44;

@@ -1,4 +1,4 @@
-# 员工常用流程：付款、入住退房、线下开单、维修、审批及分页。
+# Common front-desk flows: payments, check-in and check-out, walk-in bookings, maintenance, approvals and pagination.
 import re
 from uuid import uuid4
 from datetime import date, datetime, time, timedelta

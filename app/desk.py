@@ -1,4 +1,4 @@
-# 员工业务服务：入住退房、线下开单、联系客户、维修和申请审批；函数使用调用者提供的同一事务。
+# Front-desk business services: arrivals, check-out, walk-in bookings, guest contact, maintenance and request approval; every function uses the same transaction supplied by the caller.
 """Front-desk operations: arrivals, check-in, check-out, payments, blocks, requests.
 
 Every write runs in the caller's transaction, so a rule failure leaves the
@@ -75,7 +75,7 @@ class ExistingCustomerRequired(DeskError):
 
 
 def change_own_password(session, actor_id, current_password, new_password):
-    # 只允许修改当前操作人的密码，先检查旧密码；审计只记动作，不记密码内容。
+    # Only the acting user's own password may be changed, and the old password is checked first; the audit records the action but never the password itself.
     actor = session.get(User, actor_id, with_for_update=True, populate_existing=True)
     if actor is None or not actor.active or actor.role not in (STAFF, MANAGER):
         raise DeskError("An active front-desk account is required.")
@@ -120,7 +120,7 @@ def paid_totals(session, booking_ids):
 
 
 def _locked_booking(session, booking_id):
-    # 读取订单时请求数据库排他锁，后续判断和写入必须使用这个锁保护的最新状态。
+    # Reading the booking takes an exclusive database lock; later checks and writes must use the latest state protected by that lock.
     booking = session.get(
         Booking, booking_id, options=(lazyload("*"),),
         with_for_update=True, populate_existing=True,
@@ -151,7 +151,7 @@ def _existing_payment(session, actor_id, key):
 def record_payment(session, booking, actor_id, amount=None, idempotency_key=None):
     # Lock the booking before reading the balance. Two receptionists submitting at
     # the same time then serialise instead of both seeing the old paid total.
-    # 先锁订单，再检查幂等键和剩余应付金额，防止重复点击或多收款。
+    # Lock the booking first, then check the idempotency key and the outstanding balance, so neither double clicks nor overpayment are possible.
     booking = _locked_booking(session, booking.id)
     key = _request_key(idempotency_key)
     if key:
@@ -186,7 +186,7 @@ def record_payment(session, booking, actor_id, amount=None, idempotency_key=None
 
 
 def record_refund(session, booking, actor_id, amount=None, idempotency_key=None):
-    # 退款不能超过尚未退回金额；金额和审计记录仍与订单放在同一事务。
+    # A refund cannot exceed the amount still unreturned; the amount and the audit record stay in the same transaction as the booking.
     """Return simulated money to the guest, never more than was collected."""
     booking = _locked_booking(session, booking.id)
     key = _request_key(idempotency_key)
@@ -225,7 +225,7 @@ def record_refund(session, booking, actor_id, amount=None, idempotency_key=None)
 
 
 def check_in_issues(session, booking, now):
-    # 集中列出入住前检查项；页面用于解释，真正办理时还会再次检查。
+    # Lists the pre-check-in checks in one place; the page uses them for explanation, and the real check-in runs them again.
     """The checks the panel shows, as (label, ok, detail)."""
     paid = paid_total(session, booking.id)
     blocked = session.scalar(
@@ -277,7 +277,7 @@ def check_in(session, booking_id, actor_id, now):
 
 
 def check_out(session, booking_id, actor_id, now):
-    # 记录实际离店时间、释放未用房晚并标记脏房，同时关闭未完成申请。
+    # Records the actual departure time, releases unused room nights and marks the room dirty, while closing any unfinished requests.
     booking = session.get(
         Booking, booking_id, options=(lazyload("*"),), with_for_update=True
     )
@@ -414,7 +414,7 @@ def pending_requests(session):
 
 
 def maintenance_conflicts(session, room_id, start, end):
-    # 除了日期重叠的订单，也要把已经逾期但尚未退房的住客视为冲突。
+    # Besides bookings whose dates overlap, in-house guests who are already past check-out also count as conflicts.
     overdue = (Booking.status == CHECKED_IN) & (Booking.check_out <= hotel_now().date())
     return session.scalars(select(Booking).where(
         Booking.room_id == room_id,
@@ -425,7 +425,7 @@ def maintenance_conflicts(session, room_id, start, end):
 
 
 def create_block(session, room_id, start, end, reason, actor_id):
-    # 维修不能覆盖或删除已有订单，只登记封锁并返回冲突，交由员工或主管协调。
+    # Maintenance never overwrites or deletes existing bookings; it only records the block and returns the conflicts for staff or a manager to resolve.
     if end <= start:
         raise DeskError("The block must end after it starts.")
     reason = (reason or "").strip()
@@ -633,7 +633,7 @@ def _rehouse(session, booking, stay, room_type_id, today=None):
 
 def locked_request(session, request_id):
     # Use one lock order with checkout, no-show, cancellation and guest withdrawal.
-    # 统一先锁 Booking、再锁 BookingRequest；拿到锁后再次检查申请是否仍待处理。
+    # Always lock the Booking first and then the BookingRequest; once the locks are held, re-check that the request is still pending.
     booking_id = session.scalar(select(BookingRequest.booking_id).where(BookingRequest.id == request_id))
     if booking_id is None:
         raise DeskError("This request could not be found.")
@@ -648,7 +648,7 @@ def locked_request(session, request_id):
 
 def approve_request(session, request_id, actor_id, comment=None, actor_role=None,
                     today=None, now=None):
-    # 审批时重新检查日期、容量、房态、权限和差价，任何一步失败都会回滚原订单。
+    # Approval re-checks the dates, capacity, room state, permissions and price difference; a failure at any step rolls back the original booking.
     row, booking = locked_request(session, request_id)
     if booking.status in (CANCELLED, CHECKED_OUT):
         raise DeskError("The booking is no longer active.")
@@ -829,7 +829,7 @@ def normalized_customer_phone():
 
 
 def new_walkin_customer(session, name, phone):
-    # 用规范化手机号的摘要作为事务互斥键；等待后重新查已有客户，联系电话本身不设全局唯一。
+    # Uses a digest of the normalised phone number as the transaction mutex key; after waiting it re-checks for an existing customer, because the phone number itself is not globally unique.
     name, phone = (name or "").strip(), (phone or "").strip()
     if not name:
         raise DeskError("Enter the guest's name.")
@@ -857,7 +857,7 @@ def new_walkin_customer(session, name, phone):
 
 def create_walkin(session, actor_id, room_type_id, stay, *, customer_id=None,
                   name=None, phone=None, note=None, pay_now=True, room_id=None):
-    # 优先关联明确选中的客户，再查黑名单；新客户、订单、房晚和模拟付款必须一起成功。
+    # Prefer an explicitly selected customer, then check the blacklist; the new customer, booking, room nights and simulated payment must all succeed together.
     """Open a room for a guest at the desk: occupy the nights, take payment, check in.
 
     Reuses the same availability, capacity and price rules as the guest portal and
@@ -969,7 +969,7 @@ def no_show_ready(booking, now):
 
 
 def mark_no_show(session, booking_id, actor_id, reason, now):
-    # 员工先联系并记录结果，确认未到店后才释放房间并关闭申请。
+    # Staff contact the guest and record the result first; only once the no-show is confirmed is the room released and the requests closed.
     """Release the room for a guest who confirmed they are not coming (or is unreachable)."""
     booking = session.get(Booking, booking_id, options=(lazyload("*"),), with_for_update=True)
     if booking is None:

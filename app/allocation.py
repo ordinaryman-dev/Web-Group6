@@ -1,4 +1,4 @@
-# 共享自动分房：低压力时均衡负载，达到阈值时优先匹配连续空档；锁后复查保证并发安全。
+# Shared automatic room allocation: spread load when pressure is low and prefer continuous gaps once the threshold is reached; re-checking after locking keeps concurrency safe.
 """Shared automatic room selection. The caller owns the transaction and retries."""
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -32,7 +32,7 @@ class RoomCandidate:
 
 
 def free_room_conditions(stay, today, *, ignore_booking_id=None):
-    # 按完整住宿区间排除占用、维修、停运及逾期在住房间；当日入住还要求房间已清洁。
+    # Exclude rooms that are occupied, blocked, out of service or overdue at check-out across the whole stay; same-day check-in also requires the room to be clean.
     booked = select(RoomNight.id).where(
         RoomNight.room_id == Room.id,
         RoomNight.stay_date >= stay.check_in,
@@ -62,7 +62,7 @@ def free_room_conditions(stay, today, *, ignore_booking_id=None):
 
 
 def room_inventory(session, room_type_id):
-    # 读取普通字段而不是已缓存的 ORM 实例，确保锁后复查使用最新运营及清洁状态。
+    # Read plain columns rather than cached ORM instances so the post-lock re-check sees the latest operational and housekeeping state.
     return {row.id: row for row in session.execute(select(
         Room.id, Room.operational_from, Room.operational_until, Room.housekeeping,
     ).where(Room.room_type_id == room_type_id))}
@@ -70,7 +70,7 @@ def room_inventory(session, room_type_id):
 
 def booking_pressure(session, room_type_id, stay, today, *, ignore_booking_id=None, inventory=None):
     """Return the highest nightly projected usage ratio, including this booking."""
-    # 压力只看本次住宿的房型和日期，不使用历史入住率。改期时先排除原订单，再加回本次的一间。
+    # Pressure considers only this stay's room type and dates, not historical occupancy. When changing dates, exclude the original booking first and then add this room back.
     inventory = room_inventory(session, room_type_id) if inventory is None else inventory
     if not inventory:
         return Decimal("1")
@@ -91,7 +91,7 @@ def booking_pressure(session, room_type_id, stay, today, *, ignore_booking_id=No
         overdue = overdue.where(Booking.id != ignore_booking_id)
     for room_id, night in session.execute(statement):
         occupied[night].add(room_id)
-    # 与可用性检查保持一致：未退房的逾期住客仍占房，不能因为没有未来房晚就漏计。
+    # Stay consistent with the availability check: an overdue guest who has not checked out still occupies the room and must not be missed just because there are no future room nights.
     overdue_ids = set(session.scalars(overdue))
     blocks = session.execute(select(RoomBlock.room_id, RoomBlock.start_date, RoomBlock.end_date).where(
         RoomBlock.room_id.in_(inventory), RoomBlock.effective.is_(True),
@@ -110,7 +110,7 @@ def booking_pressure(session, room_type_id, stay, today, *, ignore_booking_id=No
         )
         if capacity == 0:
             return Decimal("1")
-        # 冲突中的既有预订仍是酒店的承诺；维修使容量不足时，压力可能超过 100%，仍走密集策略。
+        # Existing overlapping bookings are still hotel commitments; when maintenance leaves too little capacity, pressure may exceed 100% and still follows the dense strategy.
         projected = Decimal(len(occupied[day] | overdue_ids) + 1) / capacity
         peak = max(peak, projected)
         day += DAY
@@ -119,7 +119,7 @@ def booking_pressure(session, room_type_id, stay, today, *, ignore_booking_id=No
 
 def gap_scores(session, room_ids, stay, today, inventory, *, ignore_booking_id=None):
     """Rank real continuous gaps: bounded first, least slack, then fewer pieces."""
-    # 一次批量取得前后占用边界，不能将零散空晚相加，也不把第 14 天当成真实空档边界。
+    # Fetch the surrounding occupancy edges in one batch; scattered free nights must not be summed together, and day 14 is not treated as a real gap boundary.
     nights = select(
         RoomNight.room_id,
         func.max(case((RoomNight.stay_date < stay.check_in, RoomNight.stay_date))).label("previous"),
@@ -152,7 +152,7 @@ def gap_scores(session, room_ids, stay, today, inventory, *, ignore_booking_id=N
                 finishes = min(finishes, edge) if finishes is not None else edge
         before = (stay.check_in - begins).days
         after = (finishes - stay.check_out).days if finishes is not None else None
-        # 没有未来结束边界的空档视为开放空档，排在有限空档后；开放空档间优先少留前置空晚。
+        # A gap with no future end edge counts as open and ranks after bounded gaps; between open gaps, fewer leading empty nights are preferred.
         scores[room_id] = (
             after is None,
             before + (after if after is not None else 0),
@@ -162,7 +162,7 @@ def gap_scores(session, room_ids, stay, today, inventory, *, ignore_booking_id=N
 
 
 def ranked_candidates(session, room_type_id, stay, today, *, ignore_booking_id=None, exclude_room_ids=(), clean_only=False):
-    # 负载＝近 30 天已实际入住的房晚＋今天及以后的有效预订房晚；两段不重叠，最后以房间 ID 稳定排序。
+    # Load = nights actually stayed in the past 30 days + valid booked nights from today onwards; the two ranges do not overlap, and room ID provides the final stable ordering.
     """Count retained nights, excluding unfulfilled history and inactive bookings.
 
     Past nights use [today - 30, today) and actual Beijing check-in/out dates.
@@ -214,12 +214,12 @@ def ranked_candidates(session, room_type_id, stay, today, *, ignore_booking_id=N
     pressure = booking_pressure(
         session, room_type_id, stay, today, ignore_booking_id=ignore_booking_id, inventory=inventory,
     )
-    # Session 可以来自网页、审批线程或脚本；配置随引擎传递，不读取 current_app。
+    # The Session may come from a web request, an approval thread or a script; the setting travels with the engine, so current_app is never read.
     threshold = session.get_bind().get_execution_options().get("allocation_dense_threshold", Decimal("0.70"))
     if pressure >= threshold:
         gaps = gap_scores(session, [row.room_id for row in candidates], stay, today, inventory,
                           ignore_booking_id=ignore_booking_id)
-        # 原有负载、从未分配优先、最久未分配与 ID 顺序作为密集模式的后续排序条件。
+        # Existing load, never-allocated first, longest-idle and ID order act as the tie-breakers in dense mode.
         candidates.sort(key=lambda row: (
             *gaps[row.room_id], row.load, row.last_allocated_at is not None,
             row.last_allocated_at or datetime.min, row.room_id,
@@ -229,7 +229,7 @@ def ranked_candidates(session, room_type_id, stay, today, *, ignore_booking_id=N
 
 def select_room(session, room_type_id, stay, today, *, ignore_booking_id=None, exclude_room_ids=(),
                 clean_only=False, original_room_id=None, requested_room_id=None):
-    # 先选候选房，再由 InnoDB 加行锁并复查；候选变化就抛异常，让外层回滚并用新 Session 重试。
+    # Choose the candidate first, then let InnoDB take the row lock and re-check; if the candidate changed, raise so the caller rolls back and retries with a fresh Session.
     """Lock only the chosen target, plus an original room during reassignment.
 
     A stale or newly lower-ranked candidate aborts this whole attempt. The caller
@@ -280,5 +280,5 @@ def select_room(session, room_type_id, stay, today, *, ignore_booking_id=None, e
 def record_assignment(room):
     # Microseconds distinguish successive successful assignments within one second.
     # This UPDATE is committed or rolled back with the booking and its RoomNight rows.
-    # 轮换时间与订单一起提交或回滚，不能把失败分房计入成功使用记录。
+    # The rotation timestamp commits or rolls back with the booking, so a failed allocation never counts as successful usage.
     room.last_allocated_at = datetime.now(timezone.utc).replace(tzinfo=None)

@@ -1,4 +1,4 @@
-# 员工 HTTP 入口：读取和校验表单，调用 desk 处理业务，再返回页面；所有写入统一经过 _run。
+# Front-desk HTTP entry point: reads and validates forms, calls desk to run the business logic, then returns the page; every write goes through _run.
 """The front-desk HTTP routes; business writes go through desk and _run."""
 
 from functools import wraps
@@ -37,7 +37,7 @@ def desk_required(view):
 
 
 def _run(action, success, *, change_own_password=False):
-    # 事务块自然结束才提交；异常先回滚再处理。1213/1205 等竞争错误最多重试三次，每次换新 Session。
+    # The transaction commits only when the block ends normally; exceptions are rolled back before handling. Contention errors such as 1213/1205 are retried up to three times, each with a fresh Session.
     """Retry only rolled-back attempts; every attempt owns a fresh Session."""
     engine = db.engine.execution_options(isolation_level="READ COMMITTED")
     for attempt in range(3):
@@ -69,7 +69,7 @@ def _run(action, success, *, change_own_password=False):
 
 
 def _back(**overrides):
-    # 只保留本站工作台路径中的查询参数，防止表单把用户跳转到外部网站。
+    # Keeps query parameters only for workbench paths on this site, so a form can never send the user to an external website.
     """Return to the desk exactly where the form was opened, never to another host."""
     candidate = request.form.get("back") or ""
     parsed = urlsplit(candidate)
@@ -92,7 +92,7 @@ def _booking_or_404(booking_id):
 @frontdesk.get("/frontdesk/notifications.json")
 @desk_required
 def notifications_feed():
-    # 页面和轮询共用同一个快照，避免通知数字与任务列表采用不同口径。
+    # The page and the polling endpoint share one snapshot, so notification counts and the task list never use different definitions.
     """What the bell shows, as JSON, so the page can refresh without a reload."""
 
     snapshot = desk_snapshot(db.session)
@@ -128,7 +128,7 @@ def notifications_feed():
 @frontdesk.get("/frontdesk")
 @desk_required
 def index():
-    # 路由只负责调用页面数据组装器并渲染模板，筛选和抽屉数据放在 frontdesk_views。
+    # The route only calls the page data builder and renders the template; filter and drawer data live in frontdesk_views.
     context = build_desk_context(hotel_now(), current_user.role == MANAGER)
     return render_template("frontdesk/index.html", **context)
 
@@ -136,7 +136,7 @@ def index():
 @frontdesk.route("/frontdesk/profile", methods=["GET", "POST"])
 @desk_required
 def profile():
-    # 只把当前登录用户的 ID 交给服务层，不能靠表单指定另一个人的账号。
+    # Only the signed-in user's ID is passed to the service layer; a form can never name another person's account.
     form = PasswordForm()
     if form.validate_on_submit():
         def action(session):
@@ -300,7 +300,7 @@ def mark_clean(room_id):
 @frontdesk.post("/frontdesk/walk-in")
 @desk_required
 def walk_in():
-    # 已有手机号需要人工选定原客户；异常仅带普通字段传到事务外，不访问已回滚的 ORM 对象。
+    # An existing phone number requires staff to choose the original customer; exceptions carry only plain fields out of the transaction and never touch rolled-back ORM objects.
     form = WalkInForm(prefix="walk")
     form.room_type_id.choices = _room_type_choices()
     if not form.validate_on_submit():
@@ -338,7 +338,7 @@ def walk_in():
 @frontdesk.get("/frontdesk/blocks/preview")
 @desk_required
 def block_preview():
-    # 预检只提供提示；真正保存维修时，服务层仍需加锁并重新检查冲突。
+    # The preview is advisory only; when the block is actually saved, the service layer still locks and re-checks the conflicts.
     """Live conflict count for the block form, before the desk submits it."""
     room_id = request.args.get("room_id", type=int)
     start = _parse_date(request.args.get("start_date"), None)

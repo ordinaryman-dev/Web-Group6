@@ -1,4 +1,4 @@
-# 冲突测试入口：双客户端与 20 客户端同时抢同一间房，结束后自动跑一致性 SQL。
+# Contention entry point: two clients and twenty clients race for the same room, and the consistency SQL runs automatically afterwards.
 """Run the same-room contention suite.
 
     python -m loadtest.run_conflict --heavy-clients 20 --heavy-rounds 3

@@ -1,4 +1,4 @@
-# 测试环境参数：被测地址、专用数据库、虚拟用户账号与冲突夹具房间；全部可用环境变量覆盖。
+# Test environment settings: target URL, dedicated database, virtual-user accounts and the contention fixture room; all can be overridden by environment variables.
 """Shared settings for the HTTP load and conflict tests."""
 
 import os
@@ -18,7 +18,7 @@ GUEST_PASSWORD = os.environ.get("LOAD_GUEST_PASSWORD", "Load2026!")
 MANAGER_EMAIL = os.environ.get("LOAD_MANAGER_EMAIL", "manager@load.test")
 MANAGER_PASSWORD = os.environ.get("LOAD_MANAGER_PASSWORD", "Manager2026!")
 
-# 为“同一间房多人抢”准备一个只有一间房的专用房型，避免真实库存把并发摊薄。
+# A dedicated room type with a single room, so that real inventory does not spread the contention.
 CONFLICT_ROOM_TYPE_CODE = "lt-conflict"
 CONFLICT_ROOM_TYPE_NAME = "Load Test Single"
 CONFLICT_ROOM_NUMBER = "LT901"

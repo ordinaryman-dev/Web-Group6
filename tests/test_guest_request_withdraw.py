@@ -1,4 +1,4 @@
-# 申请撤回：只有本人待处理申请可以撤回，与审批竞争时结果必须一致。
+# Request withdrawal: only the guest's own pending request can be withdrawn, and the result must stay consistent when racing with an approval.
 """A guest can take back a request the desk has not decided yet.
 
 Withdrawing only moves the request row; the booking never changed while the request

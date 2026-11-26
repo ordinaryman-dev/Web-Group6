@@ -1,4 +1,4 @@
-# 指标记录器：线程安全收集每次请求的延迟与业务结果，输出 CSV 和汇总 JSON。
+# Metrics recorder: thread-safe collection of per-request latency and business outcome, written to CSV and a summary JSON.
 """Thread-safe request recorder and percentile summaries."""
 
 import csv

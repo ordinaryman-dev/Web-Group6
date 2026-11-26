@@ -1,8 +1,8 @@
-/* 管理员交互：房态图缩放、报表日期字段和房型图片联动；保存配置仍需提交后端表单。 */
+/* Manager interaction: floor-plan zoom, report date fields and room-type image linking; saving configuration still requires submitting the backend form. */
 (function () {
   "use strict";
 
-  // 缩放房态图并把搜索命中的房间移到可见区域。
+  // Zoom the floor plan and bring rooms matched by the search into view.
   function initPlanZoom() {
     const zoom = document.querySelector("[data-plan-zoom]");
     if (zoom) {
@@ -26,7 +26,7 @@
     }
   }
 
-  // 按报表周期切换日期输入，隐藏字段同时禁用，避免提交无关值。
+  // Switch the date inputs by report period and disable the hidden fields at the same time, so unrelated values are not submitted.
   function initReportFilters() {
     const reportFilters = document.querySelector("[data-report-filters]");
     if (reportFilters) {
@@ -46,7 +46,7 @@
     }
   }
 
-  // 选中房型时同步图片与说明，使用 textContent 显示文本而非插入 HTML。
+  // Sync the image and description when a room type is selected, using textContent for the text instead of inserting HTML.
   function initRoomPhoto() {
     const roomEditor = document.querySelector("[data-room-editor]");
     if (roomEditor) {

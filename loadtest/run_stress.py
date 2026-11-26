@@ -1,4 +1,4 @@
-# 压力测试入口：按场景启动虚拟用户，采集延迟/吞吐/业务结果，结束后跑一致性 SQL。
+# Load-test entry point: start virtual users for a scenario, record latency, throughput and business outcomes, then run the consistency SQL.
 """Run one stress scenario and persist raw samples plus a summary.
 
     python -m loadtest.run_stress --scenario browse --users 20 --duration 45

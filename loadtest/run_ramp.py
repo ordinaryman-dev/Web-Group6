@@ -1,4 +1,4 @@
-# 阶梯压测入口：同一场景逐级增加虚拟用户，用于画吞吐/延迟随并发变化的曲线。
+# Ramp entry point: run one scenario at increasing user levels, used to plot throughput and latency against concurrency.
 """Run the same scenario at several user levels (stress ramp).
 
     python -m loadtest.run_ramp --scenario browse --users 1,5,10,20,40 --duration 20

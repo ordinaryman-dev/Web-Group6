@@ -1,4 +1,4 @@
-# 房态图显示与转义：不同楼层容量不漏房、不越界，用户文本不能变成脚本标记。
+# Floor-plan rendering and escaping: floors of different capacity lose no rooms and overflow no bounds, and user text cannot become script markup.
 from types import SimpleNamespace
 from xml.etree import ElementTree
 

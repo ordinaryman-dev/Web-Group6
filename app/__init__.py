@@ -1,4 +1,4 @@
-# 应用入口：读取配置、初始化数据库与登录保护、注册各角色路由，以及页面共用的图片和金额格式。
+# Application entry point: loads configuration, initialises the database and login protection, registers the routes for each role, and defines the image and money formats shared by pages.
 import os
 from datetime import timezone
 from decimal import Decimal, InvalidOperation
@@ -20,7 +20,7 @@ ROOM_IMAGE_FILES = {
 
 
 def create_app(config=None):
-    # 按照配置创建应用；测试会传入独立数据库配置，日常启动则读取环境变量。
+    # Builds the application from the given config; tests pass a dedicated database config, while normal startups read environment variables.
     app = Flask(__name__)
     app.config.from_mapping(
         SECRET_KEY=os.getenv("SECRET_KEY"),
@@ -35,7 +35,7 @@ def create_app(config=None):
     )
     if config:
         app.config.update(config)
-    # 阈值用小数比例表示；启动时拒绝 70、NaN 等误配置，避免悄悄使用错误分房策略。
+    # The threshold is a decimal ratio; reject misconfigurations such as 70 or NaN at startup so allocation never silently uses the wrong strategy.
     try:
         threshold = Decimal(str(app.config["ALLOCATION_DENSE_THRESHOLD"]))
     except (InvalidOperation, ValueError):
@@ -48,7 +48,7 @@ def create_app(config=None):
             raise RuntimeError(f"Configure {setting} (DATABASE_URL for the database URI).")
 
     db.init_app(app)
-    # 策略跟随应用的引擎传给独立 Session；后台线程不需要额外依赖 Flask 页面上下文。
+    # The policy is passed to standalone Sessions through the app's engine, so background threads need no extra Flask page context.
     with app.app_context():
         db.engine.update_execution_options(allocation_dense_threshold=threshold)
     migrate.init_app(app, db)

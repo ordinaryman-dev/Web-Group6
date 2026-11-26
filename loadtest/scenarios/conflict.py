@@ -1,4 +1,4 @@
-# 并发冲突测试：多客户端同时抢同一间房，验证“只成功一单”、无超售、无假售罄与幂等重放。
+# Contention suite: several clients race for the same room, verifying exactly one success, no overbooking, no false sold-out and idempotent replay.
 """Same-room contention and idempotency tests over real HTTP."""
 
 import json
@@ -173,7 +173,7 @@ def _idempotency_test(recorder):
             )
             stored = int(cursor.fetchone()["n"])
 
-    # 同一个键配不同请求内容：必须被识别为幂等冲突，不能创建第二张订单。
+    # The same key with different request content: this must be treated as an idempotency conflict and must not create a second booking.
     mismatch_client = clients[0]
     token = hidden_fields(
         mismatch_client.session.get(
@@ -258,7 +258,7 @@ def run(base_url=BASE_URL, two_client_rounds=4, heavy_clients=20, heavy_rounds=3
     recorder.start()
     rounds = []
 
-    # 双客户端：四组不同日期，每次都应恰好一单成功。
+    # Two clients: four different date pairs, each round must end with exactly one successful booking.
     pair_clients = seed.login_clients(2, base_url, prefix="pair")
     for index in range(two_client_rounds):
         check_in, check_out = day_range(6 + index, 1)
@@ -267,7 +267,7 @@ def run(base_url=BASE_URL, two_client_rounds=4, heavy_clients=20, heavy_rounds=3
             check_in, check_out, "book_2_clients", index + 1, nights=1,
         ))
 
-    # 20 客户端：三轮两晚住宿，验证高并发下仍只有一单进入数据库。
+    # Twenty clients: three rounds of two-night stays, verifying that only one booking reaches the database under high concurrency.
     heavy_clients_list = seed.login_clients(heavy_clients, base_url, prefix="vu")
     for index in range(heavy_rounds):
         check_in, check_out = day_range(10 + index * 2, 2)
@@ -276,7 +276,7 @@ def run(base_url=BASE_URL, two_client_rounds=4, heavy_clients=20, heavy_rounds=3
             check_in, check_out, "book_20_clients", index + 5, nights=2,
         ))
 
-    # 假售罄探针：被抢光的日期应为 0，但另一个空闲日期仍应显示 1 间可售。
+    # False sold-out probe: the contested dates must read 0, while another free date must still show 1 room available.
     probe_in, probe_out = day_range(4, 1)
     sold_out_checks = []
     for outcome in rounds:

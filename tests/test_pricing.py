@@ -1,4 +1,4 @@
-# 统一计价：验证规则优先级、逐晚金额、日期边界及旧价格快照。
+# Unified pricing: verifies rule precedence, per-night amounts, date boundaries and legacy price snapshots.
 from datetime import date
 from decimal import Decimal
 from uuid import uuid4

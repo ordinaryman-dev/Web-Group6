@@ -1,4 +1,4 @@
-{# 员工顶部：搜索、日期时间轴和轮询通知；跳转保留当前筛选参数。 #}<header class="topbar{{ ' no-timeline' if view != 'grid' }}">
+{# Front desk top bar: search, date timeline and polled notifications; navigation keeps the current filter parameters. #}<header class="topbar{{ ' no-timeline' if view != 'grid' }}">
   <form class="global-search" method="get" action="{{ url_for('frontdesk.index') }}" role="search">
     <input type="hidden" name="view" value="{{ view }}">
     {% if view == 'grid' %}

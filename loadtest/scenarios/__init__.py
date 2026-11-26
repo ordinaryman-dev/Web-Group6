@@ -1,2 +1,2 @@
-# 测试子包：冲突测试、浏览压测、预订压测与混合压测。
+# Scenario package: contention, browse, booking and mixed load tests.
 """HTTP scenarios executed by the runner scripts."""

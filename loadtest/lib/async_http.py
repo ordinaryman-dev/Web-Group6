@@ -1,4 +1,4 @@
-# 异步 HTTP 客户端：aiohttp 事件循环版本，与 lib/http.py 保持同一套浏览器步骤和结果分类。
+# Async HTTP client: the aiohttp event-loop counterpart of lib/http.py, keeping the same browser steps and outcome classification.
 """Asynchronous guest client used by the asyncio load tests.
 
 The flow mirrors :mod:`loadtest.lib.http` exactly: login form with CSRF,

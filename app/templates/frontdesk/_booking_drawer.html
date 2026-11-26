@@ -1,4 +1,4 @@
-{# 订单抽屉：显示价格、模拟收退款、入住退房、联系及审批记录。 #}    {% set b = selected %}
+{# Booking drawer: shows prices, simulated payment and refund, check-in and check-out, contact details and approval records. #}    {% set b = selected %}
     <header class="drawer-head">
       <div>
         <p class="eyebrow">{{ 'CHECK-IN' if b.status == 'confirmed' and b.check_in == today else ('IN HOUSE' if b.status == 'checked_in' else 'BOOKING') }}</p>

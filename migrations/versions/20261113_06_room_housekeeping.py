@@ -1,4 +1,4 @@
-# 记录实体房的清洁状态，退房后先标脏，再由员工确认清洁。这是历史迁移，已有数据库按 revision 链顺序执行。
+# Tracks the housekeeping state of physical rooms: checkout marks a room dirty first, then staff confirm it as clean. This is a historical migration; existing databases run it in revision-chain order.
 """Room housekeeping state (clean / dirty)
 
 Revision ID: 20261113_06
@@ -16,7 +16,7 @@ depends_on = None
 
 
 def upgrade():
-    # 升级只执行这一版需要的变更；日常更新通过 flask db upgrade 运行。
+    # Upgrade applies only the changes this revision needs; routine updates run through flask db upgrade.
     op.add_column(
         "rooms",
         sa.Column(
@@ -32,6 +32,6 @@ def upgrade():
 
 
 def downgrade():
-    # 按此版本定义恢复上一版结构；数据修复不一定能够自动逆转。
+    # Restore the previous schema as defined by this revision; data fixes are not always reversible automatically.
     op.drop_constraint("ck_rooms_housekeeping", "rooms", type_="check")
     op.drop_column("rooms", "housekeeping")

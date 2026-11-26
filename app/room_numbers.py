@@ -1,4 +1,4 @@
-# 共用房号工具：统一自然排序、楼层识别和楼层名称，避免管理员端与员工端顺序不同。
+# Shared room-number helpers: consistent natural ordering, floor detection and floor labels, so the manager and front-desk views never disagree on ordering.
 import re
 
 

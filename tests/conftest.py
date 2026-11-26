@@ -1,4 +1,4 @@
-# 测试公共环境：只允许专用空 MySQL 数据库，先升级迁移；固定业务时钟便于重复验证。
+# Shared test environment: a dedicated empty MySQL database only, with migrations upgraded first; a fixed business clock keeps runs repeatable.
 import os
 import secrets
 from datetime import datetime

@@ -1,4 +1,4 @@
-# HTTP 客户端：每个虚拟用户独立 Session；真实走登录表单、CSRF、搜索、确认页和提交预订。
+# HTTP client: one Session per virtual user; it drives the real login form, CSRF, search, confirmation page and booking submission.
 """A small HTTP flow layer for the guest portal.
 
 Every virtual user owns one :class:`requests.Session` and performs the same
@@ -227,7 +227,7 @@ def public_api_client(base_url, timeout=30):
             )
 
         def close(self):
-            # 结束虚拟用户时关闭连接，否则 keep-alive 会话会在服务端累积线程。
+            # Close the connection when the virtual user ends, otherwise keep-alive sessions accumulate threads on the server.
             session.close()
 
     return PublicClient()

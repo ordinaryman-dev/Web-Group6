@@ -1,4 +1,4 @@
-{# 管理员共用组件：字段、状态和分页统一渲染；提交按钮由外层表单提供。 #}{% macro fields(form) %}
+{# Shared manager components: fields, statuses and pagination render consistently; the submit button is provided by the outer form. #}{% macro fields(form) %}
   {{ form.hidden_tag() }}
   {% for field in form if field.type not in ('CSRFTokenField', 'HiddenField', 'SubmitField') %}
     <div class="manager-field">

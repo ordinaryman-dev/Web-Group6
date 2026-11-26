@@ -1,4 +1,4 @@
-# 员工表单：定义付款、退款、到店入住、维修及审批需要填写的字段；业务状态仍由 desk 再次检查。
+# Front-desk forms: define the fields needed for payments, refunds, walk-in check-in, maintenance and approvals; business state is still re-checked by desk.
 from decimal import Decimal
 
 from flask_wtf import FlaskForm

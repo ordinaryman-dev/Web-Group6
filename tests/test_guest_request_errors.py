@@ -1,4 +1,4 @@
-# 客户申请失败反馈：错误应保留输入和原因，不能意外修改原订单。
+# Guest request failure feedback: an error must keep the input and the reason, and must not modify the original booking by accident.
 """A refused guest request must explain itself on the booking page.
 
 Submitting the dates form without changing the dates used to flash a message at the

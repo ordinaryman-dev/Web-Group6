@@ -1,4 +1,4 @@
-# 本地压测服务入口：使用与应用相同的 create_app，仅放大数据库连接池以匹配虚拟用户数。
+# Local test-server entry point: uses the same create_app as the application and only enlarges the database pool to match the virtual users.
 """Local server launcher used by the HTTP tests.
 
 It is intentionally thin: the application factory is untouched. The only
