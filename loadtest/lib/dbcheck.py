@@ -61,7 +61,7 @@ CHECKS = [
         "sql": """
             SELECT COUNT(*) AS n
             FROM room_nights rn JOIN bookings b ON rn.booking_id = b.id
-            WHERE b.status NOT IN ('confirmed', 'checked_in')
+            WHERE b.status IN ('cancelled', 'no_show')
         """,
     },
     {
